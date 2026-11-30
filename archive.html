@@ -259,6 +259,21 @@ a:focus-visible {
   margin-bottom: 0.4rem;
 }
 .empty { color: var(--muted); }
+.career-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-inline-start: 5px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  box-shadow: var(--shadow);
+  margin: 0 0 1.6rem;
+}
+.career-card h2 { margin: 0 0 0.3rem; font-size: 1.12rem; }
+.career-card h2 a { color: var(--accent); text-decoration: none; }
+.career-card h2 a:hover { text-decoration: underline; text-underline-offset: 0.16em; }
+.career-card p { margin: 0; color: var(--muted); }
+.career-eds { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin: 0.5rem 0 0; padding: 0; list-style: none; font-size: 0.92rem; }
+.career-eds a { color: var(--accent); }
 .site-foot {
   margin-top: 2.5rem;
   color: var(--muted);
@@ -296,6 +311,11 @@ a:focus-visible {
       <button class="icon-btn" type="button" id="theme-toggle" aria-label="تغيير المظهر"></button>
       <p class="intro">كل التقارير اليومية في مكان واحد. التقرير الأحدث ظاهر كمان على <a href="./">الصفحة الرئيسية</a>، ومن هنا تقدر ترجع لأي يوم سبق.</p>
     </header>
+    <section class="career-card" aria-labelledby="career-h">
+      <h2 id="career-h"><a href="career.html">تقرير الكارير الأسبوعي</a></h2>
+      <p>إيه اللي بيحصل في الـsoftware engineering والـtesting، وتركّز على إيه في الكارير. بيتحدّث كل جمعة.</p>
+      <ul class="career-eds"><li><a href="career/career-2026-11-30.html">2026-11-30</a></li></ul>
+    </section>
     <h2 class="kicker" id="list">التقارير</h2>
     <div class="archive-list">
     <a class="card" href="reports/ai-news-2026-11-30.html">

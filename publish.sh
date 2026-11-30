@@ -2,6 +2,7 @@
 # Publish a daily AI news HTML report to the GitHub Pages site.
 # Usage:
 #   /workspace/ai-news-site/publish.sh /workspace/reports/ai-news-YYYY-MM-DD.html
+#   /workspace/ai-news-site/publish.sh /workspace/reports/career-YYYY-MM-DD.html   (weekly career report)
 #
 # Copies the file into reports/, rebuilds index.html (latest report) and
 # archive.html, then commits and pushes to origin/main. Safe to re-run:
@@ -31,16 +32,26 @@ fi
 SRC="$(cd "$(dirname "$SRC")" && pwd)/$(basename "$SRC")"
 BASENAME="$(basename "$SRC")"
 
-if [[ ! "$BASENAME" =~ ^ai-news-[0-9]{4}-[0-9]{2}-[0-9]{2}\.html$ ]]; then
-  echo "error: expected a filename like ai-news-YYYY-MM-DD.html, got: $BASENAME" >&2
+if [[ "$BASENAME" =~ ^ai-news-[0-9]{4}-[0-9]{2}-[0-9]{2}\.html$ ]]; then
+  KIND="daily"
+  DATE="${BASENAME#ai-news-}"
+  DATE="${DATE%.html}"
+  mkdir -p "$REPORTS_DIR"
+  cp "$SRC" "${REPORTS_DIR}/${BASENAME}"
+  ADD_PATH="reports/${BASENAME}"
+elif [[ "$BASENAME" =~ ^career-[0-9]{4}-[0-9]{2}-[0-9]{2}\.html$ ]]; then
+  # Weekly career report: dated copy under career/ and the latest as career.html.
+  KIND="career"
+  DATE="${BASENAME#career-}"
+  DATE="${DATE%.html}"
+  mkdir -p "${SITE_ROOT}/career"
+  cp "$SRC" "${SITE_ROOT}/career/${BASENAME}"
+  cp "$SRC" "${SITE_ROOT}/career.html"
+  ADD_PATH="career/${BASENAME}"
+else
+  echo "error: expected ai-news-YYYY-MM-DD.html or career-YYYY-MM-DD.html, got: $BASENAME" >&2
   exit 1
 fi
-
-DATE="${BASENAME#ai-news-}"
-DATE="${DATE%.html}"
-
-mkdir -p "$REPORTS_DIR"
-cp "$SRC" "${REPORTS_DIR}/${BASENAME}"
 
 python3 "${SITE_ROOT}/rebuild_site.py"
 
@@ -58,14 +69,20 @@ if [[ -z "$(git config --local user.email || true)" ]]; then
   git config --local user.email "25941489+SEREPie@users.noreply.github.com"
 fi
 
-git add -- "reports/${BASENAME}" index.html archive.html .nojekyll rebuild_site.py publish.sh
+git add -- "$ADD_PATH" index.html archive.html .nojekyll rebuild_site.py publish.sh
+[[ -f career.html ]] && git add -- career.html
+[[ -d career ]] && git add -- career
 
 if git diff --cached --quiet; then
   echo "No changes to publish for ${BASENAME}."
   exit 0
 fi
 
-git commit -m "Publish AI news report ${DATE}"
+if [[ "$KIND" == "career" ]]; then
+  git commit -m "Publish weekly career report ${DATE}"
+else
+  git commit -m "Publish AI news report ${DATE}"
+fi
 
 if git rev-parse --abbrev-ref --symbolic-full-name '@{u}' >/dev/null 2>&1; then
   git push

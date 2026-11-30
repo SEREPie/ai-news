@@ -14,6 +14,10 @@ SITE_ROOT = Path(__file__).resolve().parent
 REPORTS_DIR = SITE_ROOT / "reports"
 INDEX_PATH = SITE_ROOT / "index.html"
 ARCHIVE_PATH = SITE_ROOT / "archive.html"
+CAREER_PATH = SITE_ROOT / "career.html"
+CAREER_DIR = SITE_ROOT / "career"
+CAREER_LABEL = "تقرير الكارير الأسبوعي"
+CAREER_NAME_RE = re.compile(r"^career-(\d{4}-\d{2}-\d{2})\.html$")
 
 NAME_RE = re.compile(r"^ai-news-(\d{4}-\d{2}-\d{2})\.html$")
 JSON_RE = re.compile(
@@ -47,7 +51,7 @@ NAV_SNIPPET = f"""{MARKER_START}
     @media print {{ .site-archive-nav {{ display: none !important; }} }}
   </style>
   <footer class="site-archive-nav">
-    <a href="archive.html">كل التقارير السابقة</a>
+    <a href="archive.html">كل التقارير السابقة</a>__CAREER_LINK__
   </footer>
 {MARKER_END}
 """
@@ -107,6 +111,42 @@ def list_reports() -> list[dict]:
     return items
 
 
+def has_career() -> bool:
+    return CAREER_PATH.exists()
+
+
+def nav_snippet() -> str:
+    link = (
+        f' <span aria-hidden="true">·</span> <a href="career.html">{CAREER_LABEL}</a>'
+        if has_career()
+        else ""
+    )
+    return NAV_SNIPPET.replace("__CAREER_LINK__", link)
+
+
+def list_career() -> list[str]:
+    if not CAREER_DIR.is_dir():
+        return []
+    isos = [m.group(1) for p in CAREER_DIR.glob("career-*.html") if (m := CAREER_NAME_RE.match(p.name))]
+    return sorted(isos, reverse=True)
+
+
+def render_career_block() -> str:
+    if not has_career():
+        return ""
+    editions = list_career()
+    older = "".join(
+        f'<li><a href="career/career-{iso}.html">{iso}</a></li>' for iso in editions
+    )
+    older_html = f'<ul class="career-eds">{older}</ul>' if older else ""
+    return f"""    <section class="career-card" aria-labelledby="career-h">
+      <h2 id="career-h"><a href="career.html">{CAREER_LABEL}</a></h2>
+      <p>إيه اللي بيحصل في الـsoftware engineering والـtesting، وتركّز على إيه في الكارير. بيتحدّث كل جمعة.</p>
+      {older_html}
+    </section>
+"""
+
+
 def inject_archive_link(page: str) -> str:
     if MARKER_START in page:
         page = re.sub(
@@ -120,7 +160,7 @@ def inject_archive_link(page: str) -> str:
     if needle not in page:
         print("warning: #app not found; skipping archive link injection", file=sys.stderr)
         return page
-    return page.replace(needle, needle + "\n" + NAV_SNIPPET, 1)
+    return page.replace(needle, needle + "\n" + nav_snippet(), 1)
 
 
 def write_index(latest_path: Path) -> None:
@@ -432,6 +472,21 @@ a:focus-visible {{
   margin-bottom: 0.4rem;
 }}
 .empty {{ color: var(--muted); }}
+.career-card {{
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-inline-start: 5px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  box-shadow: var(--shadow);
+  margin: 0 0 1.6rem;
+}}
+.career-card h2 {{ margin: 0 0 0.3rem; font-size: 1.12rem; }}
+.career-card h2 a {{ color: var(--accent); text-decoration: none; }}
+.career-card h2 a:hover {{ text-decoration: underline; text-underline-offset: 0.16em; }}
+.career-card p {{ margin: 0; color: var(--muted); }}
+.career-eds {{ display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin: 0.5rem 0 0; padding: 0; list-style: none; font-size: 0.92rem; }}
+.career-eds a {{ color: var(--accent); }}
 .site-foot {{
   margin-top: 2.5rem;
   color: var(--muted);
@@ -469,7 +524,7 @@ a:focus-visible {{
       <button class="icon-btn" type="button" id="theme-toggle" aria-label="تغيير المظهر"></button>
       <p class="intro">كل التقارير اليومية في مكان واحد. التقرير الأحدث ظاهر كمان على <a href="./">الصفحة الرئيسية</a>، ومن هنا تقدر ترجع لأي يوم سبق.</p>
     </header>
-    <h2 class="kicker" id="list">التقارير</h2>
+{render_career_block()}    <h2 class="kicker" id="list">التقارير</h2>
     <div class="archive-list">
 {cards_html}
     </div>
