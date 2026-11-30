@@ -655,576 +655,723 @@ code {
 
   <script type="application/json" id="report-data">
 {
- "title": "تقرير أخبار الـAI الصباحي",
- "pageTitle": "تقرير أخبار الـAI · الإثنين 30 نوفمبر 2026",
- "date": "الإثنين 30 نوفمبر 2026 (توقيت القاهرة)",
- "day": "30",
- "monthShort": "نوفمبر",
- "introHtml": "صباح الخير يا حسام ☕ أول يوم شغل في الأسبوع، والويك إند كان هادي من ناحية الإصدارات. الأهم: <bdi dir=\"ltr\">Google<\/bdi> صحّحت قصة قفل الحساب (<bdi dir=\"ltr\">Antigravity<\/bdi> مش السبب)، وprompts <bdi dir=\"ltr\">@poteto<\/bdi> اللي بتقول «حوّل كل bug لـproperty test»، و<bdi dir=\"ltr\">Pinky<\/bdi> اللي بيخلّي الـagent يمسك موبايل حقيقي.",
- "highlightsTitle": "لازم تبص عليها",
- "highlights": [
-  {
-   "titleHtml": "<bdi dir=\"ltr\">Google<\/bdi>: «الحساب اتقفل غلط، ومالوش علاقة بـ<bdi dir=\"ltr\">Antigravity<\/bdi>»",
-   "summaryHtml": "تصحيح لتحذير امبارح: <bdi dir=\"ltr\">Google<\/bdi> نزّلت بيان رسمي إن قفل حساب الـdeveloper اللي انتشر كان false positive من أنظمة كشف الاختراق، مش بسبب استخدام <bdi dir=\"ltr\">Antigravity<\/bdi> أو <bdi dir=\"ltr\">Gemini<\/bdi>. <bdi dir=\"ltr\">Sundar Pichai<\/bdi> بنفسه أكّد، وقال إن من النهارده هيوسّعوا الـSMS verification عشان الناس تحل المشكلة بنفسها في ثواني.",
-   "summary": "تصحيح لتحذير امبارح: <bdi dir=\"ltr\">Google<\/bdi> نزّلت بيان رسمي إن قفل حساب الـdeveloper اللي انتشر كان false positive من أنظمة كشف الاختراق، مش بسبب استخدام <bdi dir=\"ltr\">Antigravity<\/bdi> أو <bdi dir=\"ltr\">Gemini<\/bdi>. <bdi dir=\"ltr\">Sundar Pichai<\/bdi> بنفسه أكّد، وقال إن من النهارده هيوسّعوا الـSMS verification عشان الناس تحل المشكلة بنفسها في ثواني.",
-   "detailHtml": "صاحب الحساب نفسه رجّع حسابه وكتب إن السبب كان حساب مش مستخدم من فترة + تفعيل trial هدية <a href=\"https://x.com/itsnoahd/status/2127063986550034473\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. البيان بيقول كمان: اللي يخالف شروط <bdi dir=\"ltr\">Antigravity<\/bdi> أو <bdi dir=\"ltr\">Gemini<\/bdi> بيتقفل عليه <strong>الخدمة دي بس<\/strong> وبعد تحذير، وباقي الحساب مايتأثرش. بس الشروط نفسها لسه زي ما هي: توصيل login <bdi dir=\"ltr\">Antigravity<\/bdi> بـwrapper أو agent تاني ممنوع، وناس زي <bdi dir=\"ltr\">@aramh<\/bdi> بتشتكي إن حتى <bdi dir=\"ltr\">agy -p<\/bdi> الموثّق مخالف <a href=\"https://x.com/aramh/status/2127224411875144036\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. القصة فتحت نقاش أكبر عن اعتمادنا على حساب <bdi dir=\"ltr\">Google<\/bdi> واحد لكل حاجة؛ بوست <bdi dir=\"ltr\">Gergely Orosz<\/bdi> عليه 8,276 لايك <a href=\"https://x.com/GergelyOrosz/status/2127071550532698412\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>.",
-   "detail": "صاحب الحساب نفسه رجّع حسابه وكتب إن السبب كان حساب مش مستخدم من فترة + تفعيل trial هدية <a href=\"https://x.com/itsnoahd/status/2127063986550034473\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. البيان بيقول كمان: اللي يخالف شروط <bdi dir=\"ltr\">Antigravity<\/bdi> أو <bdi dir=\"ltr\">Gemini<\/bdi> بيتقفل عليه <strong>الخدمة دي بس<\/strong> وبعد تحذير، وباقي الحساب مايتأثرش. بس الشروط نفسها لسه زي ما هي: توصيل login <bdi dir=\"ltr\">Antigravity<\/bdi> بـwrapper أو agent تاني ممنوع، وناس زي <bdi dir=\"ltr\">@aramh<\/bdi> بتشتكي إن حتى <bdi dir=\"ltr\">agy -p<\/bdi> الموثّق مخالف <a href=\"https://x.com/aramh/status/2127224411875144036\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. القصة فتحت نقاش أكبر عن اعتمادنا على حساب <bdi dir=\"ltr\">Google<\/bdi> واحد لكل حاجة؛ بوست <bdi dir=\"ltr\">Gergely Orosz<\/bdi> عليه 8,276 لايك <a href=\"https://x.com/GergelyOrosz/status/2127071550532698412\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>.",
-   "sources": [
+  "title": "تقرير أخبار الـAI الصباحي",
+  "pageTitle": "تقرير أخبار الـAI · الإثنين 30 نوفمبر 2026",
+  "date": "الإثنين 30 نوفمبر 2026 (توقيت القاهرة)",
+  "day": "30",
+  "monthShort": "نوفمبر",
+  "introHtml": "صباح الخير يا حسام ☕ أول يوم شغل في الأسبوع، والويك إند كان هادي من ناحية الإصدارات. الأهم: <bdi dir=\"ltr\">Google</bdi> صحّحت قصة قفل الحساب (<bdi dir=\"ltr\">Antigravity</bdi> مش السبب)، وprompts <bdi dir=\"ltr\">@poteto</bdi> اللي بتقول «حوّل كل bug لـproperty test»، و<bdi dir=\"ltr\">Pinky</bdi> اللي بيخلّي الـagent يمسك موبايل حقيقي.",
+  "highlightsTitle": "لازم تبص عليها",
+  "highlights": [
     {
-     "type": "x",
-     "href": "https://x.com/NewsFromGoogle/status/2127222026578563134",
-     "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
-     "label": "المصدر: X"
-    },
-    {
-     "type": "x",
-     "href": "https://x.com/sundarpichai/status/2127253022636130380",
-     "url": "https://x.com/sundarpichai/status/2127253022636130380",
-     "label": "المصدر: X"
-    },
-    {
-     "type": "official",
-     "href": "https://antigravity.google/docs/faq/",
-     "url": "https://antigravity.google/docs/faq/",
-     "label": "المصدر: الموقع الرسمي"
-    }
-   ],
-   "handle": "NewsFromGoogle",
-   "postUrl": "https://x.com/NewsFromGoogle/status/2127222026578563134",
-   "engagement": {
-    "likes": 8505,
-    "reposts": 952,
-    "replies": 912,
-    "bookmarks": 2929
-   },
-   "rank": 1
-  },
-  {
-   "titleHtml": "«الـprompts بتاعتك لازم تبقى مجنونة شوية»: حوّل كل bug اتصلّح لـproperty test",
-   "summaryHtml": "بوست من <bdi dir=\"ltr\">@poteto<\/bdi> بقى أكتر حاجة اتعمل لها bookmark في الويك إند: بدل «صلّح البج ده»، اطلب حاجات زي «خلّيه أسرع 100 مرة»، «امسح نص الكود من غير ما حاجة تبوظ»، <strong>«حوّل كل bug صلّحناه قبل كده لـproperty test»<\/strong>، «لاقي كل الـinvariants المخفية وأثبتها أو هات counterexample».",
-   "summary": "بوست من <bdi dir=\"ltr\">@poteto<\/bdi> بقى أكتر حاجة اتعمل لها bookmark في الويك إند: بدل «صلّح البج ده»، اطلب حاجات زي «خلّيه أسرع 100 مرة»، «امسح نص الكود من غير ما حاجة تبوظ»، <strong>«حوّل كل bug صلّحناه قبل كده لـproperty test»<\/strong>، «لاقي كل الـinvariants المخفية وأثبتها أو هات counterexample».",
-   "detailHtml": "الأرقام: 28,963 لايك و22,254 bookmark. وبعدها بيوم نزّل نصيحة تانية اتشيّرت جامد: «حط كلمة <em>empirically<\/em> في الـprompt» (be empirical / prove empirically) عشان الموديل يثبت بالتشغيل مش بالكلام، وعليها 5,110 لايك و3,150 bookmark <a href=\"https://x.com/poteto/status/2127183911050690606\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. الفكرة بتكمّل <bdi dir=\"ltr\">Ephyra<\/bdi> اللي غطيناه امبارح: الـagent يدوّر على الـinput اللي يكسر القاعدة، وانت تحدد القاعدة.",
-   "detail": "الأرقام: 28,963 لايك و22,254 bookmark. وبعدها بيوم نزّل نصيحة تانية اتشيّرت جامد: «حط كلمة <em>empirically<\/em> في الـprompt» (be empirical / prove empirically) عشان الموديل يثبت بالتشغيل مش بالكلام، وعليها 5,110 لايك و3,150 bookmark <a href=\"https://x.com/poteto/status/2127183911050690606\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. الفكرة بتكمّل <bdi dir=\"ltr\">Ephyra<\/bdi> اللي غطيناه امبارح: الـagent يدوّر على الـinput اللي يكسر القاعدة، وانت تحدد القاعدة.",
-   "sources": [
-    {
-     "type": "x",
-     "href": "https://x.com/poteto/status/2126754224843473374",
-     "url": "https://x.com/poteto/status/2126754224843473374",
-     "label": "المصدر: X"
-    }
-   ],
-   "handle": "poteto",
-   "postUrl": "https://x.com/poteto/status/2126754224843473374",
-   "engagement": {
-    "likes": 28963,
-    "reposts": 1628,
-    "replies": 941,
-    "bookmarks": 22254
-   },
-   "rank": 2
-  },
-  {
-   "titleHtml": "<bdi dir=\"ltr\">Pinky<\/bdi>: الـcoding agent بيمسك موبايل حقيقي (iPhone وAndroid) عن طريق MCP",
-   "summaryHtml": "برنامج مجاني open source (<bdi dir=\"ltr\">Apache-2.0<\/bdi>) من <bdi dir=\"ltr\">DIYgod<\/bdi> (صاحب <bdi dir=\"ltr\">RSSHub<\/bdi>) بيخلّي <bdi dir=\"ltr\">Claude Code<\/bdi> أو <bdi dir=\"ltr\">Codex<\/bdi> أو <bdi dir=\"ltr\">Cursor<\/bdi> يشوف الشاشة ويدوس ويكتب على موبايل حقيقي أو emulator، وانت بتتفرج من الكمبيوتر وتقدر تاخد التحكم في أي وقت.",
-   "summary": "برنامج مجاني open source (<bdi dir=\"ltr\">Apache-2.0<\/bdi>) من <bdi dir=\"ltr\">DIYgod<\/bdi> (صاحب <bdi dir=\"ltr\">RSSHub<\/bdi>) بيخلّي <bdi dir=\"ltr\">Claude Code<\/bdi> أو <bdi dir=\"ltr\">Codex<\/bdi> أو <bdi dir=\"ltr\">Cursor<\/bdi> يشوف الشاشة ويدوس ويكتب على موبايل حقيقي أو emulator، وانت بتتفرج من الكمبيوتر وتقدر تاخد التحكم في أي وقت.",
-   "detailHtml": "الـapprovals (زي الدفع) بيفرضها الـgateway بتاع <bdi dir=\"ltr\">Pinky<\/bdi> نفسه، مش مجرد تعليمات للـagent، وكل run بيتسجّل عشان ترجعله. بيدعم Android من 10 لـ17، وiPhone من iOS 16 (النسخ القديمة بتستخدم <bdi dir=\"ltr\">WebDriverAgent<\/bdi> زي <bdi dir=\"ltr\">Appium<\/bdi>). الـrepo عليه 2,896 نجمة (من <bdi dir=\"ltr\">GitHub API<\/bdi> الصبح) ومكتوب إنه لسه pre-alpha. الكلام عنه كبر في الويك إند، بس الـtraction على X لسه صغير (أكبر بوست 65 لايك).",
-   "detail": "الـapprovals (زي الدفع) بيفرضها الـgateway بتاع <bdi dir=\"ltr\">Pinky<\/bdi> نفسه، مش مجرد تعليمات للـagent، وكل run بيتسجّل عشان ترجعله. بيدعم Android من 10 لـ17، وiPhone من iOS 16 (النسخ القديمة بتستخدم <bdi dir=\"ltr\">WebDriverAgent<\/bdi> زي <bdi dir=\"ltr\">Appium<\/bdi>). الـrepo عليه 2,896 نجمة (من <bdi dir=\"ltr\">GitHub API<\/bdi> الصبح) ومكتوب إنه لسه pre-alpha. الكلام عنه كبر في الويك إند، بس الـtraction على X لسه صغير (أكبر بوست 65 لايك).",
-   "sources": [
-    {
-     "type": "github",
-     "href": "https://github.com/DIYgod/pinky",
-     "url": "https://github.com/DIYgod/pinky",
-     "label": "المصدر: GitHub"
-    },
-    {
-     "type": "x",
-     "href": "https://x.com/RoundtableSpace/status/2126447223474921703",
-     "url": "https://x.com/RoundtableSpace/status/2126447223474921703",
-     "label": "المصدر: X"
-    }
-   ],
-   "handle": "RoundtableSpace",
-   "postUrl": "https://x.com/RoundtableSpace/status/2126447223474921703",
-   "engagement": {
-    "likes": 65,
-    "reposts": 3,
-    "replies": 12,
-    "bookmarks": 60
-   },
-   "rank": 3
-  }
- ],
- "tabs": [
-  {
-   "id": "official",
-   "label": "إصدارات رسمية",
-   "kind": "official",
-   "noteHtml": "مافيش موديلات أو features كبيرة جديدة من المعامل الكبيرة من الأحد الصبح. اللي تحت بيانات وإعلانات رسمية صغيرة.",
-   "items": [
-    {
-     "titleHtml": "<bdi dir=\"ltr\">Google<\/bdi>: «الحساب اتقفل غلط، ومالوش علاقة بـ<bdi dir=\"ltr\">Antigravity<\/bdi>»",
-     "summaryHtml": "تصحيح لتحذير امبارح: <bdi dir=\"ltr\">Google<\/bdi> نزّلت بيان رسمي إن قفل حساب الـdeveloper اللي انتشر كان false positive من أنظمة كشف الاختراق، مش بسبب استخدام <bdi dir=\"ltr\">Antigravity<\/bdi> أو <bdi dir=\"ltr\">Gemini<\/bdi>. <bdi dir=\"ltr\">Sundar Pichai<\/bdi> بنفسه أكّد، وقال إن من النهارده هيوسّعوا الـSMS verification عشان الناس تحل المشكلة بنفسها في ثواني.",
-     "summary": "تصحيح لتحذير امبارح: <bdi dir=\"ltr\">Google<\/bdi> نزّلت بيان رسمي إن قفل حساب الـdeveloper اللي انتشر كان false positive من أنظمة كشف الاختراق، مش بسبب استخدام <bdi dir=\"ltr\">Antigravity<\/bdi> أو <bdi dir=\"ltr\">Gemini<\/bdi>. <bdi dir=\"ltr\">Sundar Pichai<\/bdi> بنفسه أكّد، وقال إن من النهارده هيوسّعوا الـSMS verification عشان الناس تحل المشكلة بنفسها في ثواني.",
-     "detailHtml": "صاحب الحساب نفسه رجّع حسابه وكتب إن السبب كان حساب مش مستخدم من فترة + تفعيل trial هدية <a href=\"https://x.com/itsnoahd/status/2127063986550034473\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. البيان بيقول كمان: اللي يخالف شروط <bdi dir=\"ltr\">Antigravity<\/bdi> أو <bdi dir=\"ltr\">Gemini<\/bdi> بيتقفل عليه <strong>الخدمة دي بس<\/strong> وبعد تحذير، وباقي الحساب مايتأثرش. بس الشروط نفسها لسه زي ما هي: توصيل login <bdi dir=\"ltr\">Antigravity<\/bdi> بـwrapper أو agent تاني ممنوع، وناس زي <bdi dir=\"ltr\">@aramh<\/bdi> بتشتكي إن حتى <bdi dir=\"ltr\">agy -p<\/bdi> الموثّق مخالف <a href=\"https://x.com/aramh/status/2127224411875144036\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. القصة فتحت نقاش أكبر عن اعتمادنا على حساب <bdi dir=\"ltr\">Google<\/bdi> واحد لكل حاجة؛ بوست <bdi dir=\"ltr\">Gergely Orosz<\/bdi> عليه 8,276 لايك <a href=\"https://x.com/GergelyOrosz/status/2127071550532698412\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>.",
-     "detail": "صاحب الحساب نفسه رجّع حسابه وكتب إن السبب كان حساب مش مستخدم من فترة + تفعيل trial هدية <a href=\"https://x.com/itsnoahd/status/2127063986550034473\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. البيان بيقول كمان: اللي يخالف شروط <bdi dir=\"ltr\">Antigravity<\/bdi> أو <bdi dir=\"ltr\">Gemini<\/bdi> بيتقفل عليه <strong>الخدمة دي بس<\/strong> وبعد تحذير، وباقي الحساب مايتأثرش. بس الشروط نفسها لسه زي ما هي: توصيل login <bdi dir=\"ltr\">Antigravity<\/bdi> بـwrapper أو agent تاني ممنوع، وناس زي <bdi dir=\"ltr\">@aramh<\/bdi> بتشتكي إن حتى <bdi dir=\"ltr\">agy -p<\/bdi> الموثّق مخالف <a href=\"https://x.com/aramh/status/2127224411875144036\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>. القصة فتحت نقاش أكبر عن اعتمادنا على حساب <bdi dir=\"ltr\">Google<\/bdi> واحد لكل حاجة؛ بوست <bdi dir=\"ltr\">Gergely Orosz<\/bdi> عليه 8,276 لايك <a href=\"https://x.com/GergelyOrosz/status/2127071550532698412\" target=\"_blank\" rel=\"noopener\">(البوست)<\/a>.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/NewsFromGoogle/status/2127222026578563134",
-       "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
-       "label": "المصدر: X"
+      "titleHtml": "<bdi dir=\"ltr\">Google</bdi>: «الحساب اتقفل غلط، ومالوش علاقة بـ<bdi dir=\"ltr\">Antigravity</bdi>»",
+      "summaryHtml": "تصحيح لتحذير امبارح: <bdi dir=\"ltr\">Google</bdi> نزّلت بيان رسمي إن قفل حساب الـdeveloper اللي انتشر كان false positive من أنظمة كشف الاختراق، مش بسبب استخدام <bdi dir=\"ltr\">Antigravity</bdi> أو <bdi dir=\"ltr\">Gemini</bdi>. <bdi dir=\"ltr\">Sundar Pichai</bdi> بنفسه أكّد، وقال إن من النهارده هيوسّعوا الـSMS verification عشان الناس تحل المشكلة بنفسها في ثواني.",
+      "summary": "تصحيح لتحذير امبارح: <bdi dir=\"ltr\">Google</bdi> نزّلت بيان رسمي إن قفل حساب الـdeveloper اللي انتشر كان false positive من أنظمة كشف الاختراق، مش بسبب استخدام <bdi dir=\"ltr\">Antigravity</bdi> أو <bdi dir=\"ltr\">Gemini</bdi>. <bdi dir=\"ltr\">Sundar Pichai</bdi> بنفسه أكّد، وقال إن من النهارده هيوسّعوا الـSMS verification عشان الناس تحل المشكلة بنفسها في ثواني.",
+      "detailHtml": "صاحب الحساب نفسه رجّع حسابه وكتب إن السبب كان حساب مش مستخدم من فترة + تفعيل trial هدية <a href=\"https://x.com/itsnoahd/status/2127063986550034473\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. البيان بيقول كمان: اللي يخالف شروط <bdi dir=\"ltr\">Antigravity</bdi> أو <bdi dir=\"ltr\">Gemini</bdi> بيتقفل عليه <strong>الخدمة دي بس</strong> وبعد تحذير، وباقي الحساب مايتأثرش. بس الشروط نفسها لسه زي ما هي: توصيل login <bdi dir=\"ltr\">Antigravity</bdi> بـwrapper أو agent تاني ممنوع، وناس زي <bdi dir=\"ltr\">@aramh</bdi> بتشتكي إن حتى <bdi dir=\"ltr\">agy -p</bdi> الموثّق مخالف <a href=\"https://x.com/aramh/status/2127224411875144036\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. القصة فتحت نقاش أكبر عن اعتمادنا على حساب <bdi dir=\"ltr\">Google</bdi> واحد لكل حاجة؛ بوست <bdi dir=\"ltr\">Gergely Orosz</bdi> عليه 8,276 لايك <a href=\"https://x.com/GergelyOrosz/status/2127071550532698412\" target=\"_blank\" rel=\"noopener\">(البوست)</a>.",
+      "detail": "صاحب الحساب نفسه رجّع حسابه وكتب إن السبب كان حساب مش مستخدم من فترة + تفعيل trial هدية <a href=\"https://x.com/itsnoahd/status/2127063986550034473\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. البيان بيقول كمان: اللي يخالف شروط <bdi dir=\"ltr\">Antigravity</bdi> أو <bdi dir=\"ltr\">Gemini</bdi> بيتقفل عليه <strong>الخدمة دي بس</strong> وبعد تحذير، وباقي الحساب مايتأثرش. بس الشروط نفسها لسه زي ما هي: توصيل login <bdi dir=\"ltr\">Antigravity</bdi> بـwrapper أو agent تاني ممنوع، وناس زي <bdi dir=\"ltr\">@aramh</bdi> بتشتكي إن حتى <bdi dir=\"ltr\">agy -p</bdi> الموثّق مخالف <a href=\"https://x.com/aramh/status/2127224411875144036\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. القصة فتحت نقاش أكبر عن اعتمادنا على حساب <bdi dir=\"ltr\">Google</bdi> واحد لكل حاجة؛ بوست <bdi dir=\"ltr\">Gergely Orosz</bdi> عليه 8,276 لايك <a href=\"https://x.com/GergelyOrosz/status/2127071550532698412\" target=\"_blank\" rel=\"noopener\">(البوست)</a>.",
+      "sources": [
+        {
+          "type": "x",
+          "href": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+          "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+          "label": "المصدر: X"
+        },
+        {
+          "type": "x",
+          "href": "https://x.com/sundarpichai/status/2127253022636130380",
+          "url": "https://x.com/sundarpichai/status/2127253022636130380",
+          "label": "المصدر: X"
+        },
+        {
+          "type": "official",
+          "href": "https://antigravity.google/docs/faq/",
+          "url": "https://antigravity.google/docs/faq/",
+          "label": "المصدر: الموقع الرسمي"
+        }
+      ],
+      "handle": "NewsFromGoogle",
+      "postUrl": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+      "engagement": {
+        "likes": 8505,
+        "reposts": 952,
+        "replies": 912,
+        "bookmarks": 2929
       },
-      {
-       "type": "x",
-       "href": "https://x.com/sundarpichai/status/2127253022636130380",
-       "url": "https://x.com/sundarpichai/status/2127253022636130380",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "official",
-       "href": "https://antigravity.google/docs/faq/",
-       "url": "https://antigravity.google/docs/faq/",
-       "label": "المصدر: الموقع الرسمي"
-      }
-     ],
-     "handle": "NewsFromGoogle",
-     "postUrl": "https://x.com/NewsFromGoogle/status/2127222026578563134",
-     "engagement": {
-      "likes": 8505,
-      "reposts": 952,
-      "replies": 912,
-      "bookmarks": 2929
-     }
+      "rank": 1
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">Antigravity<\/bdi> بقى فيه plugin لـ<bdi dir=\"ltr\">Gmail<\/bdi>: اكتب <bdi dir=\"ltr\">/gmail<\/bdi>",
-     "summaryHtml": "الحساب الرسمي لـ<bdi dir=\"ltr\">Antigravity<\/bdi> أعلن إنك تقدر ترتّب الـunread وتكتب ردود (والإرسال بموافقة صريحة منك) وتعمل label أو archive من جوه <bdi dir=\"ltr\">Antigravity<\/bdi>. موجود في الـplugin marketplace.",
-     "summary": "الحساب الرسمي لـ<bdi dir=\"ltr\">Antigravity<\/bdi> أعلن إنك تقدر ترتّب الـunread وتكتب ردود (والإرسال بموافقة صريحة منك) وتعمل label أو archive من جوه <bdi dir=\"ltr\">Antigravity<\/bdi>. موجود في الـplugin marketplace.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/antigravity/status/2127085180875685897",
-       "url": "https://x.com/antigravity/status/2127085180875685897",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "antigravity",
-     "postUrl": "https://x.com/antigravity/status/2127085180875685897",
-     "engagement": {
-      "likes": 2188,
-      "reposts": 115,
-      "replies": 159,
-      "bookmarks": 577
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">StepFun<\/bdi> بتعلن إن <bdi dir=\"ltr\">Step 5<\/bdi> جاي، والموديل المجهول <bdi dir=\"ltr\">HungerG<\/bdi> طلع هو",
-     "summaryHtml": "<bdi dir=\"ltr\">StepFun<\/bdi> الصينية كشفت إن <bdi dir=\"ltr\">HungerG<\/bdi>، الموديل اللي كان متاح من غير اسم على <bdi dir=\"ltr\">OpenCode<\/bdi> و<bdi dir=\"ltr\">Qoder<\/bdi>، هو نسخة مبكرة من <bdi dir=\"ltr\">Step 5<\/bdi>. لسه مافيش تاريخ إصدار أو أرقام رسمية.",
-     "summary": "<bdi dir=\"ltr\">StepFun<\/bdi> الصينية كشفت إن <bdi dir=\"ltr\">HungerG<\/bdi>، الموديل اللي كان متاح من غير اسم على <bdi dir=\"ltr\">OpenCode<\/bdi> و<bdi dir=\"ltr\">Qoder<\/bdi>، هو نسخة مبكرة من <bdi dir=\"ltr\">Step 5<\/bdi>. لسه مافيش تاريخ إصدار أو أرقام رسمية.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/StepFun_ai/status/2127248892739948792",
-       "url": "https://x.com/StepFun_ai/status/2127248892739948792",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "StepFun_ai",
-     "postUrl": "https://x.com/StepFun_ai/status/2127248892739948792",
-     "engagement": {
-      "likes": 781,
-      "reposts": 86,
-      "replies": 92,
-      "bookmarks": 89
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi> قفلت الـIPO رسميًا: حوالي 93.5 مليار دولار",
-     "summaryHtml": "بيان رسمي النهارده: الطرح اتقفل على 1.127 مليار سهم بسعر 83 دولار، والسهم بيتداول على <bdi dir=\"ltr\">Nasdaq<\/bdi> برمز <bdi dir=\"ltr\">ANT<\/bdi> من 19 نوفمبر. وفيه كمان private placement بحوالي 26 مليار دولار لشركات زي <bdi dir=\"ltr\">NVIDIA<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi>. خبر بيزنس، مالوش تأثير مباشر على الأدوات.",
-     "summary": "بيان رسمي النهارده: الطرح اتقفل على 1.127 مليار سهم بسعر 83 دولار، والسهم بيتداول على <bdi dir=\"ltr\">Nasdaq<\/bdi> برمز <bdi dir=\"ltr\">ANT<\/bdi> من 19 نوفمبر. وفيه كمان private placement بحوالي 26 مليار دولار لشركات زي <bdi dir=\"ltr\">NVIDIA<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi>. خبر بيزنس، مالوش تأثير مباشر على الأدوات.",
-     "sources": [
-      {
-       "type": "official",
-       "href": "https://www.anthropic.com/news/ipo-close",
-       "url": "https://www.anthropic.com/news/ipo-close",
-       "label": "المصدر: الموقع الرسمي"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "x",
-   "label": "من X",
-   "kind": "x",
-   "noteHtml": "الأرقام من <bdi dir=\"ltr\">X API<\/bdi> الساعة 8:20 صباح الإثنين 30 نوفمبر (توقيت القاهرة).",
-   "subsections": [
-    {
-     "id": "x-trending",
-     "label": "تريند الناس بتتكلم عنه",
-     "items": [
-      {
-       "titleHtml": "كلام كتير عن «اختراق في الـcryptanalysis» من <bdi dir=\"ltr\">Anthropic<\/bdi>، ولسه مافيش إعلان رسمي",
-       "summaryHtml": "<bdi dir=\"ltr\">Andrew Curran<\/bdi> كتب إن <bdi dir=\"ltr\">Anthropic<\/bdi> عرضت نتايج في الـlattice cryptanalysis في workshop مقفول في <bdi dir=\"ltr\">MIT<\/bdi> يوم 17 نوفمبر، وتوقّع إعلان قريب. ده <strong>تفسيره هو<\/strong>؛ لحد الصبح مافيش أي بيان من <bdi dir=\"ltr\">Anthropic<\/bdi>.",
-       "summary": "<bdi dir=\"ltr\">Andrew Curran<\/bdi> كتب إن <bdi dir=\"ltr\">Anthropic<\/bdi> عرضت نتايج في الـlattice cryptanalysis في workshop مقفول في <bdi dir=\"ltr\">MIT<\/bdi> يوم 17 نوفمبر، وتوقّع إعلان قريب. ده <strong>تفسيره هو<\/strong>؛ لحد الصبح مافيش أي بيان من <bdi dir=\"ltr\">Anthropic<\/bdi>.",
-       "detailHtml": "اللي متأكدين منه: اتعملت مجموعة جديدة اسمها <a href=\"https://cirg.org/\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">Cryptography Incident Review Group<\/bdi><\/a> من 21 cryptographer (منهم <bdi dir=\"ltr\">Dan Boneh<\/bdi> و<bdi dir=\"ltr\">Matthew Green<\/bdi>)، ومكتوب عندها «Forthcoming statement» بس؛ <bdi dir=\"ltr\">Steve Weis<\/bdi> من <bdi dir=\"ltr\">Anthropic<\/bdi> شيّر الموقع (10,430 لايك). وأستاذ <bdi dir=\"ltr\">MIT<\/bdi> <bdi dir=\"ltr\">Vinod Vaikuntanathan<\/bdi> كتب إن كتير من الإشاعات «مبالغ فيها أو غلط»، وإن لازم نبني الـcryptography على أساس أقوى في عصر الـAI (2,640 لايك). مفيش دليل على هجوم عملي على الأنظمة الحالية.",
-       "detail": "اللي متأكدين منه: اتعملت مجموعة جديدة اسمها <a href=\"https://cirg.org/\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">Cryptography Incident Review Group<\/bdi><\/a> من 21 cryptographer (منهم <bdi dir=\"ltr\">Dan Boneh<\/bdi> و<bdi dir=\"ltr\">Matthew Green<\/bdi>)، ومكتوب عندها «Forthcoming statement» بس؛ <bdi dir=\"ltr\">Steve Weis<\/bdi> من <bdi dir=\"ltr\">Anthropic<\/bdi> شيّر الموقع (10,430 لايك). وأستاذ <bdi dir=\"ltr\">MIT<\/bdi> <bdi dir=\"ltr\">Vinod Vaikuntanathan<\/bdi> كتب إن كتير من الإشاعات «مبالغ فيها أو غلط»، وإن لازم نبني الـcryptography على أساس أقوى في عصر الـAI (2,640 لايك). مفيش دليل على هجوم عملي على الأنظمة الحالية.",
-       "sources": [
+      "titleHtml": "«الـprompts بتاعتك لازم تبقى مجنونة شوية»: حوّل كل bug اتصلّح لـproperty test",
+      "summaryHtml": "بوست من <bdi dir=\"ltr\">@poteto</bdi> بقى أكتر حاجة اتعمل لها bookmark في الويك إند: بدل «صلّح البج ده»، اطلب حاجات زي «خلّيه أسرع 100 مرة»، «امسح نص الكود من غير ما حاجة تبوظ»، <strong>«حوّل كل bug صلّحناه قبل كده لـproperty test»</strong>، «لاقي كل الـinvariants المخفية وأثبتها أو هات counterexample».",
+      "summary": "بوست من <bdi dir=\"ltr\">@poteto</bdi> بقى أكتر حاجة اتعمل لها bookmark في الويك إند: بدل «صلّح البج ده»، اطلب حاجات زي «خلّيه أسرع 100 مرة»، «امسح نص الكود من غير ما حاجة تبوظ»، <strong>«حوّل كل bug صلّحناه قبل كده لـproperty test»</strong>، «لاقي كل الـinvariants المخفية وأثبتها أو هات counterexample».",
+      "detailHtml": "الأرقام: 28,963 لايك و22,254 bookmark. وبعدها بيوم نزّل نصيحة تانية اتشيّرت جامد: «حط كلمة <em>empirically</em> في الـprompt» (be empirical / prove empirically) عشان الموديل يثبت بالتشغيل مش بالكلام، وعليها 5,110 لايك و3,150 bookmark <a href=\"https://x.com/poteto/status/2127183911050690606\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. الفكرة بتكمّل <bdi dir=\"ltr\">Ephyra</bdi> اللي غطيناه امبارح: الـagent يدوّر على الـinput اللي يكسر القاعدة، وانت تحدد القاعدة.",
+      "detail": "الأرقام: 28,963 لايك و22,254 bookmark. وبعدها بيوم نزّل نصيحة تانية اتشيّرت جامد: «حط كلمة <em>empirically</em> في الـprompt» (be empirical / prove empirically) عشان الموديل يثبت بالتشغيل مش بالكلام، وعليها 5,110 لايك و3,150 bookmark <a href=\"https://x.com/poteto/status/2127183911050690606\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. الفكرة بتكمّل <bdi dir=\"ltr\">Ephyra</bdi> اللي غطيناه امبارح: الـagent يدوّر على الـinput اللي يكسر القاعدة، وانت تحدد القاعدة.",
+      "sources": [
         {
-         "type": "x",
-         "href": "https://x.com/AndrewCurran_/status/2127127873802911864",
-         "url": "https://x.com/AndrewCurran_/status/2127127873802911864",
-         "label": "المصدر: X"
-        },
-        {
-         "type": "x",
-         "href": "https://x.com/Vinod_MIT/status/2127039884200468856",
-         "url": "https://x.com/Vinod_MIT/status/2127039884200468856",
-         "label": "المصدر: X"
-        },
-        {
-         "type": "x",
-         "href": "https://x.com/sweis/status/2126956656768799014",
-         "url": "https://x.com/sweis/status/2126956656768799014",
-         "label": "المصدر: X"
+          "type": "x",
+          "href": "https://x.com/poteto/status/2126754224843473374",
+          "url": "https://x.com/poteto/status/2126754224843473374",
+          "label": "المصدر: X"
         }
-       ],
-       "handle": "AndrewCurran_",
-       "postUrl": "https://x.com/AndrewCurran_/status/2127127873802911864",
-       "engagement": {
-        "likes": 13538,
-        "reposts": 2264,
-        "replies": 679,
-        "bookmarks": 9800
-       }
-      },
-      {
-       "titleHtml": "<bdi dir=\"ltr\">Simon Willison<\/bdi>: «98% من الكود بيكتبه الـAI، وعمري ما اشتغلت بالجهد ده»",
-       "summaryHtml": "في حلقته على بودكاست <bdi dir=\"ltr\">Lenny<\/bdi>: الحاجات السهلة خلصت، وكل اللي فاضل قرارات «load-bearing». الأدوات اديته jetpack بس الشغل بقى أصعب ذهنيًا. الكلام ده فتح نقاش كبير عن مستقبل شغل الـsoftware.",
-       "summary": "في حلقته على بودكاست <bdi dir=\"ltr\">Lenny<\/bdi>: الحاجات السهلة خلصت، وكل اللي فاضل قرارات «load-bearing». الأدوات اديته jetpack بس الشغل بقى أصعب ذهنيًا. الكلام ده فتح نقاش كبير عن مستقبل شغل الـsoftware.",
-       "sources": [
-        {
-         "type": "x",
-         "href": "https://x.com/lennysan/status/2127183361907245554",
-         "url": "https://x.com/lennysan/status/2127183361907245554",
-         "label": "المصدر: X"
-        },
-        {
-         "type": "x",
-         "href": "https://x.com/lennysan/status/2127139254367338638",
-         "url": "https://x.com/lennysan/status/2127139254367338638",
-         "label": "المصدر: X"
-        }
-       ],
-       "handle": "lennysan",
-       "postUrl": "https://x.com/lennysan/status/2127183361907245554",
-       "engagement": {
-        "likes": 373,
-        "reposts": 36,
-        "replies": 46,
-        "bookmarks": 191
-       }
-      }
-     ]
-    },
-    {
-     "id": "x-workflows",
-     "label": "Workflows",
-     "items": [
-      {
-       "titleHtml": "لو الـe2e بتاعك بيكلّم LLM حقيقي، انت بتختبر الـprovider مش الأبلكيشن",
-       "summaryHtml": "سجّل 5-10 ردود حقيقية مرة واحدة واستخدمها كـfixtures (record/replay)، وسيب smoke test واحد بالليل على الموديل الحقيقي يمسك تغييرات الـAPI. traction صغير.",
-       "summary": "سجّل 5-10 ردود حقيقية مرة واحدة واستخدمها كـfixtures (record/replay)، وسيب smoke test واحد بالليل على الموديل الحقيقي يمسك تغييرات الـAPI. traction صغير.",
-       "sources": [
-        {
-         "type": "x",
-         "href": "https://x.com/ymgbuilds/status/2127119438000312482",
-         "url": "https://x.com/ymgbuilds/status/2127119438000312482",
-         "label": "المصدر: X"
-        }
-       ],
-       "handle": "ymgbuilds",
-       "postUrl": "https://x.com/ymgbuilds/status/2127119438000312482",
-       "engagement": {
-        "likes": 4,
-        "replies": 4
-       }
-      }
-     ]
-    },
-    {
-     "id": "x-rules",
-     "label": "Rules وprompts",
-     "items": [
-      {
-       "titleHtml": "prompts «مجنونة» شوية: من «صلّح» لـ«أثبت»",
-       "summaryHtml": "«turn every bug we've ever fixed into a property test» و«find all implicit invariants». ومعاها نصيحة «be empirical» (5,110 لايك).",
-       "summary": "«turn every bug we've ever fixed into a property test» و«find all implicit invariants». ومعاها نصيحة «be empirical» (5,110 لايك).",
-       "sources": [
-        {
-         "type": "x",
-         "href": "https://x.com/poteto/status/2126754224843473374",
-         "url": "https://x.com/poteto/status/2126754224843473374",
-         "label": "المصدر: X"
-        },
-        {
-         "type": "x",
-         "href": "https://x.com/poteto/status/2127183911050690606",
-         "url": "https://x.com/poteto/status/2127183911050690606",
-         "label": "المصدر: X"
-        }
-       ],
-       "handle": "poteto",
-       "postUrl": "https://x.com/poteto/status/2126754224843473374",
-       "engagement": {
+      ],
+      "handle": "poteto",
+      "postUrl": "https://x.com/poteto/status/2126754224843473374",
+      "engagement": {
         "likes": 28963,
         "reposts": 1628,
         "replies": 941,
         "bookmarks": 22254
-       }
       },
-      {
-       "titleHtml": "قاعدتين في <bdi dir=\"ltr\">CLAUDE.md<\/bdi> وفّروا 89% من الـtokens في تستات <bdi dir=\"ltr\">Playwright<\/bdi>",
-       "summaryHtml": "الـagent كان بيحط 42,800 token من الـaccessibility tree في الـcontext ويفضل يعمل login. الحل: (1) <bdi dir=\"ltr\">npx playwright test --reporter=line<\/bdi> عشان الـfailures بس تدخل الـcontext، (2) احفظ الـcookies في <bdi dir=\"ltr\">storageState.json<\/bdi> عشان الـagent مايلمسش فورم الـlogin. traction صغير بس مفيد جدًا.",
-       "summary": "الـagent كان بيحط 42,800 token من الـaccessibility tree في الـcontext ويفضل يعمل login. الحل: (1) <bdi dir=\"ltr\">npx playwright test --reporter=line<\/bdi> عشان الـfailures بس تدخل الـcontext، (2) احفظ الـcookies في <bdi dir=\"ltr\">storageState.json<\/bdi> عشان الـagent مايلمسش فورم الـlogin. traction صغير بس مفيد جدًا.",
-       "sources": [
+      "rank": 2
+    },
+    {
+      "titleHtml": "<bdi dir=\"ltr\">Pinky</bdi>: الـcoding agent بيمسك موبايل حقيقي (iPhone وAndroid) عن طريق MCP",
+      "summaryHtml": "برنامج مجاني open source (<bdi dir=\"ltr\">Apache-2.0</bdi>) من <bdi dir=\"ltr\">DIYgod</bdi> (صاحب <bdi dir=\"ltr\">RSSHub</bdi>) بيخلّي <bdi dir=\"ltr\">Claude Code</bdi> أو <bdi dir=\"ltr\">Codex</bdi> أو <bdi dir=\"ltr\">Cursor</bdi> يشوف الشاشة ويدوس ويكتب على موبايل حقيقي أو emulator، وانت بتتفرج من الكمبيوتر وتقدر تاخد التحكم في أي وقت.",
+      "summary": "برنامج مجاني open source (<bdi dir=\"ltr\">Apache-2.0</bdi>) من <bdi dir=\"ltr\">DIYgod</bdi> (صاحب <bdi dir=\"ltr\">RSSHub</bdi>) بيخلّي <bdi dir=\"ltr\">Claude Code</bdi> أو <bdi dir=\"ltr\">Codex</bdi> أو <bdi dir=\"ltr\">Cursor</bdi> يشوف الشاشة ويدوس ويكتب على موبايل حقيقي أو emulator، وانت بتتفرج من الكمبيوتر وتقدر تاخد التحكم في أي وقت.",
+      "detailHtml": "الـapprovals (زي الدفع) بيفرضها الـgateway بتاع <bdi dir=\"ltr\">Pinky</bdi> نفسه، مش مجرد تعليمات للـagent، وكل run بيتسجّل عشان ترجعله. بيدعم Android من 10 لـ17، وiPhone من iOS 16 (النسخ القديمة بتستخدم <bdi dir=\"ltr\">WebDriverAgent</bdi> زي <bdi dir=\"ltr\">Appium</bdi>). الـrepo عليه 2,896 نجمة (من <bdi dir=\"ltr\">GitHub API</bdi> الصبح) ومكتوب إنه لسه pre-alpha. الكلام عنه كبر في الويك إند، بس الـtraction على X لسه صغير (أكبر بوست 65 لايك).",
+      "detail": "الـapprovals (زي الدفع) بيفرضها الـgateway بتاع <bdi dir=\"ltr\">Pinky</bdi> نفسه، مش مجرد تعليمات للـagent، وكل run بيتسجّل عشان ترجعله. بيدعم Android من 10 لـ17، وiPhone من iOS 16 (النسخ القديمة بتستخدم <bdi dir=\"ltr\">WebDriverAgent</bdi> زي <bdi dir=\"ltr\">Appium</bdi>). الـrepo عليه 2,896 نجمة (من <bdi dir=\"ltr\">GitHub API</bdi> الصبح) ومكتوب إنه لسه pre-alpha. الكلام عنه كبر في الويك إند، بس الـtraction على X لسه صغير (أكبر بوست 65 لايك).",
+      "sources": [
         {
-         "type": "x",
-         "href": "https://x.com/MoyuCapital/status/2127022167204450343",
-         "url": "https://x.com/MoyuCapital/status/2127022167204450343",
-         "label": "المصدر: X"
+          "type": "github",
+          "href": "https://github.com/DIYgod/pinky",
+          "url": "https://github.com/DIYgod/pinky",
+          "label": "المصدر: GitHub"
+        },
+        {
+          "type": "x",
+          "href": "https://x.com/RoundtableSpace/status/2126447223474921703",
+          "url": "https://x.com/RoundtableSpace/status/2126447223474921703",
+          "label": "المصدر: X"
         }
-       ],
-       "handle": "MoyuCapital",
-       "postUrl": "https://x.com/MoyuCapital/status/2127022167204450343",
-       "engagement": {
-        "likes": 4,
-        "replies": 4,
-        "bookmarks": 2
-       }
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "github",
-   "label": "تريند GitHub",
-   "kind": "github",
-   "noteHtml": "من <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending<\/bdi><\/a> (daily وweekly) الساعة 8:15 صباح الإثنين 30 نوفمبر (توقيت القاهرة). أعلى الـdaily (<bdi dir=\"ltr\">Claude-BugHunter<\/bdi> و<bdi dir=\"ltr\">superpowers<\/bdi> و<bdi dir=\"ltr\">CLI-Anything<\/bdi>) والـweekly (<bdi dir=\"ltr\">plannotator<\/bdi> و<bdi dir=\"ltr\">stitch-skills<\/bdi>) اتغطّوا قبل كده، فدول الجديد. النجوم من <bdi dir=\"ltr\">GitHub API<\/bdi>.",
-   "items": [
-    {
-     "titleHtml": "<bdi dir=\"ltr\">DIYgod/pinky<\/bdi>",
-     "summaryHtml": "الـagent يتحكم في iPhone أو Android حقيقي عن طريق MCP، مع approvals وتسجيل لكل run. (مش من صفحة التريند، انتشر على X)",
-     "summary": "الـagent يتحكم في iPhone أو Android حقيقي عن طريق MCP، مع approvals وتسجيل لكل run. (مش من صفحة التريند، انتشر على X)",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/DIYgod/pinky",
-       "url": "https://github.com/DIYgod/pinky",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 2896
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">zhouxiaoka/autoclip<\/bdi>",
-     "summaryHtml": "بديل open source لـOpusClip: بيقطّع الفيديوهات الطويلة لـshorts بالـAI محليًا، وفيه MCP server.",
-     "summary": "بديل open source لـOpusClip: بيقطّع الفيديوهات الطويلة لـshorts بالـAI محليًا، وفيه MCP server.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/zhouxiaoka/autoclip",
-       "url": "https://github.com/zhouxiaoka/autoclip",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 18877,
-     "starsToday": 557
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">kajisho5/ffmpeg-skill<\/bdi>",
-     "summaryHtml": "42 tool من <bdi dir=\"ltr\">FFmpeg<\/bdi> لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Cursor<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> (قص، captions، loudness) مع MCP server، من غير cloud.",
-     "summary": "42 tool من <bdi dir=\"ltr\">FFmpeg<\/bdi> لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Cursor<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> (قص، captions، loudness) مع MCP server، من غير cloud.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/kajisho5/ffmpeg-skill",
-       "url": "https://github.com/kajisho5/ffmpeg-skill",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 12758
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">meta/astryx<\/bdi>",
-     "summaryHtml": "design system open source من <bdi dir=\"ltr\">Meta<\/bdi> معمول عشان الـagents تستخدمه.",
-     "summary": "design system open source من <bdi dir=\"ltr\">Meta<\/bdi> معمول عشان الـagents تستخدمه.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/meta/astryx",
-       "url": "https://github.com/meta/astryx",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 33943
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">ag-ui-protocol/ag-ui<\/bdi>",
-     "summaryHtml": "بروتوكول AG-UI لربط الـagents بالـfrontend (Agent-User Interaction).",
-     "summary": "بروتوكول AG-UI لربط الـagents بالـfrontend (Agent-User Interaction).",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/ag-ui-protocol/ag-ui",
-       "url": "https://github.com/ag-ui-protocol/ag-ui",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 22191
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">obsidianmd/obsidian-skills<\/bdi>",
-     "summaryHtml": "skills رسمية من <bdi dir=\"ltr\">Obsidian<\/bdi> تعلّم الـagent يتعامل مع Markdown وBases وJSON Canvas.",
-     "summary": "skills رسمية من <bdi dir=\"ltr\">Obsidian<\/bdi> تعلّم الـagent يتعامل مع Markdown وBases وJSON Canvas.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/obsidianmd/obsidian-skills",
-       "url": "https://github.com/obsidianmd/obsidian-skills",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 55121
-    }
-   ]
-  },
-  {
-   "id": "qa",
-   "label": "أدوات QA",
-   "kind": "tool",
-   "items": [
-    {
-     "titleHtml": "<bdi dir=\"ltr\">Pinky<\/bdi> للـmobile testing بالـagent",
-     "summaryHtml": "أقرب حاجة لـ«<bdi dir=\"ltr\">Appium<\/bdi> بس الـagent هو اللي بيسوق»: الـagent يمشي في flow على الموبايل، والـgateway يوقف الخطوات الخطر لحد ما توافق، وتقدر ترجع لتسجيل الـrun. مناسب للـexploratory testing مش بديل للـregression suite.",
-     "summary": "أقرب حاجة لـ«<bdi dir=\"ltr\">Appium<\/bdi> بس الـagent هو اللي بيسوق»: الـagent يمشي في flow على الموبايل، والـgateway يوقف الخطوات الخطر لحد ما توافق، وتقدر ترجع لتسجيل الـrun. مناسب للـexploratory testing مش بديل للـregression suite.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/DIYgod/pinky",
-       "url": "https://github.com/DIYgod/pinky",
-       "label": "المصدر: GitHub"
+      ],
+      "handle": "RoundtableSpace",
+      "postUrl": "https://x.com/RoundtableSpace/status/2126447223474921703",
+      "engagement": {
+        "likes": 65,
+        "reposts": 3,
+        "replies": 12,
+        "bookmarks": 60
       },
-      {
-       "type": "x",
-       "href": "https://x.com/RoundtableSpace/status/2126447223474921703",
-       "url": "https://x.com/RoundtableSpace/status/2126447223474921703",
-       "label": "المصدر: X"
-      }
-     ]
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">codexqa<\/bdi>: 11 skill للـverification قبل الـmerge",
-     "summaryHtml": "skills محلية لـ<bdi dir=\"ltr\">Cursor<\/bdi> و<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>: change impact، code review، defect scan، توليد test cases، test data، browser replay، وRCA. الـREADME بيقول 7/7 في blind test بس هو run واحد مش benchmark، والـrepo عليه 341 نجمة بس.",
-     "summary": "skills محلية لـ<bdi dir=\"ltr\">Cursor<\/bdi> و<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>: change impact، code review، defect scan، توليد test cases، test data، browser replay، وRCA. الـREADME بيقول 7/7 في blind test بس هو run واحد مش benchmark، والـrepo عليه 341 نجمة بس.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/openqa-cn/codexqa",
-       "url": "https://github.com/openqa-cn/codexqa",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 341
-    },
-    {
-     "titleHtml": "خلّي الـagent يشوف الـfailures بس",
-     "summaryHtml": "نفس فكرة الـ<bdi dir=\"ltr\">Playwright<\/bdi> تنفع في <bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">SHAFT<\/bdi>: reporter مختصر، وauth جاهز قبل التست، عشان الـagent مايضيّعش الـcontext.",
-     "summary": "نفس فكرة الـ<bdi dir=\"ltr\">Playwright<\/bdi> تنفع في <bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">SHAFT<\/bdi>: reporter مختصر، وauth جاهز قبل التست، عشان الـagent مايضيّعش الـcontext.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/MoyuCapital/status/2127022167204450343",
-       "url": "https://x.com/MoyuCapital/status/2127022167204450343",
-       "label": "المصدر: X"
-      }
-     ]
+      "rank": 3
     }
-   ]
-  },
-  {
-   "id": "tester",
-   "label": "مفيد لشغلك",
-   "kind": "official",
-   "items": [
+  ],
+  "tabs": [
     {
-     "titleHtml": "جرّب <bdi dir=\"ltr\">Pinky<\/bdi> على emulator جنب <bdi dir=\"ltr\">Appium<\/bdi>",
-     "summaryHtml": "شغّل <bdi dir=\"ltr\">Pinky<\/bdi> على Android emulator، وصّله بالـagent بتاعك، واطلب منه يمشي في flow واحد (login → عملية أساسية) ويكتب bug report بالـscreenshots. قارن اللي لقاه بالـsuite بتاعك. ماتوصّلوش بموبايلك الشخصي في الأول.",
-     "summary": "شغّل <bdi dir=\"ltr\">Pinky<\/bdi> على Android emulator، وصّله بالـagent بتاعك، واطلب منه يمشي في flow واحد (login → عملية أساسية) ويكتب bug report بالـscreenshots. قارن اللي لقاه بالـsuite بتاعك. ماتوصّلوش بموبايلك الشخصي في الأول.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/DIYgod/pinky",
-       "url": "https://github.com/DIYgod/pinky",
-       "label": "المصدر: GitHub"
-      }
-     ]
+      "id": "official",
+      "label": "إصدارات رسمية",
+      "kind": "official",
+      "noteHtml": "مافيش موديلات أو features كبيرة جديدة من المعامل الكبيرة من الأحد الصبح. اللي تحت بيانات وإعلانات رسمية صغيرة.",
+      "items": [
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Google</bdi>: «الحساب اتقفل غلط، ومالوش علاقة بـ<bdi dir=\"ltr\">Antigravity</bdi>»",
+          "summaryHtml": "تصحيح لتحذير امبارح: <bdi dir=\"ltr\">Google</bdi> نزّلت بيان رسمي إن قفل حساب الـdeveloper اللي انتشر كان false positive من أنظمة كشف الاختراق، مش بسبب استخدام <bdi dir=\"ltr\">Antigravity</bdi> أو <bdi dir=\"ltr\">Gemini</bdi>. <bdi dir=\"ltr\">Sundar Pichai</bdi> بنفسه أكّد، وقال إن من النهارده هيوسّعوا الـSMS verification عشان الناس تحل المشكلة بنفسها في ثواني.",
+          "summary": "تصحيح لتحذير امبارح: <bdi dir=\"ltr\">Google</bdi> نزّلت بيان رسمي إن قفل حساب الـdeveloper اللي انتشر كان false positive من أنظمة كشف الاختراق، مش بسبب استخدام <bdi dir=\"ltr\">Antigravity</bdi> أو <bdi dir=\"ltr\">Gemini</bdi>. <bdi dir=\"ltr\">Sundar Pichai</bdi> بنفسه أكّد، وقال إن من النهارده هيوسّعوا الـSMS verification عشان الناس تحل المشكلة بنفسها في ثواني.",
+          "detailHtml": "صاحب الحساب نفسه رجّع حسابه وكتب إن السبب كان حساب مش مستخدم من فترة + تفعيل trial هدية <a href=\"https://x.com/itsnoahd/status/2127063986550034473\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. البيان بيقول كمان: اللي يخالف شروط <bdi dir=\"ltr\">Antigravity</bdi> أو <bdi dir=\"ltr\">Gemini</bdi> بيتقفل عليه <strong>الخدمة دي بس</strong> وبعد تحذير، وباقي الحساب مايتأثرش. بس الشروط نفسها لسه زي ما هي: توصيل login <bdi dir=\"ltr\">Antigravity</bdi> بـwrapper أو agent تاني ممنوع، وناس زي <bdi dir=\"ltr\">@aramh</bdi> بتشتكي إن حتى <bdi dir=\"ltr\">agy -p</bdi> الموثّق مخالف <a href=\"https://x.com/aramh/status/2127224411875144036\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. القصة فتحت نقاش أكبر عن اعتمادنا على حساب <bdi dir=\"ltr\">Google</bdi> واحد لكل حاجة؛ بوست <bdi dir=\"ltr\">Gergely Orosz</bdi> عليه 8,276 لايك <a href=\"https://x.com/GergelyOrosz/status/2127071550532698412\" target=\"_blank\" rel=\"noopener\">(البوست)</a>.",
+          "detail": "صاحب الحساب نفسه رجّع حسابه وكتب إن السبب كان حساب مش مستخدم من فترة + تفعيل trial هدية <a href=\"https://x.com/itsnoahd/status/2127063986550034473\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. البيان بيقول كمان: اللي يخالف شروط <bdi dir=\"ltr\">Antigravity</bdi> أو <bdi dir=\"ltr\">Gemini</bdi> بيتقفل عليه <strong>الخدمة دي بس</strong> وبعد تحذير، وباقي الحساب مايتأثرش. بس الشروط نفسها لسه زي ما هي: توصيل login <bdi dir=\"ltr\">Antigravity</bdi> بـwrapper أو agent تاني ممنوع، وناس زي <bdi dir=\"ltr\">@aramh</bdi> بتشتكي إن حتى <bdi dir=\"ltr\">agy -p</bdi> الموثّق مخالف <a href=\"https://x.com/aramh/status/2127224411875144036\" target=\"_blank\" rel=\"noopener\">(البوست)</a>. القصة فتحت نقاش أكبر عن اعتمادنا على حساب <bdi dir=\"ltr\">Google</bdi> واحد لكل حاجة؛ بوست <bdi dir=\"ltr\">Gergely Orosz</bdi> عليه 8,276 لايك <a href=\"https://x.com/GergelyOrosz/status/2127071550532698412\" target=\"_blank\" rel=\"noopener\">(البوست)</a>.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+              "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+              "label": "المصدر: X"
+            },
+            {
+              "type": "x",
+              "href": "https://x.com/sundarpichai/status/2127253022636130380",
+              "url": "https://x.com/sundarpichai/status/2127253022636130380",
+              "label": "المصدر: X"
+            },
+            {
+              "type": "official",
+              "href": "https://antigravity.google/docs/faq/",
+              "url": "https://antigravity.google/docs/faq/",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ],
+          "handle": "NewsFromGoogle",
+          "postUrl": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+          "engagement": {
+            "likes": 8505,
+            "reposts": 952,
+            "replies": 912,
+            "bookmarks": 2929
+          }
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Antigravity</bdi> بقى فيه plugin لـ<bdi dir=\"ltr\">Gmail</bdi>: اكتب <bdi dir=\"ltr\">/gmail</bdi>",
+          "summaryHtml": "الحساب الرسمي لـ<bdi dir=\"ltr\">Antigravity</bdi> أعلن إنك تقدر ترتّب الـunread وتكتب ردود (والإرسال بموافقة صريحة منك) وتعمل label أو archive من جوه <bdi dir=\"ltr\">Antigravity</bdi>. موجود في الـplugin marketplace.",
+          "summary": "الحساب الرسمي لـ<bdi dir=\"ltr\">Antigravity</bdi> أعلن إنك تقدر ترتّب الـunread وتكتب ردود (والإرسال بموافقة صريحة منك) وتعمل label أو archive من جوه <bdi dir=\"ltr\">Antigravity</bdi>. موجود في الـplugin marketplace.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/antigravity/status/2127085180875685897",
+              "url": "https://x.com/antigravity/status/2127085180875685897",
+              "label": "المصدر: X"
+            }
+          ],
+          "handle": "antigravity",
+          "postUrl": "https://x.com/antigravity/status/2127085180875685897",
+          "engagement": {
+            "likes": 2188,
+            "reposts": 115,
+            "replies": 159,
+            "bookmarks": 577
+          }
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">StepFun</bdi> بتعلن إن <bdi dir=\"ltr\">Step 5</bdi> جاي، والموديل المجهول <bdi dir=\"ltr\">HungerG</bdi> طلع هو",
+          "summaryHtml": "<bdi dir=\"ltr\">StepFun</bdi> الصينية كشفت إن <bdi dir=\"ltr\">HungerG</bdi>، الموديل اللي كان متاح من غير اسم على <bdi dir=\"ltr\">OpenCode</bdi> و<bdi dir=\"ltr\">Qoder</bdi>، هو نسخة مبكرة من <bdi dir=\"ltr\">Step 5</bdi>. لسه مافيش تاريخ إصدار أو أرقام رسمية.",
+          "summary": "<bdi dir=\"ltr\">StepFun</bdi> الصينية كشفت إن <bdi dir=\"ltr\">HungerG</bdi>، الموديل اللي كان متاح من غير اسم على <bdi dir=\"ltr\">OpenCode</bdi> و<bdi dir=\"ltr\">Qoder</bdi>، هو نسخة مبكرة من <bdi dir=\"ltr\">Step 5</bdi>. لسه مافيش تاريخ إصدار أو أرقام رسمية.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/StepFun_ai/status/2127248892739948792",
+              "url": "https://x.com/StepFun_ai/status/2127248892739948792",
+              "label": "المصدر: X"
+            }
+          ],
+          "handle": "StepFun_ai",
+          "postUrl": "https://x.com/StepFun_ai/status/2127248892739948792",
+          "engagement": {
+            "likes": 781,
+            "reposts": 86,
+            "replies": 92,
+            "bookmarks": 89
+          }
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Anthropic</bdi> قفلت الـIPO رسميًا: حوالي 93.5 مليار دولار",
+          "summaryHtml": "بيان رسمي النهارده: الطرح اتقفل على 1.127 مليار سهم بسعر 83 دولار، والسهم بيتداول على <bdi dir=\"ltr\">Nasdaq</bdi> برمز <bdi dir=\"ltr\">ANT</bdi> من 19 نوفمبر. وفيه كمان private placement بحوالي 26 مليار دولار لشركات زي <bdi dir=\"ltr\">NVIDIA</bdi> و<bdi dir=\"ltr\">Microsoft</bdi> و<bdi dir=\"ltr\">Google</bdi>. خبر بيزنس، مالوش تأثير مباشر على الأدوات.",
+          "summary": "بيان رسمي النهارده: الطرح اتقفل على 1.127 مليار سهم بسعر 83 دولار، والسهم بيتداول على <bdi dir=\"ltr\">Nasdaq</bdi> برمز <bdi dir=\"ltr\">ANT</bdi> من 19 نوفمبر. وفيه كمان private placement بحوالي 26 مليار دولار لشركات زي <bdi dir=\"ltr\">NVIDIA</bdi> و<bdi dir=\"ltr\">Microsoft</bdi> و<bdi dir=\"ltr\">Google</bdi>. خبر بيزنس، مالوش تأثير مباشر على الأدوات.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://www.anthropic.com/news/ipo-close",
+              "url": "https://www.anthropic.com/news/ipo-close",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        }
+      ]
     },
     {
-     "titleHtml": "حوّل آخر 10 bugs لتستات",
-     "summaryHtml": "خد آخر 10 tickets اتقفلت، واطلب من الـagent يحوّل كل واحدة لـregression test في <bdi dir=\"ltr\">Rest Assured<\/bdi>، واللي ينفع منها لـproperty test بـ<bdi dir=\"ltr\">jqwik<\/bdi>. وزوّد في الـprompt «prove empirically»: يشغّل التست على النسخة القديمة ويثبت إنه بيفشل.",
-     "summary": "خد آخر 10 tickets اتقفلت، واطلب من الـagent يحوّل كل واحدة لـregression test في <bdi dir=\"ltr\">Rest Assured<\/bdi>، واللي ينفع منها لـproperty test بـ<bdi dir=\"ltr\">jqwik<\/bdi>. وزوّد في الـprompt «prove empirically»: يشغّل التست على النسخة القديمة ويثبت إنه بيفشل.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/poteto/status/2126754224843473374",
-       "url": "https://x.com/poteto/status/2126754224843473374",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "official",
-       "href": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
-       "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
-       "label": "المصدر: الموقع الرسمي"
-      }
-     ]
+      "id": "x",
+      "label": "من X",
+      "kind": "x",
+      "noteHtml": "الأرقام من <bdi dir=\"ltr\">X API</bdi> الساعة 8:20 صباح الإثنين 30 نوفمبر (توقيت القاهرة).",
+      "subsections": [
+        {
+          "id": "x-trending",
+          "label": "تريند الناس بتتكلم عنه",
+          "items": [
+            {
+              "titleHtml": "كلام كتير عن «اختراق في الـcryptanalysis» من <bdi dir=\"ltr\">Anthropic</bdi>، ولسه مافيش إعلان رسمي",
+              "summaryHtml": "<bdi dir=\"ltr\">Andrew Curran</bdi> كتب إن <bdi dir=\"ltr\">Anthropic</bdi> عرضت نتايج في الـlattice cryptanalysis في workshop مقفول في <bdi dir=\"ltr\">MIT</bdi> يوم 17 نوفمبر، وتوقّع إعلان قريب. ده <strong>تفسيره هو</strong>؛ لحد الصبح مافيش أي بيان من <bdi dir=\"ltr\">Anthropic</bdi>.",
+              "summary": "<bdi dir=\"ltr\">Andrew Curran</bdi> كتب إن <bdi dir=\"ltr\">Anthropic</bdi> عرضت نتايج في الـlattice cryptanalysis في workshop مقفول في <bdi dir=\"ltr\">MIT</bdi> يوم 17 نوفمبر، وتوقّع إعلان قريب. ده <strong>تفسيره هو</strong>؛ لحد الصبح مافيش أي بيان من <bdi dir=\"ltr\">Anthropic</bdi>.",
+              "detailHtml": "اللي متأكدين منه: اتعملت مجموعة جديدة اسمها <a href=\"https://cirg.org/\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">Cryptography Incident Review Group</bdi></a> من 21 cryptographer (منهم <bdi dir=\"ltr\">Dan Boneh</bdi> و<bdi dir=\"ltr\">Matthew Green</bdi>)، ومكتوب عندها «Forthcoming statement» بس؛ <bdi dir=\"ltr\">Steve Weis</bdi> من <bdi dir=\"ltr\">Anthropic</bdi> شيّر الموقع (10,430 لايك). وأستاذ <bdi dir=\"ltr\">MIT</bdi> <bdi dir=\"ltr\">Vinod Vaikuntanathan</bdi> كتب إن كتير من الإشاعات «مبالغ فيها أو غلط»، وإن لازم نبني الـcryptography على أساس أقوى في عصر الـAI (2,640 لايك). مفيش دليل على هجوم عملي على الأنظمة الحالية.",
+              "detail": "اللي متأكدين منه: اتعملت مجموعة جديدة اسمها <a href=\"https://cirg.org/\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">Cryptography Incident Review Group</bdi></a> من 21 cryptographer (منهم <bdi dir=\"ltr\">Dan Boneh</bdi> و<bdi dir=\"ltr\">Matthew Green</bdi>)، ومكتوب عندها «Forthcoming statement» بس؛ <bdi dir=\"ltr\">Steve Weis</bdi> من <bdi dir=\"ltr\">Anthropic</bdi> شيّر الموقع (10,430 لايك). وأستاذ <bdi dir=\"ltr\">MIT</bdi> <bdi dir=\"ltr\">Vinod Vaikuntanathan</bdi> كتب إن كتير من الإشاعات «مبالغ فيها أو غلط»، وإن لازم نبني الـcryptography على أساس أقوى في عصر الـAI (2,640 لايك). مفيش دليل على هجوم عملي على الأنظمة الحالية.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/AndrewCurran_/status/2127127873802911864",
+                  "url": "https://x.com/AndrewCurran_/status/2127127873802911864",
+                  "label": "المصدر: X"
+                },
+                {
+                  "type": "x",
+                  "href": "https://x.com/Vinod_MIT/status/2127039884200468856",
+                  "url": "https://x.com/Vinod_MIT/status/2127039884200468856",
+                  "label": "المصدر: X"
+                },
+                {
+                  "type": "x",
+                  "href": "https://x.com/sweis/status/2126956656768799014",
+                  "url": "https://x.com/sweis/status/2126956656768799014",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "AndrewCurran_",
+              "postUrl": "https://x.com/AndrewCurran_/status/2127127873802911864",
+              "engagement": {
+                "likes": 13538,
+                "reposts": 2264,
+                "replies": 679,
+                "bookmarks": 9800
+              }
+            },
+            {
+              "titleHtml": "<bdi dir=\"ltr\">Simon Willison</bdi>: «98% من الكود بيكتبه الـAI، وعمري ما اشتغلت بالجهد ده»",
+              "summaryHtml": "في حلقته على بودكاست <bdi dir=\"ltr\">Lenny</bdi>: الحاجات السهلة خلصت، وكل اللي فاضل قرارات «load-bearing». الأدوات اديته jetpack بس الشغل بقى أصعب ذهنيًا. الكلام ده فتح نقاش كبير عن مستقبل شغل الـsoftware.",
+              "summary": "في حلقته على بودكاست <bdi dir=\"ltr\">Lenny</bdi>: الحاجات السهلة خلصت، وكل اللي فاضل قرارات «load-bearing». الأدوات اديته jetpack بس الشغل بقى أصعب ذهنيًا. الكلام ده فتح نقاش كبير عن مستقبل شغل الـsoftware.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/lennysan/status/2127183361907245554",
+                  "url": "https://x.com/lennysan/status/2127183361907245554",
+                  "label": "المصدر: X"
+                },
+                {
+                  "type": "x",
+                  "href": "https://x.com/lennysan/status/2127139254367338638",
+                  "url": "https://x.com/lennysan/status/2127139254367338638",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "lennysan",
+              "postUrl": "https://x.com/lennysan/status/2127183361907245554",
+              "engagement": {
+                "likes": 373,
+                "reposts": 36,
+                "replies": 46,
+                "bookmarks": 191
+              }
+            }
+          ]
+        },
+        {
+          "id": "x-workflows",
+          "label": "Workflows",
+          "items": [
+            {
+              "titleHtml": "لو الـe2e بتاعك بيكلّم LLM حقيقي، انت بتختبر الـprovider مش الأبلكيشن",
+              "summaryHtml": "سجّل 5-10 ردود حقيقية مرة واحدة واستخدمها كـfixtures (record/replay)، وسيب smoke test واحد بالليل على الموديل الحقيقي يمسك تغييرات الـAPI. traction صغير.",
+              "summary": "سجّل 5-10 ردود حقيقية مرة واحدة واستخدمها كـfixtures (record/replay)، وسيب smoke test واحد بالليل على الموديل الحقيقي يمسك تغييرات الـAPI. traction صغير.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/ymgbuilds/status/2127119438000312482",
+                  "url": "https://x.com/ymgbuilds/status/2127119438000312482",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "ymgbuilds",
+              "postUrl": "https://x.com/ymgbuilds/status/2127119438000312482",
+              "engagement": {
+                "likes": 4,
+                "replies": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "x-rules",
+          "label": "Rules وprompts",
+          "items": [
+            {
+              "titleHtml": "prompts «مجنونة» شوية: من «صلّح» لـ«أثبت»",
+              "summaryHtml": "«turn every bug we've ever fixed into a property test» و«find all implicit invariants». ومعاها نصيحة «be empirical» (5,110 لايك).",
+              "summary": "«turn every bug we've ever fixed into a property test» و«find all implicit invariants». ومعاها نصيحة «be empirical» (5,110 لايك).",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/poteto/status/2126754224843473374",
+                  "url": "https://x.com/poteto/status/2126754224843473374",
+                  "label": "المصدر: X"
+                },
+                {
+                  "type": "x",
+                  "href": "https://x.com/poteto/status/2127183911050690606",
+                  "url": "https://x.com/poteto/status/2127183911050690606",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "poteto",
+              "postUrl": "https://x.com/poteto/status/2126754224843473374",
+              "engagement": {
+                "likes": 28963,
+                "reposts": 1628,
+                "replies": 941,
+                "bookmarks": 22254
+              }
+            },
+            {
+              "titleHtml": "قاعدتين في <bdi dir=\"ltr\">CLAUDE.md</bdi> وفّروا 89% من الـtokens في تستات <bdi dir=\"ltr\">Playwright</bdi>",
+              "summaryHtml": "الـagent كان بيحط 42,800 token من الـaccessibility tree في الـcontext ويفضل يعمل login. الحل: (1) <bdi dir=\"ltr\">npx playwright test --reporter=line</bdi> عشان الـfailures بس تدخل الـcontext، (2) احفظ الـcookies في <bdi dir=\"ltr\">storageState.json</bdi> عشان الـagent مايلمسش فورم الـlogin. traction صغير بس مفيد جدًا.",
+              "summary": "الـagent كان بيحط 42,800 token من الـaccessibility tree في الـcontext ويفضل يعمل login. الحل: (1) <bdi dir=\"ltr\">npx playwright test --reporter=line</bdi> عشان الـfailures بس تدخل الـcontext، (2) احفظ الـcookies في <bdi dir=\"ltr\">storageState.json</bdi> عشان الـagent مايلمسش فورم الـlogin. traction صغير بس مفيد جدًا.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/MoyuCapital/status/2127022167204450343",
+                  "url": "https://x.com/MoyuCapital/status/2127022167204450343",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "MoyuCapital",
+              "postUrl": "https://x.com/MoyuCapital/status/2127022167204450343",
+              "engagement": {
+                "likes": 4,
+                "replies": 4,
+                "bookmarks": 2
+              }
+            }
+          ]
+        }
+      ]
     },
     {
-     "titleHtml": "قلّل اللي الـagent بيقراه من نتايج التست",
-     "summaryHtml": "لو بتخلّي agent يشغّل <bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">SHAFT<\/bdi>/<bdi dir=\"ltr\">Maven<\/bdi>: اديله الـfailures بس (مثلًا summary من surefire)، وجهّز session/cookies قبل الـrun بدل ما يعمل login كل مرة. هتوفّر tokens ووقت.",
-     "summary": "لو بتخلّي agent يشغّل <bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">SHAFT<\/bdi>/<bdi dir=\"ltr\">Maven<\/bdi>: اديله الـfailures بس (مثلًا summary من surefire)، وجهّز session/cookies قبل الـrun بدل ما يعمل login كل مرة. هتوفّر tokens ووقت.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/MoyuCapital/status/2127022167204450343",
-       "url": "https://x.com/MoyuCapital/status/2127022167204450343",
-       "label": "المصدر: X"
-      }
-     ]
+      "id": "github",
+      "label": "تريند GitHub",
+      "kind": "github",
+      "noteHtml": "من <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending</bdi></a> (daily وweekly) الساعة 8:15 صباح الإثنين 30 نوفمبر (توقيت القاهرة). أعلى الـdaily (<bdi dir=\"ltr\">Claude-BugHunter</bdi> و<bdi dir=\"ltr\">superpowers</bdi> و<bdi dir=\"ltr\">CLI-Anything</bdi>) والـweekly (<bdi dir=\"ltr\">plannotator</bdi> و<bdi dir=\"ltr\">stitch-skills</bdi>) اتغطّوا قبل كده، فدول الجديد. النجوم من <bdi dir=\"ltr\">GitHub API</bdi>.",
+      "items": [
+        {
+          "titleHtml": "<bdi dir=\"ltr\">DIYgod/pinky</bdi>",
+          "summaryHtml": "الـagent يتحكم في iPhone أو Android حقيقي عن طريق MCP، مع approvals وتسجيل لكل run. (مش من صفحة التريند، انتشر على X)",
+          "summary": "الـagent يتحكم في iPhone أو Android حقيقي عن طريق MCP، مع approvals وتسجيل لكل run. (مش من صفحة التريند، انتشر على X)",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/DIYgod/pinky",
+              "url": "https://github.com/DIYgod/pinky",
+              "label": "المصدر: GitHub"
+            }
+          ],
+          "stars": 2896
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">zhouxiaoka/autoclip</bdi>",
+          "summaryHtml": "بديل open source لـOpusClip: بيقطّع الفيديوهات الطويلة لـshorts بالـAI محليًا، وفيه MCP server.",
+          "summary": "بديل open source لـOpusClip: بيقطّع الفيديوهات الطويلة لـshorts بالـAI محليًا، وفيه MCP server.",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/zhouxiaoka/autoclip",
+              "url": "https://github.com/zhouxiaoka/autoclip",
+              "label": "المصدر: GitHub"
+            }
+          ],
+          "stars": 18877,
+          "starsToday": 557
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">kajisho5/ffmpeg-skill</bdi>",
+          "summaryHtml": "42 tool من <bdi dir=\"ltr\">FFmpeg</bdi> لـ<bdi dir=\"ltr\">Claude Code</bdi> و<bdi dir=\"ltr\">Cursor</bdi> و<bdi dir=\"ltr\">Codex</bdi> (قص، captions، loudness) مع MCP server، من غير cloud.",
+          "summary": "42 tool من <bdi dir=\"ltr\">FFmpeg</bdi> لـ<bdi dir=\"ltr\">Claude Code</bdi> و<bdi dir=\"ltr\">Cursor</bdi> و<bdi dir=\"ltr\">Codex</bdi> (قص، captions، loudness) مع MCP server، من غير cloud.",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/kajisho5/ffmpeg-skill",
+              "url": "https://github.com/kajisho5/ffmpeg-skill",
+              "label": "المصدر: GitHub"
+            }
+          ],
+          "stars": 12758
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">meta/astryx</bdi>",
+          "summaryHtml": "design system open source من <bdi dir=\"ltr\">Meta</bdi> معمول عشان الـagents تستخدمه.",
+          "summary": "design system open source من <bdi dir=\"ltr\">Meta</bdi> معمول عشان الـagents تستخدمه.",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/meta/astryx",
+              "url": "https://github.com/meta/astryx",
+              "label": "المصدر: GitHub"
+            }
+          ],
+          "stars": 33943
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">ag-ui-protocol/ag-ui</bdi>",
+          "summaryHtml": "بروتوكول AG-UI لربط الـagents بالـfrontend (Agent-User Interaction).",
+          "summary": "بروتوكول AG-UI لربط الـagents بالـfrontend (Agent-User Interaction).",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/ag-ui-protocol/ag-ui",
+              "url": "https://github.com/ag-ui-protocol/ag-ui",
+              "label": "المصدر: GitHub"
+            }
+          ],
+          "stars": 22191
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">obsidianmd/obsidian-skills</bdi>",
+          "summaryHtml": "skills رسمية من <bdi dir=\"ltr\">Obsidian</bdi> تعلّم الـagent يتعامل مع Markdown وBases وJSON Canvas.",
+          "summary": "skills رسمية من <bdi dir=\"ltr\">Obsidian</bdi> تعلّم الـagent يتعامل مع Markdown وBases وJSON Canvas.",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/obsidianmd/obsidian-skills",
+              "url": "https://github.com/obsidianmd/obsidian-skills",
+              "label": "المصدر: GitHub"
+            }
+          ],
+          "stars": 55121
+        }
+      ]
     },
     {
-     "titleHtml": "أمّن حساب <bdi dir=\"ltr\">Google<\/bdi> بتاعك",
-     "summaryHtml": "بعد قصة امبارح: اتأكد إن رقم الموبايل وإيميل الـrecovery متسجلين (عشان الـSMS verification اللي <bdi dir=\"ltr\">Google<\/bdi> بتوسّعه)، وماتعتمدش على «Sign in with Google» في كل حاجة شغل مهمة.",
-     "summary": "بعد قصة امبارح: اتأكد إن رقم الموبايل وإيميل الـrecovery متسجلين (عشان الـSMS verification اللي <bdi dir=\"ltr\">Google<\/bdi> بتوسّعه)، وماتعتمدش على «Sign in with Google» في كل حاجة شغل مهمة.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/NewsFromGoogle/status/2127222026578563134",
-       "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "x",
-       "href": "https://x.com/GergelyOrosz/status/2127071550532698412",
-       "url": "https://x.com/GergelyOrosz/status/2127071550532698412",
-       "label": "المصدر: X"
-      }
-     ]
+      "id": "qa",
+      "label": "أدوات QA",
+      "kind": "tool",
+      "items": [
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Pinky</bdi> للـmobile testing بالـagent",
+          "summaryHtml": "أقرب حاجة لـ«<bdi dir=\"ltr\">Appium</bdi> بس الـagent هو اللي بيسوق»: الـagent يمشي في flow على الموبايل، والـgateway يوقف الخطوات الخطر لحد ما توافق، وتقدر ترجع لتسجيل الـrun. مناسب للـexploratory testing مش بديل للـregression suite.",
+          "summary": "أقرب حاجة لـ«<bdi dir=\"ltr\">Appium</bdi> بس الـagent هو اللي بيسوق»: الـagent يمشي في flow على الموبايل، والـgateway يوقف الخطوات الخطر لحد ما توافق، وتقدر ترجع لتسجيل الـrun. مناسب للـexploratory testing مش بديل للـregression suite.",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/DIYgod/pinky",
+              "url": "https://github.com/DIYgod/pinky",
+              "label": "المصدر: GitHub"
+            },
+            {
+              "type": "x",
+              "href": "https://x.com/RoundtableSpace/status/2126447223474921703",
+              "url": "https://x.com/RoundtableSpace/status/2126447223474921703",
+              "label": "المصدر: X"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">codexqa</bdi>: 11 skill للـverification قبل الـmerge",
+          "summaryHtml": "skills محلية لـ<bdi dir=\"ltr\">Cursor</bdi> و<bdi dir=\"ltr\">Claude Code</bdi> و<bdi dir=\"ltr\">Codex</bdi>: change impact، code review، defect scan، توليد test cases، test data، browser replay، وRCA. الـREADME بيقول 7/7 في blind test بس هو run واحد مش benchmark، والـrepo عليه 341 نجمة بس.",
+          "summary": "skills محلية لـ<bdi dir=\"ltr\">Cursor</bdi> و<bdi dir=\"ltr\">Claude Code</bdi> و<bdi dir=\"ltr\">Codex</bdi>: change impact، code review، defect scan، توليد test cases، test data، browser replay، وRCA. الـREADME بيقول 7/7 في blind test بس هو run واحد مش benchmark، والـrepo عليه 341 نجمة بس.",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/openqa-cn/codexqa",
+              "url": "https://github.com/openqa-cn/codexqa",
+              "label": "المصدر: GitHub"
+            }
+          ],
+          "stars": 341
+        },
+        {
+          "titleHtml": "خلّي الـagent يشوف الـfailures بس",
+          "summaryHtml": "نفس فكرة الـ<bdi dir=\"ltr\">Playwright</bdi> تنفع في <bdi dir=\"ltr\">Selenium</bdi> و<bdi dir=\"ltr\">SHAFT</bdi>: reporter مختصر، وauth جاهز قبل التست، عشان الـagent مايضيّعش الـcontext.",
+          "summary": "نفس فكرة الـ<bdi dir=\"ltr\">Playwright</bdi> تنفع في <bdi dir=\"ltr\">Selenium</bdi> و<bdi dir=\"ltr\">SHAFT</bdi>: reporter مختصر، وauth جاهز قبل التست، عشان الـagent مايضيّعش الـcontext.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/MoyuCapital/status/2127022167204450343",
+              "url": "https://x.com/MoyuCapital/status/2127022167204450343",
+              "label": "المصدر: X"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "label": "اتجاه سوق الشغل",
+      "noteHtml": "الاتجاه الحالي مش إن الـ<bdi dir=\"ltr\">AI</bdi> «مسح» شغل الـsoftware، وفي نفس الوقت مش رجوع لـboom 2021. إعلانات تطوير البرمجيات في أمريكا طلعت <strong>23.4%</strong> عن السنة اللي فاتت حسب <bdi dir=\"ltr\">Indeed Hiring Lab</bdi> (منتصف نوفمبر)، بس لسه تحت مستوى فبراير 2020 (المؤشر 82)، والزيادة مركّزة في الوظائف الـsenior واللي فيها <bdi dir=\"ltr\">AI</bdi> في العنوان. في المقابل، تسريح شركات التقنية مستمر: <strong>220,661</strong> شخص في 2026 حسب <bdi dir=\"ltr\">TrueUp</bdi> لحد 30 نوفمبر. المطلوب بيتغيّر: مهندسين يبنوا بـagents و<bdi dir=\"ltr\">evals</bdi>، وفي الـQA ناس تختبر مخرجات الـ<bdi dir=\"ltr\">LLM</bdi> والـagents. في مصر، نسبة وظائف الـ<bdi dir=\"ltr\">AI</bdi> من الإعلانات المتتبَّعة 5.8%، قريبة من المتوسط العالمي (5.9%).",
+      "items": [
+        {
+          "titleHtml": "السوق راجع يطلع… بس للـsenior وللوظائف اللي فيها <bdi dir=\"ltr\">AI</bdi>",
+          "summaryHtml": "حسب تقرير <bdi dir=\"ltr\">Indeed Hiring Lab</bdi> في 24 نوفمبر، إعلانات تطوير البرمجيات في أمريكا طلعت <strong>23.4%</strong> عن السنة اللي فاتت، والمؤشر وقف عند 82 (يعني لسه أنقص حوالي 18% عن فبراير 2020). نسبة الإعلانات المرتبطة بالـ<bdi dir=\"ltr\">AI</bdi> وصلت <strong>7.8%</strong> من كل إعلانات <bdi dir=\"ltr\">Indeed</bdi>، أعلى من قمة 2022 اللي كانت 3.3%.",
+          "summary": "حسب تقرير <bdi dir=\"ltr\">Indeed Hiring Lab</bdi> في 24 نوفمبر، إعلانات تطوير البرمجيات في أمريكا طلعت <strong>23.4%</strong> عن السنة اللي فاتت، والمؤشر وقف عند 82 (يعني لسه أنقص حوالي 18% عن فبراير 2020). نسبة الإعلانات المرتبطة بالـ<bdi dir=\"ltr\">AI</bdi> وصلت <strong>7.8%</strong> من كل إعلانات <bdi dir=\"ltr\">Indeed</bdi>، أعلى من قمة 2022 اللي كانت 3.3%.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://hiringlab.indeed.com/2026/11/24/us-labor-market-snapshot-november-2026/",
+              "url": "https://hiringlab.indeed.com/2026/11/24/us-labor-market-snapshot-november-2026/",
+              "label": "المصدر: الموقع الرسمي"
+            },
+            {
+              "type": "official",
+              "href": "https://hiringlab.indeed.com/2026/11/18/there-is-no-ai-jobpocalypse/",
+              "url": "https://hiringlab.indeed.com/2026/11/18/there-is-no-ai-jobpocalypse/",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ],
+          "detailHtml": "التفصيل الأهم في تقرير 18 نوفمبر من <bdi dir=\"ltr\">Indeed</bdi> و<bdi dir=\"ltr\">Glassdoor</bdi>: <strong>71%</strong> من <em>زيادة</em> إعلانات تطوير البرمجيات كانت لوظائف senior، و<strong>37%</strong> من الزيادة دي كان مكتوب في عنوانها <bdi dir=\"ltr\">AI</bdi> (النسبة دي من الزيادة، مش من كل الإعلانات الحالية). وكمان: وظائف الـsenior كانت أعلى 19% عن يناير 2025 (بيانات سبتمبر)، بينما إعلانات الـentry والـmid نازلة حوالي 4% لكل واحدة. الـ<bdi dir=\"ltr\">AI Tracker</bdi> نفسه اتنين من 3.6% في سبتمبر 2025 لـ7.2% في سبتمبر 2026، وبعدين وصل 7.8% في منتصف نوفمبر. خلاصة <bdi dir=\"ltr\">Indeed</bdi>: مافيش دليل على «jobpocalypse» بسبب الـ<bdi dir=\"ltr\">AI</bdi> لوحده، لكن المهارات والخبرة المطلوبة اتغيّرت.",
+          "detail": "التفصيل الأهم في تقرير 18 نوفمبر من <bdi dir=\"ltr\">Indeed</bdi> و<bdi dir=\"ltr\">Glassdoor</bdi>: <strong>71%</strong> من <em>زيادة</em> إعلانات تطوير البرمجيات كانت لوظائف senior، و<strong>37%</strong> من الزيادة دي كان مكتوب في عنوانها <bdi dir=\"ltr\">AI</bdi> (النسبة دي من الزيادة، مش من كل الإعلانات الحالية). وكمان: وظائف الـsenior كانت أعلى 19% عن يناير 2025 (بيانات سبتمبر)، بينما إعلانات الـentry والـmid نازلة حوالي 4% لكل واحدة. الـ<bdi dir=\"ltr\">AI Tracker</bdi> نفسه اتنين من 3.6% في سبتمبر 2025 لـ7.2% في سبتمبر 2026، وبعدين وصل 7.8% في منتصف نوفمبر. خلاصة <bdi dir=\"ltr\">Indeed</bdi>: مافيش دليل على «jobpocalypse» بسبب الـ<bdi dir=\"ltr\">AI</bdi> لوحده، لكن المهارات والخبرة المطلوبة اتغيّرت."
+        },
+        {
+          "titleHtml": "وظيفة <bdi dir=\"ltr\">AI engineer</bdi> تقريباً اتنينت في سنة… والـevals ظاهرة في الإعلانات",
+          "summaryHtml": "دراسة <bdi dir=\"ltr\">Incumbently</bdi> المنشورة 24 نوفمبر (بيانات حتى 23 نوفمبر): الإعلانات اللي في عنوانها «<bdi dir=\"ltr\">AI engineer</bdi>» طلعت <strong>99%</strong> عن نفس الفترة السنة اللي فاتت (104 إعلان لكل 100,000، مقابل 52.3)، وعدّت إعلانات <bdi dir=\"ltr\">machine learning engineer</bdi> كل شهر من ديسمبر 2025. من أغسطس لأكتوبر 2026 كان في 2.5 إعلان <bdi dir=\"ltr\">AI engineer</bdi> مقابل كل إعلان <bdi dir=\"ltr\">ML engineer</bdi>.",
+          "summary": "دراسة <bdi dir=\"ltr\">Incumbently</bdi> المنشورة 24 نوفمبر (بيانات حتى 23 نوفمبر): الإعلانات اللي في عنوانها «<bdi dir=\"ltr\">AI engineer</bdi>» طلعت <strong>99%</strong> عن نفس الفترة السنة اللي فاتت (104 إعلان لكل 100,000، مقابل 52.3)، وعدّت إعلانات <bdi dir=\"ltr\">machine learning engineer</bdi> كل شهر من ديسمبر 2025. من أغسطس لأكتوبر 2026 كان في 2.5 إعلان <bdi dir=\"ltr\">AI engineer</bdi> مقابل كل إعلان <bdi dir=\"ltr\">ML engineer</bdi>.",
+          "sources": [
+            {
+              "type": "news",
+              "href": "https://www.incumbently.com/research/ai-engineer-jobs",
+              "url": "https://www.incumbently.com/research/ai-engineer-jobs",
+              "label": "المصدر: خبر"
+            },
+            {
+              "type": "news",
+              "href": "https://www.koda.community/library/hiring/",
+              "url": "https://www.koda.community/library/hiring/",
+              "label": "المصدر: خبر"
+            }
+          ],
+          "detailHtml": "المهارات من 2,629 إعلان (1 أكتوبر–22 نوفمبر): <bdi dir=\"ltr\">LLMs</bdi>/الذكاء التوليدي 79%، <bdi dir=\"ltr\">Python</bdi> 76%، <bdi dir=\"ltr\">AI agents</bdi> 72%، <bdi dir=\"ltr\">RAG</bdi> 51%، و<bdi dir=\"ltr\">evals</bdi> (تقييم مخرجات الـAI) في <strong>21%</strong>، و<bdi dir=\"ltr\">MCP</bdi> في 24%. 1,360 شركة نشرت العنوان في الفترة دي. قراءة تانية أحدث من <bdi dir=\"ltr\">Koda</bdi> في 26 نوفمبر (2,005 إعلان AI من 1,260 جهة في 7 دول، كلها اتعلنت في 14 يوم قبل القياس): الـagents مذكورين في 48.1%، والـ<bdi dir=\"ltr\">evals</bdi> في 20.9%. يعني تقييم الـmodels والـagents بقى مهارة ظاهرة في السوق، مش بس «استخدام ChatGPT».",
+          "detail": "المهارات من 2,629 إعلان (1 أكتوبر–22 نوفمبر): <bdi dir=\"ltr\">LLMs</bdi>/الذكاء التوليدي 79%، <bdi dir=\"ltr\">Python</bdi> 76%، <bdi dir=\"ltr\">AI agents</bdi> 72%، <bdi dir=\"ltr\">RAG</bdi> 51%، و<bdi dir=\"ltr\">evals</bdi> (تقييم مخرجات الـAI) في <strong>21%</strong>، و<bdi dir=\"ltr\">MCP</bdi> في 24%. 1,360 شركة نشرت العنوان في الفترة دي. قراءة تانية أحدث من <bdi dir=\"ltr\">Koda</bdi> في 26 نوفمبر (2,005 إعلان AI من 1,260 جهة في 7 دول، كلها اتعلنت في 14 يوم قبل القياس): الـagents مذكورين في 48.1%، والـ<bdi dir=\"ltr\">evals</bdi> في 20.9%. يعني تقييم الـmodels والـagents بقى مهارة ظاهرة في السوق، مش بس «استخدام ChatGPT»."
+        },
+        {
+          "titleHtml": "في الـQA: اختبار الـAI والـ<bdi dir=\"ltr\">LLM</bdi> أسرع مهارة بتطلع الأسبوع ده",
+          "summaryHtml": "جرد <bdi dir=\"ltr\">QA Job Board</bdi> في 28 نوفمبر عدّ <strong>1,204</strong> وظيفة QA/testing مفتوحة من 811 شركة، مقابل 1,090 من 740 الأسبوع اللي فات (زيادة حوالي 10%). الإشارات لاختبار الـ<bdi dir=\"ltr\">AI</bdi> أو مخرجات الـ<bdi dir=\"ltr\">LLM</bdi> أو الـagents طلعت من 120 لـ<strong>154</strong> إعلان في أسبوع واحد (حوالي +28%)، ودي أكبر زيادة نسبية بين المهارات المتتبَّعة.",
+          "summary": "جرد <bdi dir=\"ltr\">QA Job Board</bdi> في 28 نوفمبر عدّ <strong>1,204</strong> وظيفة QA/testing مفتوحة من 811 شركة، مقابل 1,090 من 740 الأسبوع اللي فات (زيادة حوالي 10%). الإشارات لاختبار الـ<bdi dir=\"ltr\">AI</bdi> أو مخرجات الـ<bdi dir=\"ltr\">LLM</bdi> أو الـagents طلعت من 120 لـ<strong>154</strong> إعلان في أسبوع واحد (حوالي +28%)، ودي أكبر زيادة نسبية بين المهارات المتتبَّعة.",
+          "sources": [
+            {
+              "type": "news",
+              "href": "https://www.qajobboard.com/blog/qa-jobs-weekly-2026-11-28",
+              "url": "https://www.qajobboard.com/blog/qa-jobs-weekly-2026-11-28",
+              "label": "المصدر: خبر"
+            }
+          ],
+          "detailHtml": "<bdi dir=\"ltr\">Selenium</bdi> لسه الأكثر طلبًا (342 إعلان، 29.3%)، و<bdi dir=\"ltr\">Playwright</bdi> وراه على 307 (26.3%) وزاد 32 ذكر في أسبوع، تقريبًا ضعف زيادة <bdi dir=\"ltr\">Selenium</bdi> (17). بعدهم <bdi dir=\"ltr\">SQL</bdi> و<bdi dir=\"ltr\">Jira</bdi> و<bdi dir=\"ltr\">Postman</bdi>. في اللغات: <bdi dir=\"ltr\">Python</bdi> 289، بعدين <bdi dir=\"ltr\">JavaScript</bdi> و<bdi dir=\"ltr\">Java</bdi> و<bdi dir=\"ltr\">TypeScript</bdi>. الوسيط المعلن للراتب ثابت على 110,000 دولار في السنة (من 230 إعلان منشور فيها مدى راتب بالدولار). 91.7% من الوظائف remote، بس كتير منها مقيّدة بدولة واحدة (أمريكا بالأساس). الرقم من اللوحة دي مش السوق كله، لكنه أحدث جرد أسبوعي متاح لوظائف الـQA.",
+          "detail": "<bdi dir=\"ltr\">Selenium</bdi> لسه الأكثر طلبًا (342 إعلان، 29.3%)، و<bdi dir=\"ltr\">Playwright</bdi> وراه على 307 (26.3%) وزاد 32 ذكر في أسبوع، تقريبًا ضعف زيادة <bdi dir=\"ltr\">Selenium</bdi> (17). بعدهم <bdi dir=\"ltr\">SQL</bdi> و<bdi dir=\"ltr\">Jira</bdi> و<bdi dir=\"ltr\">Postman</bdi>. في اللغات: <bdi dir=\"ltr\">Python</bdi> 289، بعدين <bdi dir=\"ltr\">JavaScript</bdi> و<bdi dir=\"ltr\">Java</bdi> و<bdi dir=\"ltr\">TypeScript</bdi>. الوسيط المعلن للراتب ثابت على 110,000 دولار في السنة (من 230 إعلان منشور فيها مدى راتب بالدولار). 91.7% من الوظائف remote، بس كتير منها مقيّدة بدولة واحدة (أمريكا بالأساس). الرقم من اللوحة دي مش السوق كله، لكنه أحدث جرد أسبوعي متاح لوظائف الـQA."
+        },
+        {
+          "titleHtml": "مصر: 5.8% من الإعلانات المتتبَّعة وظائف AI، قريبة من المتوسط العالمي",
+          "summaryHtml": "حسب مؤشر <bdi dir=\"ltr\">Alion</bdi> المقاس يوم 13 نوفمبر 2026: من 4,770 إعلان حي على مواقع التوظيف الخاصة بالشركات في مصر (592 جهة)، <strong>5.8%</strong> مصنّفة كوظائف <bdi dir=\"ltr\">AI</bdi> (277 دور). النسبة العالمية في نفس القياس 5.9%، ومصر ترتيبها 40 من 74 دولة.",
+          "summary": "حسب مؤشر <bdi dir=\"ltr\">Alion</bdi> المقاس يوم 13 نوفمبر 2026: من 4,770 إعلان حي على مواقع التوظيف الخاصة بالشركات في مصر (592 جهة)، <strong>5.8%</strong> مصنّفة كوظائف <bdi dir=\"ltr\">AI</bdi> (277 دور). النسبة العالمية في نفس القياس 5.9%، ومصر ترتيبها 40 من 74 دولة.",
+          "sources": [
+            {
+              "type": "news",
+              "href": "https://alion.io/data/ai-hiring/2026-11/egypt",
+              "url": "https://alion.io/data/ai-hiring/2026-11/egypt",
+              "label": "المصدر: خبر"
+            }
+          ],
+          "detailHtml": "أكبر نوع شغل <bdi dir=\"ltr\">AI</bdi> في مصر هو علوم وهندسة البيانات (38.6% من الـ277)، وبعده الهندسة التطبيقية ومنتجات الـ<bdi dir=\"ltr\">AI</bdi> (24.5%). أدوار الـ<bdi dir=\"ltr\">LLMs</bdi> والـagents لسه صغيرة: 9 إعلانات بس (3.2%). في عائلة الـQA: 66 إعلان، و7.6% منها مصنّفة <bdi dir=\"ltr\">AI</bdi>. أكبر المعيّنين في أدوار الـ<bdi dir=\"ltr\">AI</bdi>: <bdi dir=\"ltr\">PwC</bdi> (29)، <bdi dir=\"ltr\">Capgemini</bdi> (16)، و<bdi dir=\"ltr\">Valeo</bdi> و<bdi dir=\"ltr\">Henkel</bdi> (10 لكل واحدة). العينة متحيزة للشركات اللي عندها نظام توظيف خاص، ومش كل إعلان في مصر.",
+          "detail": "أكبر نوع شغل <bdi dir=\"ltr\">AI</bdi> في مصر هو علوم وهندسة البيانات (38.6% من الـ277)، وبعده الهندسة التطبيقية ومنتجات الـ<bdi dir=\"ltr\">AI</bdi> (24.5%). أدوار الـ<bdi dir=\"ltr\">LLMs</bdi> والـagents لسه صغيرة: 9 إعلانات بس (3.2%). في عائلة الـQA: 66 إعلان، و7.6% منها مصنّفة <bdi dir=\"ltr\">AI</bdi>. أكبر المعيّنين في أدوار الـ<bdi dir=\"ltr\">AI</bdi>: <bdi dir=\"ltr\">PwC</bdi> (29)، <bdi dir=\"ltr\">Capgemini</bdi> (16)، و<bdi dir=\"ltr\">Valeo</bdi> و<bdi dir=\"ltr\">Henkel</bdi> (10 لكل واحدة). العينة متحيزة للشركات اللي عندها نظام توظيف خاص، ومش كل إعلان في مصر."
+        },
+        {
+          "titleHtml": "التسريح لسه عالي… و<bdi dir=\"ltr\">SAP</bdi> بتدرس تخفيض 10,000 وظيفة بسبب الـAI",
+          "summaryHtml": "عدّاد <bdi dir=\"ltr\">TrueUp</bdi> المحدّث اليوم 30 نوفمبر: <strong>220,661</strong> شخص اتسرّحوا من شركات تقنية في 2026 عبر 750 حالة. وفي نفس الأسبوع، <bdi dir=\"ltr\">Bloomberg</bdi> نقلت إن <bdi dir=\"ltr\">SAP</bdi> بتدرس تخفيض 10,000 وظيفة على الأقل ضمن إعادة هيكلة مرتبطة بالـ<bdi dir=\"ltr\">AI</bdi> (حوالي 9% من القوة العاملة). <bdi dir=\"ltr\">Reuters</bdi> قالت إنها ماقدرَتش تتحقّق بشكل مستقل، و<bdi dir=\"ltr\">SAP</bdi> قالت لـ<bdi dir=\"ltr\">CNBC</bdi> إنه «مافيش قرارات اتاخدت» بخصوص إجراءات إضافية.",
+          "summary": "عدّاد <bdi dir=\"ltr\">TrueUp</bdi> المحدّث اليوم 30 نوفمبر: <strong>220,661</strong> شخص اتسرّحوا من شركات تقنية في 2026 عبر 750 حالة. وفي نفس الأسبوع، <bdi dir=\"ltr\">Bloomberg</bdi> نقلت إن <bdi dir=\"ltr\">SAP</bdi> بتدرس تخفيض 10,000 وظيفة على الأقل ضمن إعادة هيكلة مرتبطة بالـ<bdi dir=\"ltr\">AI</bdi> (حوالي 9% من القوة العاملة). <bdi dir=\"ltr\">Reuters</bdi> قالت إنها ماقدرَتش تتحقّق بشكل مستقل، و<bdi dir=\"ltr\">SAP</bdi> قالت لـ<bdi dir=\"ltr\">CNBC</bdi> إنه «مافيش قرارات اتاخدت» بخصوص إجراءات إضافية.",
+          "sources": [
+            {
+              "type": "tool",
+              "href": "https://www.trueup.io/layoffs",
+              "url": "https://www.trueup.io/layoffs",
+              "label": "المصدر: أداة"
+            },
+            {
+              "type": "news",
+              "href": "https://www.reuters.com/5f374b32b07b/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26/",
+              "url": "https://www.reuters.com/5f374b32b07b/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26/",
+              "label": "المصدر: خبر"
+            },
+            {
+              "type": "news",
+              "href": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+              "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+              "label": "المصدر: خبر"
+            },
+            {
+              "type": "official",
+              "href": "https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/",
+              "url": "https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ],
+          "detailHtml": "أحدث تقرير رسمي من <bdi dir=\"ltr\">Challenger, Gray & Christmas</bdi> (5 نوفمبر، عن أكتوبر): شركات التقنية في أمريكا أعلنت 171,501 تخفيض حتى أكتوبر، أعلى 21% عن نفس الفترة من 2025 (141,159)، وده 28% من كل التخفيضات المعلنة، وعدّى إجمالي 2025 كله (154,445). أكتوبر نفسه كان أهدأ شهر للتقنية السنة دي (5,576). الـ<bdi dir=\"ltr\">AI</bdi> اتذكر كسبب في 121,401 تخفيض منذ أول السنة (حوالي 20%)، بس في أكتوبر نزل لـ1,265 (أقل شهر)، و«ظروف السوق/الاقتصاد» عدّت الـ<bdi dir=\"ltr\">AI</bdi> كأكبر سبب معلن. الأرقام دي إعلانات تخفيض، مش بالضرورة تنفيذ كامل، و<bdi dir=\"ltr\">TrueUp</bdi> و<bdi dir=\"ltr\">Challenger</bdi> بيعدّوا بطرق مختلفة (عالمي مقابل أمريكا المعلنة).",
+          "detail": "أحدث تقرير رسمي من <bdi dir=\"ltr\">Challenger, Gray & Christmas</bdi> (5 نوفمبر، عن أكتوبر): شركات التقنية في أمريكا أعلنت 171,501 تخفيض حتى أكتوبر، أعلى 21% عن نفس الفترة من 2025 (141,159)، وده 28% من كل التخفيضات المعلنة، وعدّى إجمالي 2025 كله (154,445). أكتوبر نفسه كان أهدأ شهر للتقنية السنة دي (5,576). الـ<bdi dir=\"ltr\">AI</bdi> اتذكر كسبب في 121,401 تخفيض منذ أول السنة (حوالي 20%)، بس في أكتوبر نزل لـ1,265 (أقل شهر)، و«ظروف السوق/الاقتصاد» عدّت الـ<bdi dir=\"ltr\">AI</bdi> كأكبر سبب معلن. الأرقام دي إعلانات تخفيض، مش بالضرورة تنفيذ كامل، و<bdi dir=\"ltr\">TrueUp</bdi> و<bdi dir=\"ltr\">Challenger</bdi> بيعدّوا بطرق مختلفة (عالمي مقابل أمريكا المعلنة)."
+        },
+        {
+          "titleHtml": "على X: نقاش حاد إن «كارير الـsoftware ماتت»… والبيانات بتقول غير كده",
+          "summaryHtml": "بوست <bdi dir=\"ltr\">@shafu0x</bdi> يوم 29 نوفمبر قال إن شغل مهندس البرمجيات «مات في 2026» وإن تكلفة صنع السوفتوير قربت الصفر. البوست عليه 1,069 لايك و677 حفظ و54 إعادة نشر. الكلام رأيه هو، مش تقرير سوق.",
+          "summary": "بوست <bdi dir=\"ltr\">@shafu0x</bdi> يوم 29 نوفمبر قال إن شغل مهندس البرمجيات «مات في 2026» وإن تكلفة صنع السوفتوير قربت الصفر. البوست عليه 1,069 لايك و677 حفظ و54 إعادة نشر. الكلام رأيه هو، مش تقرير سوق.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/shafu0x/status/2127145756855239043",
+              "url": "https://x.com/shafu0x/status/2127145756855239043",
+              "label": "المصدر: X"
+            },
+            {
+              "type": "x",
+              "href": "https://x.com/bendee983/status/2124764398224896234",
+              "url": "https://x.com/bendee983/status/2124764398224896234",
+              "label": "المصدر: X"
+            },
+            {
+              "type": "official",
+              "href": "https://hiringlab.indeed.com/2026/11/24/us-labor-market-snapshot-november-2026/",
+              "url": "https://hiringlab.indeed.com/2026/11/24/us-labor-market-snapshot-november-2026/",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ],
+          "detailHtml": "النقاش اتنقل بسرعة، وفيه ناس بتاخد الجملة كعنوان للسوق. في المقابل، بيانات <bdi dir=\"ltr\">Indeed</bdi> لنفس الأسبوع بتقول إن إعلانات تطوير البرمجيات طلعت 23.4% عن السنة اللي فاتت، والزيادة مركّزة في الـsenior والـ<bdi dir=\"ltr\">AI</bdi>. <bdi dir=\"ltr\">Ben Dickson</bdi> (<bdi dir=\"ltr\">@bendee983</bdi>) كتب في 23 نوفمبر عن نفس الفجوة: الشركات بتقلّل توظيف الـjunior وبتحافظ على الـsenior، وسأل إيه اللي هيحصل لما الـseniors يتقاعدوا (198 لايك و68 حفظ). الاتجاه الأقرب للبيانات: الشغل مااختفاش، السلم من تحت بقى أصعب، والمطلوب حكم وخبرة تراجع شغل الـ<bdi dir=\"ltr\">AI</bdi>.",
+          "detail": "النقاش اتنقل بسرعة، وفيه ناس بتاخد الجملة كعنوان للسوق. في المقابل، بيانات <bdi dir=\"ltr\">Indeed</bdi> لنفس الأسبوع بتقول إن إعلانات تطوير البرمجيات طلعت 23.4% عن السنة اللي فاتت، والزيادة مركّزة في الـsenior والـ<bdi dir=\"ltr\">AI</bdi>. <bdi dir=\"ltr\">Ben Dickson</bdi> (<bdi dir=\"ltr\">@bendee983</bdi>) كتب في 23 نوفمبر عن نفس الفجوة: الشركات بتقلّل توظيف الـjunior وبتحافظ على الـsenior، وسأل إيه اللي هيحصل لما الـseniors يتقاعدوا (198 لايك و68 حفظ). الاتجاه الأقرب للبيانات: الشغل مااختفاش، السلم من تحت بقى أصعب، والمطلوب حكم وخبرة تراجع شغل الـ<bdi dir=\"ltr\">AI</bdi>.",
+          "handle": "shafu0x",
+          "postUrl": "https://x.com/shafu0x/status/2127145756855239043",
+          "engagement": {
+            "likes": 1069,
+            "reposts": 54,
+            "replies": 77,
+            "bookmarks": 677
+          }
+        }
+      ]
+    },
+    {
+      "id": "tester",
+      "label": "مفيد لشغلك",
+      "kind": "official",
+      "items": [
+        {
+          "titleHtml": "جرّب <bdi dir=\"ltr\">Pinky</bdi> على emulator جنب <bdi dir=\"ltr\">Appium</bdi>",
+          "summaryHtml": "شغّل <bdi dir=\"ltr\">Pinky</bdi> على Android emulator، وصّله بالـagent بتاعك، واطلب منه يمشي في flow واحد (login → عملية أساسية) ويكتب bug report بالـscreenshots. قارن اللي لقاه بالـsuite بتاعك. ماتوصّلوش بموبايلك الشخصي في الأول.",
+          "summary": "شغّل <bdi dir=\"ltr\">Pinky</bdi> على Android emulator، وصّله بالـagent بتاعك، واطلب منه يمشي في flow واحد (login → عملية أساسية) ويكتب bug report بالـscreenshots. قارن اللي لقاه بالـsuite بتاعك. ماتوصّلوش بموبايلك الشخصي في الأول.",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/DIYgod/pinky",
+              "url": "https://github.com/DIYgod/pinky",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        },
+        {
+          "titleHtml": "حوّل آخر 10 bugs لتستات",
+          "summaryHtml": "خد آخر 10 tickets اتقفلت، واطلب من الـagent يحوّل كل واحدة لـregression test في <bdi dir=\"ltr\">Rest Assured</bdi>، واللي ينفع منها لـproperty test بـ<bdi dir=\"ltr\">jqwik</bdi>. وزوّد في الـprompt «prove empirically»: يشغّل التست على النسخة القديمة ويثبت إنه بيفشل.",
+          "summary": "خد آخر 10 tickets اتقفلت، واطلب من الـagent يحوّل كل واحدة لـregression test في <bdi dir=\"ltr\">Rest Assured</bdi>، واللي ينفع منها لـproperty test بـ<bdi dir=\"ltr\">jqwik</bdi>. وزوّد في الـprompt «prove empirically»: يشغّل التست على النسخة القديمة ويثبت إنه بيفشل.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/poteto/status/2126754224843473374",
+              "url": "https://x.com/poteto/status/2126754224843473374",
+              "label": "المصدر: X"
+            },
+            {
+              "type": "official",
+              "href": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+              "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "قلّل اللي الـagent بيقراه من نتايج التست",
+          "summaryHtml": "لو بتخلّي agent يشغّل <bdi dir=\"ltr\">Selenium</bdi>/<bdi dir=\"ltr\">SHAFT</bdi>/<bdi dir=\"ltr\">Maven</bdi>: اديله الـfailures بس (مثلًا summary من surefire)، وجهّز session/cookies قبل الـrun بدل ما يعمل login كل مرة. هتوفّر tokens ووقت.",
+          "summary": "لو بتخلّي agent يشغّل <bdi dir=\"ltr\">Selenium</bdi>/<bdi dir=\"ltr\">SHAFT</bdi>/<bdi dir=\"ltr\">Maven</bdi>: اديله الـfailures بس (مثلًا summary من surefire)، وجهّز session/cookies قبل الـrun بدل ما يعمل login كل مرة. هتوفّر tokens ووقت.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/MoyuCapital/status/2127022167204450343",
+              "url": "https://x.com/MoyuCapital/status/2127022167204450343",
+              "label": "المصدر: X"
+            }
+          ]
+        },
+        {
+          "titleHtml": "أمّن حساب <bdi dir=\"ltr\">Google</bdi> بتاعك",
+          "summaryHtml": "بعد قصة امبارح: اتأكد إن رقم الموبايل وإيميل الـrecovery متسجلين (عشان الـSMS verification اللي <bdi dir=\"ltr\">Google</bdi> بتوسّعه)، وماتعتمدش على «Sign in with Google» في كل حاجة شغل مهمة.",
+          "summary": "بعد قصة امبارح: اتأكد إن رقم الموبايل وإيميل الـrecovery متسجلين (عشان الـSMS verification اللي <bdi dir=\"ltr\">Google</bdi> بتوسّعه)، وماتعتمدش على «Sign in with Google» في كل حاجة شغل مهمة.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+              "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+              "label": "المصدر: X"
+            },
+            {
+              "type": "x",
+              "href": "https://x.com/GergelyOrosz/status/2127071550532698412",
+              "url": "https://x.com/GergelyOrosz/status/2127071550532698412",
+              "label": "المصدر: X"
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
   </script>
   <script>
@@ -1499,6 +1646,18 @@ code {
     html += "</div>";
     app.innerHTML = html;
     bind(activeId);
+    revealActiveTab(activeId);
+  }
+
+  function revealActiveTab(id) {
+    var tab = document.getElementById("tab-" + id);
+    var list = tab && tab.closest ? tab.closest(".tabs") : null;
+    if (!tab || !list) return;
+    var tabRect = tab.getBoundingClientRect();
+    var listRect = list.getBoundingClientRect();
+    if (tabRect.left >= listRect.left - 1 && tabRect.right <= listRect.right + 1) return;
+    var delta = (tabRect.left + tabRect.right) / 2 - (listRect.left + listRect.right) / 2;
+    list.scrollLeft += delta;
   }
 
   function setTab(id, push) {
