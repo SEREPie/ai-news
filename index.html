@@ -656,93 +656,107 @@ code {
   <script type="application/json" id="report-data">
 {
  "title": "تقرير أخبار الـAI الصباحي",
- "pageTitle": "تقرير أخبار الـAI · الثلاثاء 1 ديسمبر 2026",
- "date": "الثلاثاء 1 ديسمبر 2026 (توقيت القاهرة)",
- "day": "1",
+ "pageTitle": "تقرير أخبار الـAI · الأربعاء 2 ديسمبر 2026",
+ "date": "الأربعاء 2 ديسمبر 2026 (توقيت القاهرة)",
+ "day": "2",
  "monthShort": "ديسمبر",
- "introHtml": "صباح الخير يا حسام ☕ يوم مليان: <bdi dir=\"ltr\">Codex<\/bdi> بقى يفتح browser في الـcloud عشان يختبر ويعيد إنتاج bugs، و<bdi dir=\"ltr\">Cursor<\/bdi> بقى اسمه <bdi dir=\"ltr\">Grok Build<\/bdi>، و<bdi dir=\"ltr\">Anthropic<\/bdi> نشرت إزاي موديل لقى ثغرة عمرها 18 سنة عدّت من الـfuzzing. وخلّي بالك: <bdi dir=\"ltr\">claude-sonnet-4-5<\/bdi> اتشال من الـAPI.",
+ "introHtml": "صباح الخير يا حسام ☕ يوم <bdi dir=\"ltr\">re:Invent<\/bdi>: <bdi dir=\"ltr\">Amazon<\/bdi> نزّلت <bdi dir=\"ltr\">Amazon Ergo<\/bdi> مفتوح للكود والـagents، و<bdi dir=\"ltr\">OpenAI<\/bdi> أعلنت <bdi dir=\"ltr\">GPT-6.2 Cyber<\/bdi>، و<bdi dir=\"ltr\">Claude<\/bdi> هيشتغل on-premises. بس أهم حاجة ليك رقم: 57% من الـfixes اللي الـagents عدّت بيها التستات ماكانتش جاهزة للـmerge.",
  "highlightsTitle": "لازم تبص عليها",
  "highlights": [
   {
-   "titleHtml": "<bdi dir=\"ltr\">Codex<\/bdi> بقى بيفتح browser وdesktop في <bdi dir=\"ltr\">Codex Cloud<\/bdi>: يبني الـfeature ويجرّبها بنفسه",
-   "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> أعلنت إن <bdi dir=\"ltr\">Codex<\/bdi> في <bdi dir=\"ltr\">Codex Cloud<\/bdi> يقدر دلوقتي يستخدم browser وdesktop عشان <strong>يبني ويختبر features أو يعيد إنتاج bugs<\/strong>. وتقدر تفتح الأبلكيشن اللي شغّال عن طريق private preview link أو تدخل عليه بـ<bdi dir=\"ltr\">SSH<\/bdi>. ممكن تبدأ في الـDefault environment من غير repo، أو تعمل environment مربوطة بـrepo على <bdi dir=\"ltr\">GitHub<\/bdi> أو <bdi dir=\"ltr\">GitLab<\/bdi>.",
-   "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> أعلنت إن <bdi dir=\"ltr\">Codex<\/bdi> في <bdi dir=\"ltr\">Codex Cloud<\/bdi> يقدر دلوقتي يستخدم browser وdesktop عشان <strong>يبني ويختبر features أو يعيد إنتاج bugs<\/strong>. وتقدر تفتح الأبلكيشن اللي شغّال عن طريق private preview link أو تدخل عليه بـ<bdi dir=\"ltr\">SSH<\/bdi>. ممكن تبدأ في الـDefault environment من غير repo، أو تعمل environment مربوطة بـrepo على <bdi dir=\"ltr\">GitHub<\/bdi> أو <bdi dir=\"ltr\">GitLab<\/bdi>.",
-   "detailHtml": "ليه مهم ليك: ده أول مرة الـcoding agent بتاع <bdi dir=\"ltr\">OpenAI<\/bdi> في الـcloud «يدوس» على الـUI اللي كتبه بدل ما يكتفي بالـunit tests. <bdi dir=\"ltr\">Thibault Sottiaux<\/bdi> من فريق <bdi dir=\"ltr\">Codex<\/bdi> كتب بعدها إن «2027 هتبقى سنة <bdi dir=\"ltr\">Codex Cloud<\/bdi>» وإن الفرق اللي بتظبط البيئة بتبقى أكثر إنتاجية (رأي vendor، خده بحذر). معناه إن الـbug report الكويس (خطوات واضحة + environment) بقى input مباشر لـagent يعيد إنتاج المشكلة.",
-   "detail": "ليه مهم ليك: ده أول مرة الـcoding agent بتاع <bdi dir=\"ltr\">OpenAI<\/bdi> في الـcloud «يدوس» على الـUI اللي كتبه بدل ما يكتفي بالـunit tests. <bdi dir=\"ltr\">Thibault Sottiaux<\/bdi> من فريق <bdi dir=\"ltr\">Codex<\/bdi> كتب بعدها إن «2027 هتبقى سنة <bdi dir=\"ltr\">Codex Cloud<\/bdi>» وإن الفرق اللي بتظبط البيئة بتبقى أكثر إنتاجية (رأي vendor، خده بحذر). معناه إن الـbug report الكويس (خطوات واضحة + environment) بقى input مباشر لـagent يعيد إنتاج المشكلة.",
+   "titleHtml": "حتى لما <bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بيعدّوا التستات، 57% من الـfixes مش جاهزة للـmerge",
+   "summaryHtml": "<bdi dir=\"ltr\">Soheil Feizi<\/bdi> وفريق <bdi dir=\"ltr\">RELAI<\/bdi> جرّبوا 6 coding agents على 20 repo مفتوح المصدر (900 run): <strong>57% من الـfixes اللي عدّت التستات ماكانتش merge-ready<\/strong>. وفتحوا مصدر plugin اسمه <bdi dir=\"ltr\">agent-eval-loop<\/bdi> بيبني evals من الـPRs اللي اتعملها merge في الـrepo بتاعك: الـfix الحقيقي لازم يعدّي، والـfix الغلط لازم يفشل.",
+   "summary": "<bdi dir=\"ltr\">Soheil Feizi<\/bdi> وفريق <bdi dir=\"ltr\">RELAI<\/bdi> جرّبوا 6 coding agents على 20 repo مفتوح المصدر (900 run): <strong>57% من الـfixes اللي عدّت التستات ماكانتش merge-ready<\/strong>. وفتحوا مصدر plugin اسمه <bdi dir=\"ltr\">agent-eval-loop<\/bdi> بيبني evals من الـPRs اللي اتعملها merge في الـrepo بتاعك: الـfix الحقيقي لازم يعدّي، والـfix الغلط لازم يفشل.",
+   "detailHtml": "على <bdi dir=\"ltr\">Vue<\/bdi>: نفس الموديل (<bdi dir=\"ltr\">Opus 5.5<\/bdi>) مع <bdi dir=\"ltr\">Claude Code<\/bdi>، بس بعد ما الأداة جرّبت 13 setup واحتفظت بواحد بس: الـsolve rate من 47% لـ60%، والـmerge-ready من 23% لـ49%، والـ«trustworthy» (تقرير الـagent مطابق للي عمله فعلاً) من 77% لـ96%. الأرقام دي من الفريق نفسه، والتقرير التقني الكامل جاي يوم الخميس. ليه مهم ليك: ده بالظبط شغل الـtester. «التستات عدّت» مش معناها إن الشغل سليم، والـeval الكويس لازم يكون فيه <strong>negative control<\/strong>.",
+   "detail": "على <bdi dir=\"ltr\">Vue<\/bdi>: نفس الموديل (<bdi dir=\"ltr\">Opus 5.5<\/bdi>) مع <bdi dir=\"ltr\">Claude Code<\/bdi>، بس بعد ما الأداة جرّبت 13 setup واحتفظت بواحد بس: الـsolve rate من 47% لـ60%، والـmerge-ready من 23% لـ49%، والـ«trustworthy» (تقرير الـagent مطابق للي عمله فعلاً) من 77% لـ96%. الأرقام دي من الفريق نفسه، والتقرير التقني الكامل جاي يوم الخميس. ليه مهم ليك: ده بالظبط شغل الـtester. «التستات عدّت» مش معناها إن الشغل سليم، والـeval الكويس لازم يكون فيه <strong>negative control<\/strong>.",
    "sources": [
     {
      "type": "x",
-     "href": "https://x.com/OpenAIDevs/status/2127535412822659537",
-     "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+     "href": "https://x.com/FeiziSoheil/status/2127810205597516171",
+     "url": "https://x.com/FeiziSoheil/status/2127810205597516171",
      "label": "المصدر: X"
     },
     {
-     "type": "x",
-     "href": "https://x.com/thsottiaux/status/2127630384460668973",
-     "url": "https://x.com/thsottiaux/status/2127630384460668973",
-     "label": "المصدر: X"
+     "type": "github",
+     "href": "https://github.com/relai-ai/agent-eval-loop",
+     "url": "https://github.com/relai-ai/agent-eval-loop",
+     "label": "المصدر: GitHub"
     }
    ],
-   "handle": "OpenAIDevs",
-   "postUrl": "https://x.com/OpenAIDevs/status/2127535412822659537",
+   "handle": "FeiziSoheil",
+   "postUrl": "https://x.com/FeiziSoheil/status/2127810205597516171",
    "engagement": {
-    "likes": 2275,
-    "reposts": 150,
-    "replies": 178,
-    "bookmarks": 968
+    "likes": 169,
+    "reposts": 46,
+    "replies": 119,
+    "bookmarks": 62
    },
    "rank": 1
   },
   {
-   "titleHtml": "<bdi dir=\"ltr\">Cursor<\/bdi> بقى اسمه <bdi dir=\"ltr\">Grok Build<\/bdi>، واتكتب من الأول وبقى أسرع 3-10 مرات",
-   "summaryHtml": "<bdi dir=\"ltr\">SpaceXSI<\/bdi> وحّدت أدوات الكود تحت اسم <bdi dir=\"ltr\">Grok Build<\/bdi>: تطبيق <bdi dir=\"ltr\">Cursor<\/bdi> للـdesktop بقى <bdi dir=\"ltr\">Grok Build Desktop<\/bdi> (الـAgents Window اتكتب من الصفر، 3x أسرع في الاستجابة وذاكرة أقل)، و<bdi dir=\"ltr\">Grok Build TUI<\/bdi> في الـterminal بقى شغّال على الـagent harness بتاع <bdi dir=\"ltr\">Cursor<\/bdi> ومعاه موديلات <bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> والموديلات المفتوحة. الـIDE والـsessions والموديلات بتشتغل زي ما هي.",
-   "summary": "<bdi dir=\"ltr\">SpaceXSI<\/bdi> وحّدت أدوات الكود تحت اسم <bdi dir=\"ltr\">Grok Build<\/bdi>: تطبيق <bdi dir=\"ltr\">Cursor<\/bdi> للـdesktop بقى <bdi dir=\"ltr\">Grok Build Desktop<\/bdi> (الـAgents Window اتكتب من الصفر، 3x أسرع في الاستجابة وذاكرة أقل)، و<bdi dir=\"ltr\">Grok Build TUI<\/bdi> في الـterminal بقى شغّال على الـagent harness بتاع <bdi dir=\"ltr\">Cursor<\/bdi> ومعاه موديلات <bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> والموديلات المفتوحة. الـIDE والـsessions والموديلات بتشتغل زي ما هي.",
-   "detailHtml": "الجديد كمان حسب الإعلان الرسمي: Projects مشتركة لأكتر من شخص مع agents، نشر الأبلكيشن كـhosted app بـURL، <bdi dir=\"ltr\">Agents SDK<\/bdi>، و<strong>computer use محلي وفي الـcloud<\/strong> عشان الـagents «تدوس على desktop apps وتراجع شغل الـUI». الـAgents Window الجديد في open beta وهيتعمّم على أسابيع. بوست <bdi dir=\"ltr\">@build<\/bdi> عدّى 30 ألف like، والريبلايز مليانة لخبطة من الاسم (بقى فيه منتجين اسمهم <bdi dir=\"ltr\">Grok Build<\/bdi>).",
-   "detail": "الجديد كمان حسب الإعلان الرسمي: Projects مشتركة لأكتر من شخص مع agents، نشر الأبلكيشن كـhosted app بـURL، <bdi dir=\"ltr\">Agents SDK<\/bdi>، و<strong>computer use محلي وفي الـcloud<\/strong> عشان الـagents «تدوس على desktop apps وتراجع شغل الـUI». الـAgents Window الجديد في open beta وهيتعمّم على أسابيع. بوست <bdi dir=\"ltr\">@build<\/bdi> عدّى 30 ألف like، والريبلايز مليانة لخبطة من الاسم (بقى فيه منتجين اسمهم <bdi dir=\"ltr\">Grok Build<\/bdi>).",
+   "titleHtml": "<bdi dir=\"ltr\">Amazon<\/bdi> نزّلت <bdi dir=\"ltr\">Amazon Ergo<\/bdi>: موديل open-weights للكود والـagents",
+   "summaryHtml": "في <bdi dir=\"ltr\">re:Invent<\/bdi> أعلنت <bdi dir=\"ltr\">Amazon<\/bdi> عن <bdi dir=\"ltr\">Amazon Ergo<\/bdi>: موديل <bdi dir=\"ltr\">MoE<\/bdi> حجمه 1.1T parameter (55B active)، و context بـ1M token، ومعمول للـsoftware engineering والـagentic workflows. الـweights مفتوحة على <bdi dir=\"ltr\">Hugging Face<\/bdi> ومتاح على <bdi dir=\"ltr\">Amazon Bedrock<\/bdi> بأكتر من 400 output token في الثانية.",
+   "summary": "في <bdi dir=\"ltr\">re:Invent<\/bdi> أعلنت <bdi dir=\"ltr\">Amazon<\/bdi> عن <bdi dir=\"ltr\">Amazon Ergo<\/bdi>: موديل <bdi dir=\"ltr\">MoE<\/bdi> حجمه 1.1T parameter (55B active)، و context بـ1M token، ومعمول للـsoftware engineering والـagentic workflows. الـweights مفتوحة على <bdi dir=\"ltr\">Hugging Face<\/bdi> ومتاح على <bdi dir=\"ltr\">Amazon Bedrock<\/bdi> بأكتر من 400 output token في الثانية.",
+   "detailHtml": "حسب أرقام <bdi dir=\"ltr\">Amazon<\/bdi> نفسها: 74.2% على <bdi dir=\"ltr\">DeepSWE<\/bdi> (التاني بعد <bdi dir=\"ltr\">Kimi K3.1 Pro<\/bdi> 77.9%)، وعلى الـbenchmark الداخلي <bdi dir=\"ltr\">AI SWE<\/bdi> جاب 65.4% قصاد 85.3% لـ<bdi dir=\"ltr\">Opus 5.5<\/bdi> و80.8% لـ<bdi dir=\"ltr\">GPT-6 Astra<\/bdi>. يعني لسه ورا الموديلات المقفولة، بس أسرع وأرخص بكتير: <bdi dir=\"ltr\">Andy Jassy<\/bdi> قال إن متوسط المهمة 14.3 دقيقة و1.41 دولار. <bdi dir=\"ltr\">Artificial Analysis<\/bdi> (تقييم مستقل) حطّته عند 38 على الـIntelligence Index، الأول بين الـopen weights الأمريكية. بوست <bdi dir=\"ltr\">@JeffBezos<\/bdi> عدّى 123 ألف like.",
+   "detail": "حسب أرقام <bdi dir=\"ltr\">Amazon<\/bdi> نفسها: 74.2% على <bdi dir=\"ltr\">DeepSWE<\/bdi> (التاني بعد <bdi dir=\"ltr\">Kimi K3.1 Pro<\/bdi> 77.9%)، وعلى الـbenchmark الداخلي <bdi dir=\"ltr\">AI SWE<\/bdi> جاب 65.4% قصاد 85.3% لـ<bdi dir=\"ltr\">Opus 5.5<\/bdi> و80.8% لـ<bdi dir=\"ltr\">GPT-6 Astra<\/bdi>. يعني لسه ورا الموديلات المقفولة، بس أسرع وأرخص بكتير: <bdi dir=\"ltr\">Andy Jassy<\/bdi> قال إن متوسط المهمة 14.3 دقيقة و1.41 دولار. <bdi dir=\"ltr\">Artificial Analysis<\/bdi> (تقييم مستقل) حطّته عند 38 على الـIntelligence Index، الأول بين الـopen weights الأمريكية. بوست <bdi dir=\"ltr\">@JeffBezos<\/bdi> عدّى 123 ألف like.",
    "sources": [
     {
      "type": "official",
-     "href": "https://grok.com/news/cursor-is-now-grok-build",
-     "url": "https://grok.com/news/cursor-is-now-grok-build",
+     "href": "https://www.aboutamazon.com/amazon-ergo",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
      "label": "المصدر: الموقع الرسمي"
     },
     {
      "type": "x",
-     "href": "https://x.com/build/status/2127470300136964424",
-     "url": "https://x.com/build/status/2127470300136964424",
+     "href": "https://x.com/JeffBezos/status/2127828099622695164",
+     "url": "https://x.com/JeffBezos/status/2127828099622695164",
      "label": "المصدر: X"
     },
     {
      "type": "x",
-     "href": "https://x.com/SpaceXSI/status/2127548009206669335",
-     "url": "https://x.com/SpaceXSI/status/2127548009206669335",
+     "href": "https://x.com/ajassy/status/2127848356768837910",
+     "url": "https://x.com/ajassy/status/2127848356768837910",
      "label": "المصدر: X"
     }
    ],
-   "handle": "build",
-   "postUrl": "https://x.com/build/status/2127470300136964424",
+   "handle": "JeffBezos",
+   "postUrl": "https://x.com/JeffBezos/status/2127828099622695164",
    "engagement": {
-    "likes": 30252,
-    "reposts": 2784,
-    "replies": 2096,
-    "bookmarks": 5054
+    "likes": 123079,
+    "reposts": 10439,
+    "replies": 4883,
+    "bookmarks": 36392
    },
    "rank": 2
   },
   {
-   "titleHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi>: موديل داخلي لقى ثغرة عمرها 18 سنة في firmware السيرفرات، عدّت من الـfuzzing والـaudits",
-   "summaryHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi> نشرت تفاصيل <bdi dir=\"ltr\">CVE-2026-97631<\/bdi> في <bdi dir=\"ltr\">EDK II<\/bdi> (أساس firmware معظم السيرفرات): remote code execution قبل ما الـOS يقوم وقت الـnetwork boot (<bdi dir=\"ltr\">PXE<\/bdi>)، تقييمها 9.5/10. الكود موجود من 2008، واتراجع واتعمله audits وfuzzing ومحدش شافه. الموديل كمان كتب الـpatch و<strong>unit tests<\/strong> وdetection rules.",
-   "summary": "<bdi dir=\"ltr\">Anthropic<\/bdi> نشرت تفاصيل <bdi dir=\"ltr\">CVE-2026-97631<\/bdi> في <bdi dir=\"ltr\">EDK II<\/bdi> (أساس firmware معظم السيرفرات): remote code execution قبل ما الـOS يقوم وقت الـnetwork boot (<bdi dir=\"ltr\">PXE<\/bdi>)، تقييمها 9.5/10. الكود موجود من 2008، واتراجع واتعمله audits وfuzzing ومحدش شافه. الموديل كمان كتب الـpatch و<strong>unit tests<\/strong> وdetection rules.",
-   "detailHtml": "النقطة اللي تهمّك كـtester: الموديل «سأل عن منطق» الـcopy loop واختبر سيناريو رسالة ICMP كبيرة بشكل غير طبيعي، وده بالظبط نوع الـedge case اللي البشر بيفترضوا إنه مش هيحصل. <bdi dir=\"ltr\">Google<\/bdi> لقت نفس الثغرة بموديل عندها في نفس الوقت تقريباً. الـpatch اتدمج في 15 أكتوبر، بس وصوله للأجهزة هياخد شهور.",
-   "detail": "النقطة اللي تهمّك كـtester: الموديل «سأل عن منطق» الـcopy loop واختبر سيناريو رسالة ICMP كبيرة بشكل غير طبيعي، وده بالظبط نوع الـedge case اللي البشر بيفترضوا إنه مش هيحصل. <bdi dir=\"ltr\">Google<\/bdi> لقت نفس الثغرة بموديل عندها في نفس الوقت تقريباً. الـpatch اتدمج في 15 أكتوبر، بس وصوله للأجهزة هياخد شهور.",
+   "titleHtml": "Skill لـ<bdi dir=\"ltr\">model-based testing<\/bdi>: الـagent يرسم الـflow كـstate machine و<bdi dir=\"ltr\">Playwright<\/bdi> يختبر كل المسارات",
+   "summaryHtml": "<bdi dir=\"ltr\">David Khourshid<\/bdi> (صاحب <bdi dir=\"ltr\">XState<\/bdi>) ضاف skill اسمها <bdi dir=\"ltr\">model-based-testing<\/bdi> لـ<bdi dir=\"ltr\">Stately Skills<\/bdi>: الـagent بيحوّل اللي المستخدم يقدر يشوفه ويعمله لـstate machine، ويطلّع منها test paths، ويقيس الـcoverage على الـstates والـtransitions.",
+   "summary": "<bdi dir=\"ltr\">David Khourshid<\/bdi> (صاحب <bdi dir=\"ltr\">XState<\/bdi>) ضاف skill اسمها <bdi dir=\"ltr\">model-based-testing<\/bdi> لـ<bdi dir=\"ltr\">Stately Skills<\/bdi>: الـagent بيحوّل اللي المستخدم يقدر يشوفه ويعمله لـstate machine، ويطلّع منها test paths، ويقيس الـcoverage على الـstates والـtransitions.",
+   "detailHtml": "الحتة الأهم للـQA: لو طلبت منه «يستبدل» تستات <bdi dir=\"ltr\">Playwright<\/bdi> القديمة، بيعمل <strong>parity ledger<\/strong> فيه كل تست (mapped / residual / dropped)، ومابيمسحش تست قديم غير لما الـreplay يعدّي ومعاه negative controls. التستات اللي الموديل مايعرفش يعبّر عنها (screenshots، accessibility audits) بتفضل زي ما هي. التنصيب: <code>npx skills add statelyai/skills --skill model-based-testing<\/code>. البوست اتحفظ 211 مرة.",
+   "detail": "الحتة الأهم للـQA: لو طلبت منه «يستبدل» تستات <bdi dir=\"ltr\">Playwright<\/bdi> القديمة، بيعمل <strong>parity ledger<\/strong> فيه كل تست (mapped / residual / dropped)، ومابيمسحش تست قديم غير لما الـreplay يعدّي ومعاه negative controls. التستات اللي الموديل مايعرفش يعبّر عنها (screenshots، accessibility audits) بتفضل زي ما هي. التنصيب: <code>npx skills add statelyai/skills --skill model-based-testing<\/code>. البوست اتحفظ 211 مرة.",
    "sources": [
     {
-     "type": "official",
-     "href": "https://www.anthropic.com/research/server-firmware-vulnerability",
-     "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-     "label": "المصدر: الموقع الرسمي"
+     "type": "x",
+     "href": "https://x.com/DavidKPiano/status/2127783912562626888",
+     "url": "https://x.com/DavidKPiano/status/2127783912562626888",
+     "label": "المصدر: X"
+    },
+    {
+     "type": "github",
+     "href": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
+     "url": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
+     "label": "المصدر: GitHub"
     }
    ],
+   "handle": "DavidKPiano",
+   "postUrl": "https://x.com/DavidKPiano/status/2127783912562626888",
+   "engagement": {
+    "likes": 218,
+    "reposts": 20,
+    "replies": 15,
+    "bookmarks": 211
+   },
    "rank": 3
   }
  ],
@@ -751,306 +765,199 @@ code {
    "id": "official",
    "label": "إصدارات رسمية",
    "kind": "official",
-   "noteHtml": "من الإثنين 30 نوفمبر الصبح لحد الثلاثاء 1 ديسمبر الصبح (توقيت القاهرة).",
+   "noteHtml": "من الثلاثاء 1 ديسمبر الصبح لحد الأربعاء 2 ديسمبر الصبح (توقيت القاهرة). معظم الأخبار من اليوم التاني لـ<bdi dir=\"ltr\">AWS re:Invent<\/bdi>.",
    "items": [
     {
-     "titleHtml": "<bdi dir=\"ltr\">Codex<\/bdi> بقى بيفتح browser وdesktop في <bdi dir=\"ltr\">Codex Cloud<\/bdi>: يبني الـfeature ويجرّبها بنفسه",
-     "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> أعلنت إن <bdi dir=\"ltr\">Codex<\/bdi> في <bdi dir=\"ltr\">Codex Cloud<\/bdi> يقدر دلوقتي يستخدم browser وdesktop عشان <strong>يبني ويختبر features أو يعيد إنتاج bugs<\/strong>. وتقدر تفتح الأبلكيشن اللي شغّال عن طريق private preview link أو تدخل عليه بـ<bdi dir=\"ltr\">SSH<\/bdi>. ممكن تبدأ في الـDefault environment من غير repo، أو تعمل environment مربوطة بـrepo على <bdi dir=\"ltr\">GitHub<\/bdi> أو <bdi dir=\"ltr\">GitLab<\/bdi>.",
-     "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> أعلنت إن <bdi dir=\"ltr\">Codex<\/bdi> في <bdi dir=\"ltr\">Codex Cloud<\/bdi> يقدر دلوقتي يستخدم browser وdesktop عشان <strong>يبني ويختبر features أو يعيد إنتاج bugs<\/strong>. وتقدر تفتح الأبلكيشن اللي شغّال عن طريق private preview link أو تدخل عليه بـ<bdi dir=\"ltr\">SSH<\/bdi>. ممكن تبدأ في الـDefault environment من غير repo، أو تعمل environment مربوطة بـrepo على <bdi dir=\"ltr\">GitHub<\/bdi> أو <bdi dir=\"ltr\">GitLab<\/bdi>.",
-     "detailHtml": "ليه مهم ليك: ده أول مرة الـcoding agent بتاع <bdi dir=\"ltr\">OpenAI<\/bdi> في الـcloud «يدوس» على الـUI اللي كتبه بدل ما يكتفي بالـunit tests. <bdi dir=\"ltr\">Thibault Sottiaux<\/bdi> من فريق <bdi dir=\"ltr\">Codex<\/bdi> كتب بعدها إن «2027 هتبقى سنة <bdi dir=\"ltr\">Codex Cloud<\/bdi>» وإن الفرق اللي بتظبط البيئة بتبقى أكثر إنتاجية (رأي vendor، خده بحذر). معناه إن الـbug report الكويس (خطوات واضحة + environment) بقى input مباشر لـagent يعيد إنتاج المشكلة.",
-     "detail": "ليه مهم ليك: ده أول مرة الـcoding agent بتاع <bdi dir=\"ltr\">OpenAI<\/bdi> في الـcloud «يدوس» على الـUI اللي كتبه بدل ما يكتفي بالـunit tests. <bdi dir=\"ltr\">Thibault Sottiaux<\/bdi> من فريق <bdi dir=\"ltr\">Codex<\/bdi> كتب بعدها إن «2027 هتبقى سنة <bdi dir=\"ltr\">Codex Cloud<\/bdi>» وإن الفرق اللي بتظبط البيئة بتبقى أكثر إنتاجية (رأي vendor، خده بحذر). معناه إن الـbug report الكويس (خطوات واضحة + environment) بقى input مباشر لـagent يعيد إنتاج المشكلة.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/OpenAIDevs/status/2127535412822659537",
-       "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "x",
-       "href": "https://x.com/thsottiaux/status/2127630384460668973",
-       "url": "https://x.com/thsottiaux/status/2127630384460668973",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "OpenAIDevs",
-     "postUrl": "https://x.com/OpenAIDevs/status/2127535412822659537",
-     "engagement": {
-      "likes": 2275,
-      "reposts": 150,
-      "replies": 178,
-      "bookmarks": 968
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">Cursor<\/bdi> بقى اسمه <bdi dir=\"ltr\">Grok Build<\/bdi>، واتكتب من الأول وبقى أسرع 3-10 مرات",
-     "summaryHtml": "<bdi dir=\"ltr\">SpaceXSI<\/bdi> وحّدت أدوات الكود تحت اسم <bdi dir=\"ltr\">Grok Build<\/bdi>: تطبيق <bdi dir=\"ltr\">Cursor<\/bdi> للـdesktop بقى <bdi dir=\"ltr\">Grok Build Desktop<\/bdi> (الـAgents Window اتكتب من الصفر، 3x أسرع في الاستجابة وذاكرة أقل)، و<bdi dir=\"ltr\">Grok Build TUI<\/bdi> في الـterminal بقى شغّال على الـagent harness بتاع <bdi dir=\"ltr\">Cursor<\/bdi> ومعاه موديلات <bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> والموديلات المفتوحة. الـIDE والـsessions والموديلات بتشتغل زي ما هي.",
-     "summary": "<bdi dir=\"ltr\">SpaceXSI<\/bdi> وحّدت أدوات الكود تحت اسم <bdi dir=\"ltr\">Grok Build<\/bdi>: تطبيق <bdi dir=\"ltr\">Cursor<\/bdi> للـdesktop بقى <bdi dir=\"ltr\">Grok Build Desktop<\/bdi> (الـAgents Window اتكتب من الصفر، 3x أسرع في الاستجابة وذاكرة أقل)، و<bdi dir=\"ltr\">Grok Build TUI<\/bdi> في الـterminal بقى شغّال على الـagent harness بتاع <bdi dir=\"ltr\">Cursor<\/bdi> ومعاه موديلات <bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> والموديلات المفتوحة. الـIDE والـsessions والموديلات بتشتغل زي ما هي.",
-     "detailHtml": "الجديد كمان حسب الإعلان الرسمي: Projects مشتركة لأكتر من شخص مع agents، نشر الأبلكيشن كـhosted app بـURL، <bdi dir=\"ltr\">Agents SDK<\/bdi>، و<strong>computer use محلي وفي الـcloud<\/strong> عشان الـagents «تدوس على desktop apps وتراجع شغل الـUI». الـAgents Window الجديد في open beta وهيتعمّم على أسابيع. بوست <bdi dir=\"ltr\">@build<\/bdi> عدّى 30 ألف like، والريبلايز مليانة لخبطة من الاسم (بقى فيه منتجين اسمهم <bdi dir=\"ltr\">Grok Build<\/bdi>).",
-     "detail": "الجديد كمان حسب الإعلان الرسمي: Projects مشتركة لأكتر من شخص مع agents، نشر الأبلكيشن كـhosted app بـURL، <bdi dir=\"ltr\">Agents SDK<\/bdi>، و<strong>computer use محلي وفي الـcloud<\/strong> عشان الـagents «تدوس على desktop apps وتراجع شغل الـUI». الـAgents Window الجديد في open beta وهيتعمّم على أسابيع. بوست <bdi dir=\"ltr\">@build<\/bdi> عدّى 30 ألف like، والريبلايز مليانة لخبطة من الاسم (بقى فيه منتجين اسمهم <bdi dir=\"ltr\">Grok Build<\/bdi>).",
+     "titleHtml": "<bdi dir=\"ltr\">Amazon<\/bdi> نزّلت <bdi dir=\"ltr\">Amazon Ergo<\/bdi>: موديل open-weights للكود والـagents",
+     "summaryHtml": "في <bdi dir=\"ltr\">re:Invent<\/bdi> أعلنت <bdi dir=\"ltr\">Amazon<\/bdi> عن <bdi dir=\"ltr\">Amazon Ergo<\/bdi>: موديل <bdi dir=\"ltr\">MoE<\/bdi> حجمه 1.1T parameter (55B active)، و context بـ1M token، ومعمول للـsoftware engineering والـagentic workflows. الـweights مفتوحة على <bdi dir=\"ltr\">Hugging Face<\/bdi> ومتاح على <bdi dir=\"ltr\">Amazon Bedrock<\/bdi> بأكتر من 400 output token في الثانية.",
+     "summary": "في <bdi dir=\"ltr\">re:Invent<\/bdi> أعلنت <bdi dir=\"ltr\">Amazon<\/bdi> عن <bdi dir=\"ltr\">Amazon Ergo<\/bdi>: موديل <bdi dir=\"ltr\">MoE<\/bdi> حجمه 1.1T parameter (55B active)، و context بـ1M token، ومعمول للـsoftware engineering والـagentic workflows. الـweights مفتوحة على <bdi dir=\"ltr\">Hugging Face<\/bdi> ومتاح على <bdi dir=\"ltr\">Amazon Bedrock<\/bdi> بأكتر من 400 output token في الثانية.",
+     "detailHtml": "حسب أرقام <bdi dir=\"ltr\">Amazon<\/bdi> نفسها: 74.2% على <bdi dir=\"ltr\">DeepSWE<\/bdi> (التاني بعد <bdi dir=\"ltr\">Kimi K3.1 Pro<\/bdi> 77.9%)، وعلى الـbenchmark الداخلي <bdi dir=\"ltr\">AI SWE<\/bdi> جاب 65.4% قصاد 85.3% لـ<bdi dir=\"ltr\">Opus 5.5<\/bdi> و80.8% لـ<bdi dir=\"ltr\">GPT-6 Astra<\/bdi>. يعني لسه ورا الموديلات المقفولة، بس أسرع وأرخص بكتير: <bdi dir=\"ltr\">Andy Jassy<\/bdi> قال إن متوسط المهمة 14.3 دقيقة و1.41 دولار. <bdi dir=\"ltr\">Artificial Analysis<\/bdi> (تقييم مستقل) حطّته عند 38 على الـIntelligence Index، الأول بين الـopen weights الأمريكية. بوست <bdi dir=\"ltr\">@JeffBezos<\/bdi> عدّى 123 ألف like.",
+     "detail": "حسب أرقام <bdi dir=\"ltr\">Amazon<\/bdi> نفسها: 74.2% على <bdi dir=\"ltr\">DeepSWE<\/bdi> (التاني بعد <bdi dir=\"ltr\">Kimi K3.1 Pro<\/bdi> 77.9%)، وعلى الـbenchmark الداخلي <bdi dir=\"ltr\">AI SWE<\/bdi> جاب 65.4% قصاد 85.3% لـ<bdi dir=\"ltr\">Opus 5.5<\/bdi> و80.8% لـ<bdi dir=\"ltr\">GPT-6 Astra<\/bdi>. يعني لسه ورا الموديلات المقفولة، بس أسرع وأرخص بكتير: <bdi dir=\"ltr\">Andy Jassy<\/bdi> قال إن متوسط المهمة 14.3 دقيقة و1.41 دولار. <bdi dir=\"ltr\">Artificial Analysis<\/bdi> (تقييم مستقل) حطّته عند 38 على الـIntelligence Index، الأول بين الـopen weights الأمريكية. بوست <bdi dir=\"ltr\">@JeffBezos<\/bdi> عدّى 123 ألف like.",
      "sources": [
       {
        "type": "official",
-       "href": "https://grok.com/news/cursor-is-now-grok-build",
-       "url": "https://grok.com/news/cursor-is-now-grok-build",
+       "href": "https://www.aboutamazon.com/amazon-ergo",
+       "url": "https://www.aboutamazon.com/amazon-ergo",
        "label": "المصدر: الموقع الرسمي"
       },
       {
        "type": "x",
-       "href": "https://x.com/build/status/2127470300136964424",
-       "url": "https://x.com/build/status/2127470300136964424",
+       "href": "https://x.com/JeffBezos/status/2127828099622695164",
+       "url": "https://x.com/JeffBezos/status/2127828099622695164",
        "label": "المصدر: X"
       },
       {
        "type": "x",
-       "href": "https://x.com/SpaceXSI/status/2127548009206669335",
-       "url": "https://x.com/SpaceXSI/status/2127548009206669335",
+       "href": "https://x.com/ajassy/status/2127848356768837910",
+       "url": "https://x.com/ajassy/status/2127848356768837910",
        "label": "المصدر: X"
       }
      ],
-     "handle": "build",
-     "postUrl": "https://x.com/build/status/2127470300136964424",
+     "handle": "JeffBezos",
+     "postUrl": "https://x.com/JeffBezos/status/2127828099622695164",
      "engagement": {
-      "likes": 30252,
-      "reposts": 2784,
-      "replies": 2096,
-      "bookmarks": 5054
+      "likes": 123079,
+      "reposts": 10439,
+      "replies": 4883,
+      "bookmarks": 36392
      }
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">Claude<\/bdi> Projects الجديدة (beta) لـTeam وEnterprise: شغلانة كبيرة بتتقسم على threads بالتوازي",
-     "summaryHtml": "تديله شغلانة كبيرة زي code migration أو الرد على RFP، و<bdi dir=\"ltr\">Claude<\/bdi> يقسّمها لـthreads تشتغل بالتوازي، والـcloud threads بتكمّل حتى لو قفلت اللابتوب. لازم Owner يفعّلها من Organization settings، وفي Team plans المؤهلة هتتفعّل تلقائياً من <strong>9 ديسمبر<\/strong> إلا لو الـOwner اختار «Keep disabled».",
-     "summary": "تديله شغلانة كبيرة زي code migration أو الرد على RFP، و<bdi dir=\"ltr\">Claude<\/bdi> يقسّمها لـthreads تشتغل بالتوازي، والـcloud threads بتكمّل حتى لو قفلت اللابتوب. لازم Owner يفعّلها من Organization settings، وفي Team plans المؤهلة هتتفعّل تلقائياً من <strong>9 ديسمبر<\/strong> إلا لو الـOwner اختار «Keep disabled».",
-     "detailHtml": "لو شركتك على Team plan، اعرف إن الإعدادات دي هتتغيّر لوحدها في 9 ديسمبر. وفي الـAPI، الـCompliance API والـEnterprise Analytics بقوا بيغطّوا الـprojects الجديدة.",
-     "detail": "لو شركتك على Team plan، اعرف إن الإعدادات دي هتتغيّر لوحدها في 9 ديسمبر. وفي الـAPI، الـCompliance API والـEnterprise Analytics بقوا بيغطّوا الـprojects الجديدة.",
+     "titleHtml": "<bdi dir=\"ltr\">Amazon Ergo<\/bdi> وصل <bdi dir=\"ltr\">Kiro<\/bdi>، ومعاه Shared <bdi dir=\"ltr\">Kiro Crew<\/bdi> للفريق كله",
+     "summaryHtml": "<bdi dir=\"ltr\">Amazon Ergo<\/bdi> بقى متاح في <bdi dir=\"ltr\">Kiro<\/bdi> كـexperimental preview للمشتركين المدفوعين (مش في الـFree tier، والـinference في أمريكا بس، بـ1.2x credit multiplier). وقبلها بيوم نزل Shared <bdi dir=\"ltr\">Kiro Crew<\/bdi>: crew واحد للفريق فيه memory وskills وschedules مشتركة، فلو صحّحت الـagent مرة التصحيح يوصل للكل.",
+     "summary": "<bdi dir=\"ltr\">Amazon Ergo<\/bdi> بقى متاح في <bdi dir=\"ltr\">Kiro<\/bdi> كـexperimental preview للمشتركين المدفوعين (مش في الـFree tier، والـinference في أمريكا بس، بـ1.2x credit multiplier). وقبلها بيوم نزل Shared <bdi dir=\"ltr\">Kiro Crew<\/bdi>: crew واحد للفريق فيه memory وskills وschedules مشتركة، فلو صحّحت الـagent مرة التصحيح يوصل للكل.",
+     "detailHtml": "<bdi dir=\"ltr\">Kiro<\/bdi> نفسه بينصح تستخدمه في الـprototyping والـdebugging واختبار التغييرات، وتختار موديل تاني لو المهمة بتبدأ من screenshot لأن <bdi dir=\"ltr\">Amazon Ergo<\/bdi> بيقبل text بس.",
+     "detail": "<bdi dir=\"ltr\">Kiro<\/bdi> نفسه بينصح تستخدمه في الـprototyping والـdebugging واختبار التغييرات، وتختار موديل تاني لو المهمة بتبدأ من screenshot لأن <bdi dir=\"ltr\">Amazon Ergo<\/bdi> بيقبل text بس.",
      "sources": [
       {
        "type": "official",
-       "href": "https://support.claude.com/en/articles/12138966-release-notes",
-       "url": "https://support.claude.com/en/articles/12138966-release-notes",
+       "href": "https://kiro.dev/blog/ergo/",
+       "url": "https://kiro.dev/blog/ergo/",
        "label": "المصدر: الموقع الرسمي"
       },
       {
        "type": "x",
-       "href": "https://x.com/claudeai/status/2127510153205608636",
-       "url": "https://x.com/claudeai/status/2127510153205608636",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "claudeai",
-     "postUrl": "https://x.com/claudeai/status/2127510153205608636",
-     "engagement": {
-      "likes": 6598,
-      "reposts": 323,
-      "replies": 330,
-      "bookmarks": 2314
-     }
-    },
-    {
-     "titleHtml": "لو عندك تستات بتنادي <bdi dir=\"ltr\">claude-sonnet-4-5<\/bdi>: هترجع error من النهارده",
-     "summaryHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi> شالت <bdi dir=\"ltr\">Claude Sonnet 4.5<\/bdi> (<bdi dir=\"ltr\">claude-sonnet-4-5-20250929<\/bdi> و<bdi dir=\"ltr\">claude-sonnet-4-5<\/bdi>) من الـ<bdi dir=\"ltr\">Claude API<\/bdi> في 30 نوفمبر، وأي request ليه بيرجع error. كمان اتشال fast mode من <bdi dir=\"ltr\">Claude Opus 4.8<\/bdi>: أي request فيه <bdi dir=\"ltr\">speed: \"fast\"<\/bdi> على <bdi dir=\"ltr\">claude-opus-4-8<\/bdi> بيرجع error.",
-     "summary": "<bdi dir=\"ltr\">Anthropic<\/bdi> شالت <bdi dir=\"ltr\">Claude Sonnet 4.5<\/bdi> (<bdi dir=\"ltr\">claude-sonnet-4-5-20250929<\/bdi> و<bdi dir=\"ltr\">claude-sonnet-4-5<\/bdi>) من الـ<bdi dir=\"ltr\">Claude API<\/bdi> في 30 نوفمبر، وأي request ليه بيرجع error. كمان اتشال fast mode من <bdi dir=\"ltr\">Claude Opus 4.8<\/bdi>: أي request فيه <bdi dir=\"ltr\">speed: \"fast\"<\/bdi> على <bdi dir=\"ltr\">claude-opus-4-8<\/bdi> بيرجع error.",
-     "detailHtml": "الحل الرسمي: انقل لـ<bdi dir=\"ltr\">Claude Sonnet 5.5<\/bdi>، ولو عايز fast mode انقل لـ<bdi dir=\"ltr\">Claude Opus 5.5<\/bdi>. لو عندك API tests أو eval scripts أو CI jobs ثابت فيها اسم الموديل، ابحث عنه دلوقتي قبل ما الـpipeline يقع.",
-     "detail": "الحل الرسمي: انقل لـ<bdi dir=\"ltr\">Claude Sonnet 5.5<\/bdi>، ولو عايز fast mode انقل لـ<bdi dir=\"ltr\">Claude Opus 5.5<\/bdi>. لو عندك API tests أو eval scripts أو CI jobs ثابت فيها اسم الموديل، ابحث عنه دلوقتي قبل ما الـpipeline يقع.",
-     "sources": [
-      {
-       "type": "official",
-       "href": "https://platform.claude.com/docs/en/release-notes/overview",
-       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-       "label": "المصدر: الموقع الرسمي"
-      }
-     ]
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi>: موديل داخلي لقى ثغرة عمرها 18 سنة في firmware السيرفرات، عدّت من الـfuzzing والـaudits",
-     "summaryHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi> نشرت تفاصيل <bdi dir=\"ltr\">CVE-2026-97631<\/bdi> في <bdi dir=\"ltr\">EDK II<\/bdi> (أساس firmware معظم السيرفرات): remote code execution قبل ما الـOS يقوم وقت الـnetwork boot (<bdi dir=\"ltr\">PXE<\/bdi>)، تقييمها 9.5/10. الكود موجود من 2008، واتراجع واتعمله audits وfuzzing ومحدش شافه. الموديل كمان كتب الـpatch و<strong>unit tests<\/strong> وdetection rules.",
-     "summary": "<bdi dir=\"ltr\">Anthropic<\/bdi> نشرت تفاصيل <bdi dir=\"ltr\">CVE-2026-97631<\/bdi> في <bdi dir=\"ltr\">EDK II<\/bdi> (أساس firmware معظم السيرفرات): remote code execution قبل ما الـOS يقوم وقت الـnetwork boot (<bdi dir=\"ltr\">PXE<\/bdi>)، تقييمها 9.5/10. الكود موجود من 2008، واتراجع واتعمله audits وfuzzing ومحدش شافه. الموديل كمان كتب الـpatch و<strong>unit tests<\/strong> وdetection rules.",
-     "detailHtml": "النقطة اللي تهمّك كـtester: الموديل «سأل عن منطق» الـcopy loop واختبر سيناريو رسالة ICMP كبيرة بشكل غير طبيعي، وده بالظبط نوع الـedge case اللي البشر بيفترضوا إنه مش هيحصل. <bdi dir=\"ltr\">Google<\/bdi> لقت نفس الثغرة بموديل عندها في نفس الوقت تقريباً. الـpatch اتدمج في 15 أكتوبر، بس وصوله للأجهزة هياخد شهور.",
-     "detail": "النقطة اللي تهمّك كـtester: الموديل «سأل عن منطق» الـcopy loop واختبر سيناريو رسالة ICMP كبيرة بشكل غير طبيعي، وده بالظبط نوع الـedge case اللي البشر بيفترضوا إنه مش هيحصل. <bdi dir=\"ltr\">Google<\/bdi> لقت نفس الثغرة بموديل عندها في نفس الوقت تقريباً. الـpatch اتدمج في 15 أكتوبر، بس وصوله للأجهزة هياخد شهور.",
-     "sources": [
-      {
-       "type": "official",
-       "href": "https://www.anthropic.com/research/server-firmware-vulnerability",
-       "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-       "label": "المصدر: الموقع الرسمي"
-      }
-     ]
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi> حسمت كلام امبارح: أوراق بحثية في الـlattice cryptography… ومافيش خطر عملي",
-     "summaryHtml": "بعد الكلام الكتير امبارح عن «اختراق في الـcryptanalysis»، <bdi dir=\"ltr\">Anthropic<\/bdi> نشرت مجموعة أوراق نظرية. أهم نتيجة: algorithm يحل نظرياً مسائل ورا معيارين post-quantum (<bdi dir=\"ltr\">ML-KEM<\/bdi> و<bdi dir=\"ltr\">ML-DSA<\/bdi>) أسرع على كمبيوتر كمّي، بس <strong>لمفاتيح أكبر بكتير من المستخدمة فعلاً<\/strong>. للأحجام الحقيقية الطريقة أبطأ من الموجود، وجرّبوا يطوّروها لتهديد عملي ومنفعش.",
-     "summary": "بعد الكلام الكتير امبارح عن «اختراق في الـcryptanalysis»، <bdi dir=\"ltr\">Anthropic<\/bdi> نشرت مجموعة أوراق نظرية. أهم نتيجة: algorithm يحل نظرياً مسائل ورا معيارين post-quantum (<bdi dir=\"ltr\">ML-KEM<\/bdi> و<bdi dir=\"ltr\">ML-DSA<\/bdi>) أسرع على كمبيوتر كمّي، بس <strong>لمفاتيح أكبر بكتير من المستخدمة فعلاً<\/strong>. للأحجام الحقيقية الطريقة أبطأ من الموجود، وجرّبوا يطوّروها لتهديد عملي ومنفعش.",
-     "detailHtml": "البوست الرسمي عدّى 31 ألف like. الشركة بتقول إنها لسه شايفة المعيارين من أقوى الموجود، بس النتايج «بتقلل الثقة على المدى الطويل» في الـstructured lattices، وفي المقابل 3 أوراق تانية بتزوّد الثقة في الـunstructured lattices.",
-     "detail": "البوست الرسمي عدّى 31 ألف like. الشركة بتقول إنها لسه شايفة المعيارين من أقوى الموجود، بس النتايج «بتقلل الثقة على المدى الطويل» في الـstructured lattices، وفي المقابل 3 أوراق تانية بتزوّد الثقة في الـunstructured lattices.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/AnthropicAI/status/2127538548119339339",
-       "url": "https://x.com/AnthropicAI/status/2127538548119339339",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "AnthropicAI",
-     "postUrl": "https://x.com/AnthropicAI/status/2127538548119339339",
-     "engagement": {
-      "likes": 31381,
-      "reposts": 5208,
-      "replies": 1858,
-      "bookmarks": 11372
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">Google<\/bdi>: شروط <bdi dir=\"ltr\">Antigravity<\/bdi> اتعدّلت، والمخالفة بتأثر على <bdi dir=\"ltr\">Antigravity<\/bdi> بس مش على حساب <bdi dir=\"ltr\">Google<\/bdi>",
-     "summaryHtml": "استكمال لقصة قفل الحسابات: <bdi dir=\"ltr\">Varun Mohan<\/bdi> من <bdi dir=\"ltr\">Google<\/bdi> أعلن إن شروط استخدام <bdi dir=\"ltr\">Antigravity<\/bdi> اتعدّلت عشان تبقى أوضح، ومنها إن <strong>مسموح تنادي الـAGY harness من harnesses تانية<\/strong>. والأهم: أي مخالفة هتأثر على الوصول لـ<bdi dir=\"ltr\">Antigravity<\/bdi> بس، وفيه طريقة appeal، و«مالهاش أي تأثير على حساب <bdi dir=\"ltr\">Google<\/bdi> بتاعك».",
-     "summary": "استكمال لقصة قفل الحسابات: <bdi dir=\"ltr\">Varun Mohan<\/bdi> من <bdi dir=\"ltr\">Google<\/bdi> أعلن إن شروط استخدام <bdi dir=\"ltr\">Antigravity<\/bdi> اتعدّلت عشان تبقى أوضح، ومنها إن <strong>مسموح تنادي الـAGY harness من harnesses تانية<\/strong>. والأهم: أي مخالفة هتأثر على الوصول لـ<bdi dir=\"ltr\">Antigravity<\/bdi> بس، وفيه طريقة appeal، و«مالهاش أي تأثير على حساب <bdi dir=\"ltr\">Google<\/bdi> بتاعك».",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/_mohansolo/status/2127598572006744189",
-       "url": "https://x.com/_mohansolo/status/2127598572006744189",
+       "href": "https://x.com/kirodotdev/status/2127933697059860756",
+       "url": "https://x.com/kirodotdev/status/2127933697059860756",
        "label": "المصدر: X"
       },
       {
-       "type": "official",
-       "href": "https://antigravity.google/terms/",
-       "url": "https://antigravity.google/terms/",
-       "label": "المصدر: الموقع الرسمي"
-      }
-     ],
-     "handle": "_mohansolo",
-     "postUrl": "https://x.com/_mohansolo/status/2127598572006744189",
-     "engagement": {
-      "likes": 8492,
-      "reposts": 769,
-      "replies": 1017,
-      "bookmarks": 1124
-     }
-    },
-    {
-     "titleHtml": "كل docs الـ<bdi dir=\"ltr\">Gemini API<\/bdi> بقت في <bdi dir=\"ltr\">AI Studio<\/bdi>، ومعاها <bdi dir=\"ltr\">llms.txt<\/bdi> و<bdi dir=\"ltr\">.md<\/bdi> لكل صفحة",
-     "summaryHtml": "<bdi dir=\"ltr\">Google AI Studio<\/bdi> بقى فيه الـAPI reference كامل و<bdi dir=\"ltr\">OpenAPI spec<\/bdi> جنب الـguides، و<bdi dir=\"ltr\">llms.txt<\/bdi> ونسخة <bdi dir=\"ltr\">.md<\/bdi> لكل صفحة، مع markdown تلقائي للـagents عشان يقلل الـtokens.",
-     "summary": "<bdi dir=\"ltr\">Google AI Studio<\/bdi> بقى فيه الـAPI reference كامل و<bdi dir=\"ltr\">OpenAPI spec<\/bdi> جنب الـguides، و<bdi dir=\"ltr\">llms.txt<\/bdi> ونسخة <bdi dir=\"ltr\">.md<\/bdi> لكل صفحة، مع markdown تلقائي للـagents عشان يقلل الـtokens.",
-     "detailHtml": "مفيد لو بتخلّي agent يكتب API tests على <bdi dir=\"ltr\">Gemini<\/bdi>: ادّيله الـ<bdi dir=\"ltr\">OpenAPI spec<\/bdi> أو صفحة الـ<bdi dir=\"ltr\">.md<\/bdi> بدل ما يخمّن الـendpoints.",
-     "detail": "مفيد لو بتخلّي agent يكتب API tests على <bdi dir=\"ltr\">Gemini<\/bdi>: ادّيله الـ<bdi dir=\"ltr\">OpenAPI spec<\/bdi> أو صفحة الـ<bdi dir=\"ltr\">.md<\/bdi> بدل ما يخمّن الـendpoints.",
-     "sources": [
-      {
        "type": "x",
-       "href": "https://x.com/GoogleAIStudio/status/2127481942493037009",
-       "url": "https://x.com/GoogleAIStudio/status/2127481942493037009",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "official",
-       "href": "https://aistudio.google.com/docs",
-       "url": "https://aistudio.google.com/docs",
-       "label": "المصدر: الموقع الرسمي"
-      }
-     ],
-     "handle": "GoogleAIStudio",
-     "postUrl": "https://x.com/GoogleAIStudio/status/2127481942493037009",
-     "engagement": {
-      "likes": 1718,
-      "reposts": 130,
-      "replies": 102,
-      "bookmarks": 538
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">Hugging Face<\/bdi>: <bdi dir=\"ltr\">Inkling-2-Mini<\/bdi> متعدّل لـ<bdi dir=\"ltr\">Pi<\/bdi> بيخلّص <bdi dir=\"ltr\">Terminal-Bench 2.1<\/bdi> في 25 دقيقة بدل 60",
-     "summaryHtml": "<bdi dir=\"ltr\">Hugging Face<\/bdi> نزّلت <bdi dir=\"ltr\">Inkling-2-Mini-pi-adapted<\/bdi> (موديل <bdi dir=\"ltr\">Thinking Machines<\/bdi> متعدّل لـcoding agent اسمه <bdi dir=\"ltr\">Pi<\/bdi>) مع <bdi dir=\"ltr\">GGUF<\/bdi> والـtraining recipe والـeval traces والداتا. نفس النتيجة في 25 دقيقة بدل 60.",
-     "summary": "<bdi dir=\"ltr\">Hugging Face<\/bdi> نزّلت <bdi dir=\"ltr\">Inkling-2-Mini-pi-adapted<\/bdi> (موديل <bdi dir=\"ltr\">Thinking Machines<\/bdi> متعدّل لـcoding agent اسمه <bdi dir=\"ltr\">Pi<\/bdi>) مع <bdi dir=\"ltr\">GGUF<\/bdi> والـtraining recipe والـeval traces والداتا. نفس النتيجة في 25 دقيقة بدل 60.",
-     "detailHtml": "الفكرة اللي تستاهل تتابعها: «harness adapters»، يعني تدريب الموديل على الـharness اللي هيشتغل فيه بدل موديل عام. ده بيأثر على قد إيه نتايج الـbenchmarks بتتنقل لبيئتك.",
-     "detail": "الفكرة اللي تستاهل تتابعها: «harness adapters»، يعني تدريب الموديل على الـharness اللي هيشتغل فيه بدل موديل عام. ده بيأثر على قد إيه نتايج الـbenchmarks بتتنقل لبيئتك.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/ClementDelangue/status/2127438618348146891",
-       "url": "https://x.com/ClementDelangue/status/2127438618348146891",
+       "href": "https://x.com/kirodotdev/status/2127613708549439792",
+       "url": "https://x.com/kirodotdev/status/2127613708549439792",
        "label": "المصدر: X"
       }
      ],
-     "handle": "ClementDelangue",
-     "postUrl": "https://x.com/ClementDelangue/status/2127438618348146891",
+     "handle": "kirodotdev",
+     "postUrl": "https://x.com/kirodotdev/status/2127933697059860756",
      "engagement": {
-      "likes": 2584,
-      "reposts": 236,
-      "replies": 157,
-      "bookmarks": 1571
+      "likes": 191,
+      "reposts": 26,
+      "replies": 20,
+      "bookmarks": 31
      }
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">Step 5<\/bdi> من <bdi dir=\"ltr\">StepFun<\/bdi> نزل رسمي بعد ما كان «جاي»",
-     "summaryHtml": "امبارح <bdi dir=\"ltr\">StepFun<\/bdi> قالت إن <bdi dir=\"ltr\">Step 5<\/bdi> جاي؛ النهارده نزل. حسب <bdi dir=\"ltr\">Artificial Analysis<\/bdi>: MoE بـ600B إجمالي و27B نشطة، 40 على الـIntelligence Index (11 نقطة فوق الـPreview)، 1M context، و<bdi dir=\"ltr\">$1.00/$2.70<\/bdi> لكل مليون token، closed weights ومتاح من الـAPI بتاعهم بس.",
-     "summary": "امبارح <bdi dir=\"ltr\">StepFun<\/bdi> قالت إن <bdi dir=\"ltr\">Step 5<\/bdi> جاي؛ النهارده نزل. حسب <bdi dir=\"ltr\">Artificial Analysis<\/bdi>: MoE بـ600B إجمالي و27B نشطة، 40 على الـIntelligence Index (11 نقطة فوق الـPreview)، 1M context، و<bdi dir=\"ltr\">$1.00/$2.70<\/bdi> لكل مليون token، closed weights ومتاح من الـAPI بتاعهم بس.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/ArtificialAnlys/status/2127585270392598919",
-       "url": "https://x.com/ArtificialAnlys/status/2127585270392598919",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "ArtificialAnlys",
-     "postUrl": "https://x.com/ArtificialAnlys/status/2127585270392598919",
-     "engagement": {
-      "likes": 238,
-      "reposts": 14,
-      "replies": 32,
-      "bookmarks": 24
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> في عيد ميلاد <bdi dir=\"ltr\">ChatGPT<\/bdi> الرابع: «لازم حدود على الـsuperintelligence»",
-     "summaryHtml": "مقال من <bdi dir=\"ltr\">Sam Altman<\/bdi> و<bdi dir=\"ltr\">Greg Brockman<\/bdi> بيقترح مبدأين لمعايير مشتركة: حدود على قد إيه الـsuperintelligence ممكن تبقى أذكى من البشر، تزيد مع الوقت لما الثقة في الأمان تزيد. سياسة مش منتج، بس بيوضح اتجاه المعامل.",
-     "summary": "مقال من <bdi dir=\"ltr\">Sam Altman<\/bdi> و<bdi dir=\"ltr\">Greg Brockman<\/bdi> بيقترح مبدأين لمعايير مشتركة: حدود على قد إيه الـsuperintelligence ممكن تبقى أذكى من البشر، تزيد مع الوقت لما الثقة في الأمان تزيد. سياسة مش منتج، بس بيوضح اتجاه المعامل.",
+     "titleHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi>: <bdi dir=\"ltr\">GPT-6.2 Cyber<\/bdi> وشراكة أوسع مع <bdi dir=\"ltr\">AWS<\/bdi> في الـsecurity",
+     "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> أعلنت <bdi dir=\"ltr\">GPT-6.2 Cyber<\/bdi> (قدرات cybersecurity أقوى واستهلاك tokens أقل) بـearly access للعملاء المؤهلين عن طريق الـAPI و<bdi dir=\"ltr\">Codex<\/bdi> و<bdi dir=\"ltr\">Bedrock<\/bdi>، وتمويل لحد 25 مليون دولار AWS credits لقطاعات الخدمات الأساسية (50 ألف دولار لكل عميل مؤهل).",
+     "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> أعلنت <bdi dir=\"ltr\">GPT-6.2 Cyber<\/bdi> (قدرات cybersecurity أقوى واستهلاك tokens أقل) بـearly access للعملاء المؤهلين عن طريق الـAPI و<bdi dir=\"ltr\">Codex<\/bdi> و<bdi dir=\"ltr\">Bedrock<\/bdi>، وتمويل لحد 25 مليون دولار AWS credits لقطاعات الخدمات الأساسية (50 ألف دولار لكل عميل مؤهل).",
+     "detailHtml": "الجزء الأقرب لشغلك: <bdi dir=\"ltr\">AWS Continuum<\/bdi> بقى متوصّل بـ<bdi dir=\"ltr\">Daybreak<\/bdi>. الـdeveloper يقدر يدخّل الـfinding جوه <bdi dir=\"ltr\">Codex<\/bdi>، والـagent يعدّل الـpatch ويعمل build ويشغّل <strong>التستات الموجودة<\/strong> عشان يتأكد إن الثغرة اتقفلت وإن سلوك السيستم ماتغيّرش، قبل أي merge. (في بلوج <bdi dir=\"ltr\">OpenAI<\/bdi> مكتوب إن <bdi dir=\"ltr\">GPT-6.2 Cyber<\/bdi> «جاي قريب» على <bdi dir=\"ltr\">Bedrock<\/bdi>).",
+     "detail": "الجزء الأقرب لشغلك: <bdi dir=\"ltr\">AWS Continuum<\/bdi> بقى متوصّل بـ<bdi dir=\"ltr\">Daybreak<\/bdi>. الـdeveloper يقدر يدخّل الـfinding جوه <bdi dir=\"ltr\">Codex<\/bdi>، والـagent يعدّل الـpatch ويعمل build ويشغّل <strong>التستات الموجودة<\/strong> عشان يتأكد إن الثغرة اتقفلت وإن سلوك السيستم ماتغيّرش، قبل أي merge. (في بلوج <bdi dir=\"ltr\">OpenAI<\/bdi> مكتوب إن <bdi dir=\"ltr\">GPT-6.2 Cyber<\/bdi> «جاي قريب» على <bdi dir=\"ltr\">Bedrock<\/bdi>).",
      "sources": [
       {
        "type": "official",
-       "href": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+       "href": "https://openai.com/index/openai-aws-reinvent-2026/",
+       "url": "https://openai.com/index/openai-aws-reinvent-2026/",
        "label": "المصدر: الموقع الرسمي"
       },
       {
        "type": "x",
-       "href": "https://x.com/OpenAI/status/2127474840118702200",
-       "url": "https://x.com/OpenAI/status/2127474840118702200",
+       "href": "https://x.com/OpenAI/status/2127923202923860274",
+       "url": "https://x.com/OpenAI/status/2127923202923860274",
        "label": "المصدر: X"
       }
      ],
      "handle": "OpenAI",
-     "postUrl": "https://x.com/OpenAI/status/2127474840118702200",
+     "postUrl": "https://x.com/OpenAI/status/2127923202923860274",
      "engagement": {
-      "likes": 4416,
-      "reposts": 444,
-      "replies": 861,
-      "bookmarks": 1115
+      "likes": 3069,
+      "reposts": 297,
+      "replies": 381,
+      "bookmarks": 537
      }
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">Ai2<\/bdi> نزّلت <bdi dir=\"ltr\">Olmicro<\/bdi>: 5 موديلات صغيرة مفتوحة بالكامل (275M–2.7B)",
-     "summaryHtml": "موديلات مفتوحة بالكامل مع checkpoints من طول التدريب، معمولة للبحث بميزانية compute صغيرة. مش هتغيّر شغلك بكرة، بس مفيدة لو حابب تفهم الموديلات من جوه.",
-     "summary": "موديلات مفتوحة بالكامل مع checkpoints من طول التدريب، معمولة للبحث بميزانية compute صغيرة. مش هتغيّر شغلك بكرة، بس مفيدة لو حابب تفهم الموديلات من جوه.",
+     "titleHtml": "<bdi dir=\"ltr\">Claude<\/bdi> هيشتغل on-premises لأول مرة عن طريق <bdi dir=\"ltr\">AWS AI Factories<\/bdi>",
+     "summaryHtml": "<bdi dir=\"ltr\">AWS<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> أعلنوا في <bdi dir=\"ltr\">re:Invent<\/bdi> إن الشركات هتقدر تشغّل <bdi dir=\"ltr\">Claude<\/bdi> جوه الـdata centers بتاعتها عن طريق <bdi dir=\"ltr\">AI Factories<\/bdi> و<bdi dir=\"ltr\">Bedrock<\/bdi>، ومعاه خدمة <bdi dir=\"ltr\">Claude Managed Agents for Amazon Bedrock<\/bdi>. هاردوير <bdi dir=\"ltr\">Nitro v7<\/bdi> بيعزل الشغل بحيث لا <bdi dir=\"ltr\">AWS<\/bdi> ولا <bdi dir=\"ltr\">Anthropic<\/bdi> يقدروا يشوفوا الـprompts أو الـoutputs.",
+     "summary": "<bdi dir=\"ltr\">AWS<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> أعلنوا في <bdi dir=\"ltr\">re:Invent<\/bdi> إن الشركات هتقدر تشغّل <bdi dir=\"ltr\">Claude<\/bdi> جوه الـdata centers بتاعتها عن طريق <bdi dir=\"ltr\">AI Factories<\/bdi> و<bdi dir=\"ltr\">Bedrock<\/bdi>، ومعاه خدمة <bdi dir=\"ltr\">Claude Managed Agents for Amazon Bedrock<\/bdi>. هاردوير <bdi dir=\"ltr\">Nitro v7<\/bdi> بيعزل الشغل بحيث لا <bdi dir=\"ltr\">AWS<\/bdi> ولا <bdi dir=\"ltr\">Anthropic<\/bdi> يقدروا يشوفوا الـprompts أو الـoutputs.",
+     "detailHtml": "لسه مفيش ميعاد إطلاق ولا أسعار ولا قايمة موديلات، ولحد وقت التقرير مالقيناش بوست رسمي من الشركتين؛ المصدر TechCrunch. مهم للبنوك والجهات الحكومية اللي مش بتقدر تبعت داتا للـcloud.",
+     "detail": "لسه مفيش ميعاد إطلاق ولا أسعار ولا قايمة موديلات، ولحد وقت التقرير مالقيناش بوست رسمي من الشركتين؛ المصدر TechCrunch. مهم للبنوك والجهات الحكومية اللي مش بتقدر تبعت داتا للـcloud.",
+     "sources": [
+      {
+       "type": "news",
+       "href": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+       "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">Vercel<\/bdi>: <bdi dir=\"ltr\">Security Review<\/bdi> بقى يعمل Deep Scan للـcodebase كله، و<bdi dir=\"ltr\">Vercel Board<\/bdi> لتنسيق الـagents",
+     "summaryHtml": "<bdi dir=\"ltr\">Vercel Security Review<\/bdi> بقى يقدر يعمل Deep Scans على الـcodebase أو المشروع كله. و<bdi dir=\"ltr\">Guillermo Rauch<\/bdi> كتب إنك «هتتصدم» من اللي هيطلع لو شغّلته. وفي مقال «The mainframe era of AI is ending» شرح ليه عملوا <bdi dir=\"ltr\">Vercel Board<\/bdi>: لوحة مشتركة الـagents بتحجز منها المهام عشان مايحلّوش نفس المشكلة 3 أو 4 مرات، وبقى ممكن تجيب الـbackend والـstorage بتوعك.",
+     "summary": "<bdi dir=\"ltr\">Vercel Security Review<\/bdi> بقى يقدر يعمل Deep Scans على الـcodebase أو المشروع كله. و<bdi dir=\"ltr\">Guillermo Rauch<\/bdi> كتب إنك «هتتصدم» من اللي هيطلع لو شغّلته. وفي مقال «The mainframe era of AI is ending» شرح ليه عملوا <bdi dir=\"ltr\">Vercel Board<\/bdi>: لوحة مشتركة الـagents بتحجز منها المهام عشان مايحلّوش نفس المشكلة 3 أو 4 مرات، وبقى ممكن تجيب الـbackend والـstorage بتوعك.",
+     "detailHtml": "مقال Rauch اتحفظ أكتر من 550 مرة. الفكرة الأساسية فيه: الشغل بيتنقل من «engineer واحد معاه agent» لـ«agents كتير بتنسّق مع بعض»، ولازم يبقى فيه audit عليهم. رأي vendor، فخده بحذر.",
+     "detail": "مقال Rauch اتحفظ أكتر من 550 مرة. الفكرة الأساسية فيه: الشغل بيتنقل من «engineer واحد معاه agent» لـ«agents كتير بتنسّق مع بعض»، ولازم يبقى فيه audit عليهم. رأي vendor، فخده بحذر.",
      "sources": [
       {
        "type": "official",
-       "href": "https://allenai.org/blog/olmicro",
-       "url": "https://allenai.org/blog/olmicro",
+       "href": "https://vercel.com/changelog/vercel-security-deep-scans",
+       "url": "https://vercel.com/changelog/vercel-security-deep-scans",
        "label": "المصدر: الموقع الرسمي"
       },
       {
        "type": "x",
-       "href": "https://x.com/allen_ai/status/2127440274473292054",
-       "url": "https://x.com/allen_ai/status/2127440274473292054",
+       "href": "https://x.com/vercel_dev/status/2127881504772817312",
+       "url": "https://x.com/vercel_dev/status/2127881504772817312",
+       "label": "المصدر: X"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/rauchg/status/2127907745345229302",
+       "url": "https://x.com/rauchg/status/2127907745345229302",
        "label": "المصدر: X"
       }
      ],
-     "handle": "allen_ai",
-     "postUrl": "https://x.com/allen_ai/status/2127440274473292054",
+     "handle": "rauchg",
+     "postUrl": "https://x.com/vercel_dev/status/2127881504772817312",
      "engagement": {
-      "likes": 1582,
-      "reposts": 205,
-      "replies": 43,
-      "bookmarks": 1009
+      "likes": 438,
+      "reposts": 34,
+      "replies": 40,
+      "bookmarks": 554
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">Antigravity<\/bdi>: إعادة ضبط quota <bdi dir=\"ltr\">Gemini<\/bdi> للكل، وموديلات بتخرج",
+     "summaryHtml": "<bdi dir=\"ltr\">Varun Mohan<\/bdi> أعلن إعادة ضبط الـquota بتاعة <bdi dir=\"ltr\">Gemini<\/bdi> لكل مستخدمي <bdi dir=\"ltr\">Antigravity<\/bdi>، وإن موديلات زي <bdi dir=\"ltr\">Gemini 3.8 Flash<\/bdi> و<bdi dir=\"ltr\">Argon<\/bdi> خارجة من الـmodel selector عشان الـcapacity تتركّز على <bdi dir=\"ltr\">Neon<\/bdi>.",
+     "summary": "<bdi dir=\"ltr\">Varun Mohan<\/bdi> أعلن إعادة ضبط الـquota بتاعة <bdi dir=\"ltr\">Gemini<\/bdi> لكل مستخدمي <bdi dir=\"ltr\">Antigravity<\/bdi>، وإن موديلات زي <bdi dir=\"ltr\">Gemini 3.8 Flash<\/bdi> و<bdi dir=\"ltr\">Argon<\/bdi> خارجة من الـmodel selector عشان الـcapacity تتركّز على <bdi dir=\"ltr\">Neon<\/bdi>.",
+     "detailHtml": "في نفس اليوم <bdi dir=\"ltr\">@swyx<\/bdi> كتب إن <bdi dir=\"ltr\">Gemini 4 Neon<\/bdi> «أحسن performance engineer شافه» ببرومبتين بس: «find speed issues» وبعدها «fix for perf and perceived perf» (369 like). انطباع شخصي، مش benchmark.",
+     "detail": "في نفس اليوم <bdi dir=\"ltr\">@swyx<\/bdi> كتب إن <bdi dir=\"ltr\">Gemini 4 Neon<\/bdi> «أحسن performance engineer شافه» ببرومبتين بس: «find speed issues» وبعدها «fix for perf and perceived perf» (369 like). انطباع شخصي، مش benchmark.",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/_mohansolo/status/2127648858826223888",
+       "url": "https://x.com/_mohansolo/status/2127648858826223888",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "_mohansolo",
+     "postUrl": "https://x.com/_mohansolo/status/2127648858826223888",
+     "engagement": {
+      "likes": 16072,
+      "reposts": 834,
+      "replies": 1886,
+      "bookmarks": 784
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">Google DeepMind<\/bdi> نزّلت <bdi dir=\"ltr\">CellGemma<\/bdi>: موديل مفتوح بيتوقّع رد فعل الخلايا للأدوية",
+     "summaryHtml": "مبني على <bdi dir=\"ltr\">Gemma 4<\/bdi> وخفيف لدرجة إنه يشتغل على GPU واحد. بيساعد الباحثين يجرّبوا آلاف العلاجات افتراضياً قبل المعمل. مش لشغلك مباشرة، بس كان أكبر إعلان من <bdi dir=\"ltr\">Google<\/bdi> امبارح على X.",
+     "summary": "مبني على <bdi dir=\"ltr\">Gemma 4<\/bdi> وخفيف لدرجة إنه يشتغل على GPU واحد. بيساعد الباحثين يجرّبوا آلاف العلاجات افتراضياً قبل المعمل. مش لشغلك مباشرة، بس كان أكبر إعلان من <bdi dir=\"ltr\">Google<\/bdi> امبارح على X.",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+       "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "GoogleDeepMind",
+     "postUrl": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+     "engagement": {
+      "likes": 15028,
+      "reposts": 1846,
+      "replies": 443,
+      "bookmarks": 3220
      }
     }
    ]
@@ -1059,123 +966,178 @@ code {
    "id": "x",
    "label": "من X",
    "kind": "x",
-   "noteHtml": "الأرقام من <bdi dir=\"ltr\">X API<\/bdi> حوالي الساعة 8:20 صباح الثلاثاء 1 ديسمبر (توقيت القاهرة).",
+   "noteHtml": "الأرقام من <bdi dir=\"ltr\">X API<\/bdi> حوالي الساعة 8:20 صباح الأربعاء 2 ديسمبر (توقيت القاهرة).",
    "subsections": [
     {
      "id": "x-trending",
      "label": "تريند الناس بتتكلم عنه",
      "items": [
       {
-       "titleHtml": "<bdi dir=\"ltr\">Cursor<\/bdi> بقى اسمه <bdi dir=\"ltr\">Grok Build<\/bdi>، واتكتب من الأول وبقى أسرع 3-10 مرات",
-       "summaryHtml": "<bdi dir=\"ltr\">SpaceXSI<\/bdi> وحّدت أدوات الكود تحت اسم <bdi dir=\"ltr\">Grok Build<\/bdi>: تطبيق <bdi dir=\"ltr\">Cursor<\/bdi> للـdesktop بقى <bdi dir=\"ltr\">Grok Build Desktop<\/bdi> (الـAgents Window اتكتب من الصفر، 3x أسرع في الاستجابة وذاكرة أقل)، و<bdi dir=\"ltr\">Grok Build TUI<\/bdi> في الـterminal بقى شغّال على الـagent harness بتاع <bdi dir=\"ltr\">Cursor<\/bdi> ومعاه موديلات <bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> والموديلات المفتوحة. الـIDE والـsessions والموديلات بتشتغل زي ما هي.",
-       "summary": "<bdi dir=\"ltr\">SpaceXSI<\/bdi> وحّدت أدوات الكود تحت اسم <bdi dir=\"ltr\">Grok Build<\/bdi>: تطبيق <bdi dir=\"ltr\">Cursor<\/bdi> للـdesktop بقى <bdi dir=\"ltr\">Grok Build Desktop<\/bdi> (الـAgents Window اتكتب من الصفر، 3x أسرع في الاستجابة وذاكرة أقل)، و<bdi dir=\"ltr\">Grok Build TUI<\/bdi> في الـterminal بقى شغّال على الـagent harness بتاع <bdi dir=\"ltr\">Cursor<\/bdi> ومعاه موديلات <bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> والموديلات المفتوحة. الـIDE والـsessions والموديلات بتشتغل زي ما هي.",
-       "detailHtml": "الجديد كمان حسب الإعلان الرسمي: Projects مشتركة لأكتر من شخص مع agents، نشر الأبلكيشن كـhosted app بـURL، <bdi dir=\"ltr\">Agents SDK<\/bdi>، و<strong>computer use محلي وفي الـcloud<\/strong> عشان الـagents «تدوس على desktop apps وتراجع شغل الـUI». الـAgents Window الجديد في open beta وهيتعمّم على أسابيع. بوست <bdi dir=\"ltr\">@build<\/bdi> عدّى 30 ألف like، والريبلايز مليانة لخبطة من الاسم (بقى فيه منتجين اسمهم <bdi dir=\"ltr\">Grok Build<\/bdi>).",
-       "detail": "الجديد كمان حسب الإعلان الرسمي: Projects مشتركة لأكتر من شخص مع agents، نشر الأبلكيشن كـhosted app بـURL، <bdi dir=\"ltr\">Agents SDK<\/bdi>، و<strong>computer use محلي وفي الـcloud<\/strong> عشان الـagents «تدوس على desktop apps وتراجع شغل الـUI». الـAgents Window الجديد في open beta وهيتعمّم على أسابيع. بوست <bdi dir=\"ltr\">@build<\/bdi> عدّى 30 ألف like، والريبلايز مليانة لخبطة من الاسم (بقى فيه منتجين اسمهم <bdi dir=\"ltr\">Grok Build<\/bdi>).",
+       "titleHtml": "<bdi dir=\"ltr\">Amazon<\/bdi> نزّلت <bdi dir=\"ltr\">Amazon Ergo<\/bdi>: موديل open-weights للكود والـagents",
+       "summaryHtml": "في <bdi dir=\"ltr\">re:Invent<\/bdi> أعلنت <bdi dir=\"ltr\">Amazon<\/bdi> عن <bdi dir=\"ltr\">Amazon Ergo<\/bdi>: موديل <bdi dir=\"ltr\">MoE<\/bdi> حجمه 1.1T parameter (55B active)، و context بـ1M token، ومعمول للـsoftware engineering والـagentic workflows. الـweights مفتوحة على <bdi dir=\"ltr\">Hugging Face<\/bdi> ومتاح على <bdi dir=\"ltr\">Amazon Bedrock<\/bdi> بأكتر من 400 output token في الثانية.",
+       "summary": "في <bdi dir=\"ltr\">re:Invent<\/bdi> أعلنت <bdi dir=\"ltr\">Amazon<\/bdi> عن <bdi dir=\"ltr\">Amazon Ergo<\/bdi>: موديل <bdi dir=\"ltr\">MoE<\/bdi> حجمه 1.1T parameter (55B active)، و context بـ1M token، ومعمول للـsoftware engineering والـagentic workflows. الـweights مفتوحة على <bdi dir=\"ltr\">Hugging Face<\/bdi> ومتاح على <bdi dir=\"ltr\">Amazon Bedrock<\/bdi> بأكتر من 400 output token في الثانية.",
+       "detailHtml": "حسب أرقام <bdi dir=\"ltr\">Amazon<\/bdi> نفسها: 74.2% على <bdi dir=\"ltr\">DeepSWE<\/bdi> (التاني بعد <bdi dir=\"ltr\">Kimi K3.1 Pro<\/bdi> 77.9%)، وعلى الـbenchmark الداخلي <bdi dir=\"ltr\">AI SWE<\/bdi> جاب 65.4% قصاد 85.3% لـ<bdi dir=\"ltr\">Opus 5.5<\/bdi> و80.8% لـ<bdi dir=\"ltr\">GPT-6 Astra<\/bdi>. يعني لسه ورا الموديلات المقفولة، بس أسرع وأرخص بكتير: <bdi dir=\"ltr\">Andy Jassy<\/bdi> قال إن متوسط المهمة 14.3 دقيقة و1.41 دولار. <bdi dir=\"ltr\">Artificial Analysis<\/bdi> (تقييم مستقل) حطّته عند 38 على الـIntelligence Index، الأول بين الـopen weights الأمريكية. بوست <bdi dir=\"ltr\">@JeffBezos<\/bdi> عدّى 123 ألف like.",
+       "detail": "حسب أرقام <bdi dir=\"ltr\">Amazon<\/bdi> نفسها: 74.2% على <bdi dir=\"ltr\">DeepSWE<\/bdi> (التاني بعد <bdi dir=\"ltr\">Kimi K3.1 Pro<\/bdi> 77.9%)، وعلى الـbenchmark الداخلي <bdi dir=\"ltr\">AI SWE<\/bdi> جاب 65.4% قصاد 85.3% لـ<bdi dir=\"ltr\">Opus 5.5<\/bdi> و80.8% لـ<bdi dir=\"ltr\">GPT-6 Astra<\/bdi>. يعني لسه ورا الموديلات المقفولة، بس أسرع وأرخص بكتير: <bdi dir=\"ltr\">Andy Jassy<\/bdi> قال إن متوسط المهمة 14.3 دقيقة و1.41 دولار. <bdi dir=\"ltr\">Artificial Analysis<\/bdi> (تقييم مستقل) حطّته عند 38 على الـIntelligence Index، الأول بين الـopen weights الأمريكية. بوست <bdi dir=\"ltr\">@JeffBezos<\/bdi> عدّى 123 ألف like.",
        "sources": [
         {
          "type": "official",
-         "href": "https://grok.com/news/cursor-is-now-grok-build",
-         "url": "https://grok.com/news/cursor-is-now-grok-build",
+         "href": "https://www.aboutamazon.com/amazon-ergo",
+         "url": "https://www.aboutamazon.com/amazon-ergo",
          "label": "المصدر: الموقع الرسمي"
         },
         {
          "type": "x",
-         "href": "https://x.com/build/status/2127470300136964424",
-         "url": "https://x.com/build/status/2127470300136964424",
+         "href": "https://x.com/JeffBezos/status/2127828099622695164",
+         "url": "https://x.com/JeffBezos/status/2127828099622695164",
          "label": "المصدر: X"
         },
         {
          "type": "x",
-         "href": "https://x.com/SpaceXSI/status/2127548009206669335",
-         "url": "https://x.com/SpaceXSI/status/2127548009206669335",
+         "href": "https://x.com/ajassy/status/2127848356768837910",
+         "url": "https://x.com/ajassy/status/2127848356768837910",
          "label": "المصدر: X"
         }
        ],
-       "handle": "build",
-       "postUrl": "https://x.com/build/status/2127470300136964424",
+       "handle": "JeffBezos",
+       "postUrl": "https://x.com/JeffBezos/status/2127828099622695164",
        "engagement": {
-        "likes": 30252,
-        "reposts": 2784,
-        "replies": 2096,
-        "bookmarks": 5054
+        "likes": 123079,
+        "reposts": 10439,
+        "replies": 4883,
+        "bookmarks": 36392
        }
       },
       {
-       "titleHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi> حسمت كلام امبارح: أوراق بحثية في الـlattice cryptography… ومافيش خطر عملي",
-       "summaryHtml": "بعد الكلام الكتير امبارح عن «اختراق في الـcryptanalysis»، <bdi dir=\"ltr\">Anthropic<\/bdi> نشرت مجموعة أوراق نظرية. أهم نتيجة: algorithm يحل نظرياً مسائل ورا معيارين post-quantum (<bdi dir=\"ltr\">ML-KEM<\/bdi> و<bdi dir=\"ltr\">ML-DSA<\/bdi>) أسرع على كمبيوتر كمّي، بس <strong>لمفاتيح أكبر بكتير من المستخدمة فعلاً<\/strong>. للأحجام الحقيقية الطريقة أبطأ من الموجود، وجرّبوا يطوّروها لتهديد عملي ومنفعش.",
-       "summary": "بعد الكلام الكتير امبارح عن «اختراق في الـcryptanalysis»، <bdi dir=\"ltr\">Anthropic<\/bdi> نشرت مجموعة أوراق نظرية. أهم نتيجة: algorithm يحل نظرياً مسائل ورا معيارين post-quantum (<bdi dir=\"ltr\">ML-KEM<\/bdi> و<bdi dir=\"ltr\">ML-DSA<\/bdi>) أسرع على كمبيوتر كمّي، بس <strong>لمفاتيح أكبر بكتير من المستخدمة فعلاً<\/strong>. للأحجام الحقيقية الطريقة أبطأ من الموجود، وجرّبوا يطوّروها لتهديد عملي ومنفعش.",
-       "detailHtml": "البوست الرسمي عدّى 31 ألف like. الشركة بتقول إنها لسه شايفة المعيارين من أقوى الموجود، بس النتايج «بتقلل الثقة على المدى الطويل» في الـstructured lattices، وفي المقابل 3 أوراق تانية بتزوّد الثقة في الـunstructured lattices.",
-       "detail": "البوست الرسمي عدّى 31 ألف like. الشركة بتقول إنها لسه شايفة المعيارين من أقوى الموجود، بس النتايج «بتقلل الثقة على المدى الطويل» في الـstructured lattices، وفي المقابل 3 أوراق تانية بتزوّد الثقة في الـunstructured lattices.",
+       "titleHtml": "تقييم مستقل لـ<bdi dir=\"ltr\">Amazon Ergo<\/bdi>: 38 على الـIntelligence Index",
+       "summaryHtml": "<bdi dir=\"ltr\">Artificial Analysis<\/bdi>: <bdi dir=\"ltr\">Amazon Ergo<\/bdi> الأول بين الـopen weights الأمريكية بفرق 7 نقط، وفي نفس مستوى <bdi dir=\"ltr\">GPT-6.1 Terra<\/bdi> (medium). جاب 49% على مهام <bdi dir=\"ltr\">Terminal-Bench 4.1<\/bdi>.",
+       "summary": "<bdi dir=\"ltr\">Artificial Analysis<\/bdi>: <bdi dir=\"ltr\">Amazon Ergo<\/bdi> الأول بين الـopen weights الأمريكية بفرق 7 نقط، وفي نفس مستوى <bdi dir=\"ltr\">GPT-6.1 Terra<\/bdi> (medium). جاب 49% على مهام <bdi dir=\"ltr\">Terminal-Bench 4.1<\/bdi>.",
+       "detailHtml": "ده أهم من أرقام Amazon نفسها لأنه طرف تالت. الخلاصة: موديل مفتوح قوي ورخيص، بس لسه ورا الموديلات المقفولة الكبيرة في الكود.",
+       "detail": "ده أهم من أرقام Amazon نفسها لأنه طرف تالت. الخلاصة: موديل مفتوح قوي ورخيص، بس لسه ورا الموديلات المقفولة الكبيرة في الكود.",
        "sources": [
         {
          "type": "x",
-         "href": "https://x.com/AnthropicAI/status/2127538548119339339",
-         "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+         "href": "https://x.com/ArtificialAnlys/status/2127880592868229498",
+         "url": "https://x.com/ArtificialAnlys/status/2127880592868229498",
          "label": "المصدر: X"
         }
        ],
-       "handle": "AnthropicAI",
-       "postUrl": "https://x.com/AnthropicAI/status/2127538548119339339",
+       "handle": "ArtificialAnlys",
+       "postUrl": "https://x.com/ArtificialAnlys/status/2127880592868229498",
        "engagement": {
-        "likes": 31381,
-        "reposts": 5208,
-        "replies": 1858,
-        "bookmarks": 11372
+        "likes": 1550,
+        "reposts": 144,
+        "replies": 70,
+        "bookmarks": 291
        }
       },
       {
-       "titleHtml": "<bdi dir=\"ltr\">Google<\/bdi>: شروط <bdi dir=\"ltr\">Antigravity<\/bdi> اتعدّلت، والمخالفة بتأثر على <bdi dir=\"ltr\">Antigravity<\/bdi> بس مش على حساب <bdi dir=\"ltr\">Google<\/bdi>",
-       "summaryHtml": "استكمال لقصة قفل الحسابات: <bdi dir=\"ltr\">Varun Mohan<\/bdi> من <bdi dir=\"ltr\">Google<\/bdi> أعلن إن شروط استخدام <bdi dir=\"ltr\">Antigravity<\/bdi> اتعدّلت عشان تبقى أوضح، ومنها إن <strong>مسموح تنادي الـAGY harness من harnesses تانية<\/strong>. والأهم: أي مخالفة هتأثر على الوصول لـ<bdi dir=\"ltr\">Antigravity<\/bdi> بس، وفيه طريقة appeal، و«مالهاش أي تأثير على حساب <bdi dir=\"ltr\">Google<\/bdi> بتاعك».",
-       "summary": "استكمال لقصة قفل الحسابات: <bdi dir=\"ltr\">Varun Mohan<\/bdi> من <bdi dir=\"ltr\">Google<\/bdi> أعلن إن شروط استخدام <bdi dir=\"ltr\">Antigravity<\/bdi> اتعدّلت عشان تبقى أوضح، ومنها إن <strong>مسموح تنادي الـAGY harness من harnesses تانية<\/strong>. والأهم: أي مخالفة هتأثر على الوصول لـ<bdi dir=\"ltr\">Antigravity<\/bdi> بس، وفيه طريقة appeal، و«مالهاش أي تأثير على حساب <bdi dir=\"ltr\">Google<\/bdi> بتاعك».",
+       "titleHtml": "<bdi dir=\"ltr\">Antigravity<\/bdi>: إعادة ضبط quota <bdi dir=\"ltr\">Gemini<\/bdi> للكل، وموديلات بتخرج",
+       "summaryHtml": "<bdi dir=\"ltr\">Varun Mohan<\/bdi> أعلن إعادة ضبط الـquota بتاعة <bdi dir=\"ltr\">Gemini<\/bdi> لكل مستخدمي <bdi dir=\"ltr\">Antigravity<\/bdi>، وإن موديلات زي <bdi dir=\"ltr\">Gemini 3.8 Flash<\/bdi> و<bdi dir=\"ltr\">Argon<\/bdi> خارجة من الـmodel selector عشان الـcapacity تتركّز على <bdi dir=\"ltr\">Neon<\/bdi>.",
+       "summary": "<bdi dir=\"ltr\">Varun Mohan<\/bdi> أعلن إعادة ضبط الـquota بتاعة <bdi dir=\"ltr\">Gemini<\/bdi> لكل مستخدمي <bdi dir=\"ltr\">Antigravity<\/bdi>، وإن موديلات زي <bdi dir=\"ltr\">Gemini 3.8 Flash<\/bdi> و<bdi dir=\"ltr\">Argon<\/bdi> خارجة من الـmodel selector عشان الـcapacity تتركّز على <bdi dir=\"ltr\">Neon<\/bdi>.",
+       "detailHtml": "في نفس اليوم <bdi dir=\"ltr\">@swyx<\/bdi> كتب إن <bdi dir=\"ltr\">Gemini 4 Neon<\/bdi> «أحسن performance engineer شافه» ببرومبتين بس: «find speed issues» وبعدها «fix for perf and perceived perf» (369 like). انطباع شخصي، مش benchmark.",
+       "detail": "في نفس اليوم <bdi dir=\"ltr\">@swyx<\/bdi> كتب إن <bdi dir=\"ltr\">Gemini 4 Neon<\/bdi> «أحسن performance engineer شافه» ببرومبتين بس: «find speed issues» وبعدها «fix for perf and perceived perf» (369 like). انطباع شخصي، مش benchmark.",
        "sources": [
         {
          "type": "x",
-         "href": "https://x.com/_mohansolo/status/2127598572006744189",
-         "url": "https://x.com/_mohansolo/status/2127598572006744189",
+         "href": "https://x.com/_mohansolo/status/2127648858826223888",
+         "url": "https://x.com/_mohansolo/status/2127648858826223888",
          "label": "المصدر: X"
-        },
-        {
-         "type": "official",
-         "href": "https://antigravity.google/terms/",
-         "url": "https://antigravity.google/terms/",
-         "label": "المصدر: الموقع الرسمي"
         }
        ],
        "handle": "_mohansolo",
-       "postUrl": "https://x.com/_mohansolo/status/2127598572006744189",
+       "postUrl": "https://x.com/_mohansolo/status/2127648858826223888",
        "engagement": {
-        "likes": 8492,
-        "reposts": 769,
-        "replies": 1017,
-        "bookmarks": 1124
+        "likes": 16072,
+        "reposts": 834,
+        "replies": 1886,
+        "bookmarks": 784
        }
       },
       {
-       "titleHtml": "«<bdi dir=\"ltr\">Pace the Frontier<\/bdi>, Part 2»: الناس بتسخر من توقيت مقال <bdi dir=\"ltr\">Dario Amodei<\/bdi>",
-       "summaryHtml": "مقال <bdi dir=\"ltr\">Amodei<\/bdi> الجديد (الشركة أجّلت pretraining الموديل الجاي من نوفمبر لـيناير حسب ملخصات X) قابله تريند سخرية بيعدّ إن الشركة نزّلت 5 موديلات بعد الجزء الأول. البوست ده بس عدّى 763 like.",
-       "summary": "مقال <bdi dir=\"ltr\">Amodei<\/bdi> الجديد (الشركة أجّلت pretraining الموديل الجاي من نوفمبر لـيناير حسب ملخصات X) قابله تريند سخرية بيعدّ إن الشركة نزّلت 5 موديلات بعد الجزء الأول. البوست ده بس عدّى 763 like.",
-       "detailHtml": "الخلاصة العملية: مافيش موديل جديد من Anthropic متوقع على المدى القصير، فخطط شغلك على الموديلات الحالية.",
-       "detail": "الخلاصة العملية: مافيش موديل جديد من Anthropic متوقع على المدى القصير، فخطط شغلك على الموديلات الحالية.",
+       "titleHtml": "«code mode» ولا tools عادية؟ اللي اخترع المصطلح بيقول: قراءة وتعديل الملفات تفضل tools",
+       "summaryHtml": "<bdi dir=\"ltr\">Kenton Varda<\/bdi> (اللي صاغ مصطلح «code mode») كتب إن الـfile read/edit لسه الأحسن تبقى tools صريحة، لأن الموديلات لما تكتب كود فيه strings متداخلة بتغلط في الـescaping، والموديلات الصغيرة أكتر.",
+       "summary": "<bdi dir=\"ltr\">Kenton Varda<\/bdi> (اللي صاغ مصطلح «code mode») كتب إن الـfile read/edit لسه الأحسن تبقى tools صريحة، لأن الموديلات لما تكتب كود فيه strings متداخلة بتغلط في الـescaping، والموديلات الصغيرة أكتر.",
+       "detailHtml": "نقاش بين الناس اللي بتبني harnesses. مهم لو بتبني MCP server أو agent للتستات: مش كل حاجة تتحوّل لكود الـagent يكتبه. العمليات الحساسة (تعديل ملفات، تشغيل suite) خليها tools واضحة يسهل تتابعها.",
+       "detail": "نقاش بين الناس اللي بتبني harnesses. مهم لو بتبني MCP server أو agent للتستات: مش كل حاجة تتحوّل لكود الـagent يكتبه. العمليات الحساسة (تعديل ملفات، تشغيل suite) خليها tools واضحة يسهل تتابعها.",
        "sources": [
         {
          "type": "x",
-         "href": "https://x.com/TokenGremlin/status/2127420805269082381",
-         "url": "https://x.com/TokenGremlin/status/2127420805269082381",
-         "label": "المصدر: X"
-        },
-        {
-         "type": "x",
-         "href": "https://x.com/i/trending/2127398172435853347",
-         "url": "https://x.com/i/trending/2127398172435853347",
+         "href": "https://x.com/KentonVarda/status/2127800394860347843",
+         "url": "https://x.com/KentonVarda/status/2127800394860347843",
          "label": "المصدر: X"
         }
        ],
-       "handle": "TokenGremlin",
-       "postUrl": "https://x.com/TokenGremlin/status/2127420805269082381",
+       "handle": "KentonVarda",
+       "postUrl": "https://x.com/KentonVarda/status/2127800394860347843",
        "engagement": {
-        "likes": 763,
-        "replies": 60,
-        "bookmarks": 64
+        "likes": 616,
+        "reposts": 33,
+        "replies": 54,
+        "bookmarks": 365
+       }
+      }
+     ]
+    },
+    {
+     "id": "x-skills",
+     "label": "Skills مهمة نزلت",
+     "items": [
+      {
+       "titleHtml": "Skill لـ<bdi dir=\"ltr\">model-based testing<\/bdi>: الـagent يرسم الـflow كـstate machine و<bdi dir=\"ltr\">Playwright<\/bdi> يختبر كل المسارات",
+       "summaryHtml": "<bdi dir=\"ltr\">David Khourshid<\/bdi> (صاحب <bdi dir=\"ltr\">XState<\/bdi>) ضاف skill اسمها <bdi dir=\"ltr\">model-based-testing<\/bdi> لـ<bdi dir=\"ltr\">Stately Skills<\/bdi>: الـagent بيحوّل اللي المستخدم يقدر يشوفه ويعمله لـstate machine، ويطلّع منها test paths، ويقيس الـcoverage على الـstates والـtransitions.",
+       "summary": "<bdi dir=\"ltr\">David Khourshid<\/bdi> (صاحب <bdi dir=\"ltr\">XState<\/bdi>) ضاف skill اسمها <bdi dir=\"ltr\">model-based-testing<\/bdi> لـ<bdi dir=\"ltr\">Stately Skills<\/bdi>: الـagent بيحوّل اللي المستخدم يقدر يشوفه ويعمله لـstate machine، ويطلّع منها test paths، ويقيس الـcoverage على الـstates والـtransitions.",
+       "detailHtml": "الحتة الأهم للـQA: لو طلبت منه «يستبدل» تستات <bdi dir=\"ltr\">Playwright<\/bdi> القديمة، بيعمل <strong>parity ledger<\/strong> فيه كل تست (mapped / residual / dropped)، ومابيمسحش تست قديم غير لما الـreplay يعدّي ومعاه negative controls. التستات اللي الموديل مايعرفش يعبّر عنها (screenshots، accessibility audits) بتفضل زي ما هي. التنصيب: <code>npx skills add statelyai/skills --skill model-based-testing<\/code>. البوست اتحفظ 211 مرة.",
+       "detail": "الحتة الأهم للـQA: لو طلبت منه «يستبدل» تستات <bdi dir=\"ltr\">Playwright<\/bdi> القديمة، بيعمل <strong>parity ledger<\/strong> فيه كل تست (mapped / residual / dropped)، ومابيمسحش تست قديم غير لما الـreplay يعدّي ومعاه negative controls. التستات اللي الموديل مايعرفش يعبّر عنها (screenshots، accessibility audits) بتفضل زي ما هي. التنصيب: <code>npx skills add statelyai/skills --skill model-based-testing<\/code>. البوست اتحفظ 211 مرة.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/DavidKPiano/status/2127783912562626888",
+         "url": "https://x.com/DavidKPiano/status/2127783912562626888",
+         "label": "المصدر: X"
+        },
+        {
+         "type": "github",
+         "href": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
+         "url": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
+         "label": "المصدر: GitHub"
+        }
+       ],
+       "handle": "DavidKPiano",
+       "postUrl": "https://x.com/DavidKPiano/status/2127783912562626888",
+       "engagement": {
+        "likes": 218,
+        "reposts": 20,
+        "replies": 15,
+        "bookmarks": 211
+       }
+      },
+      {
+       "titleHtml": "حتى لما <bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بيعدّوا التستات، 57% من الـfixes مش جاهزة للـmerge",
+       "summaryHtml": "<bdi dir=\"ltr\">Soheil Feizi<\/bdi> وفريق <bdi dir=\"ltr\">RELAI<\/bdi> جرّبوا 6 coding agents على 20 repo مفتوح المصدر (900 run): <strong>57% من الـfixes اللي عدّت التستات ماكانتش merge-ready<\/strong>. وفتحوا مصدر plugin اسمه <bdi dir=\"ltr\">agent-eval-loop<\/bdi> بيبني evals من الـPRs اللي اتعملها merge في الـrepo بتاعك: الـfix الحقيقي لازم يعدّي، والـfix الغلط لازم يفشل.",
+       "summary": "<bdi dir=\"ltr\">Soheil Feizi<\/bdi> وفريق <bdi dir=\"ltr\">RELAI<\/bdi> جرّبوا 6 coding agents على 20 repo مفتوح المصدر (900 run): <strong>57% من الـfixes اللي عدّت التستات ماكانتش merge-ready<\/strong>. وفتحوا مصدر plugin اسمه <bdi dir=\"ltr\">agent-eval-loop<\/bdi> بيبني evals من الـPRs اللي اتعملها merge في الـrepo بتاعك: الـfix الحقيقي لازم يعدّي، والـfix الغلط لازم يفشل.",
+       "detailHtml": "على <bdi dir=\"ltr\">Vue<\/bdi>: نفس الموديل (<bdi dir=\"ltr\">Opus 5.5<\/bdi>) مع <bdi dir=\"ltr\">Claude Code<\/bdi>، بس بعد ما الأداة جرّبت 13 setup واحتفظت بواحد بس: الـsolve rate من 47% لـ60%، والـmerge-ready من 23% لـ49%، والـ«trustworthy» (تقرير الـagent مطابق للي عمله فعلاً) من 77% لـ96%. الأرقام دي من الفريق نفسه، والتقرير التقني الكامل جاي يوم الخميس. ليه مهم ليك: ده بالظبط شغل الـtester. «التستات عدّت» مش معناها إن الشغل سليم، والـeval الكويس لازم يكون فيه <strong>negative control<\/strong>.",
+       "detail": "على <bdi dir=\"ltr\">Vue<\/bdi>: نفس الموديل (<bdi dir=\"ltr\">Opus 5.5<\/bdi>) مع <bdi dir=\"ltr\">Claude Code<\/bdi>، بس بعد ما الأداة جرّبت 13 setup واحتفظت بواحد بس: الـsolve rate من 47% لـ60%، والـmerge-ready من 23% لـ49%، والـ«trustworthy» (تقرير الـagent مطابق للي عمله فعلاً) من 77% لـ96%. الأرقام دي من الفريق نفسه، والتقرير التقني الكامل جاي يوم الخميس. ليه مهم ليك: ده بالظبط شغل الـtester. «التستات عدّت» مش معناها إن الشغل سليم، والـeval الكويس لازم يكون فيه <strong>negative control<\/strong>.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/FeiziSoheil/status/2127810205597516171",
+         "url": "https://x.com/FeiziSoheil/status/2127810205597516171",
+         "label": "المصدر: X"
+        },
+        {
+         "type": "github",
+         "href": "https://github.com/relai-ai/agent-eval-loop",
+         "url": "https://github.com/relai-ai/agent-eval-loop",
+         "label": "المصدر: GitHub"
+        }
+       ],
+       "handle": "FeiziSoheil",
+       "postUrl": "https://x.com/FeiziSoheil/status/2127810205597516171",
+       "engagement": {
+        "likes": 169,
+        "reposts": 46,
+        "replies": 119,
+        "bookmarks": 62
        }
       }
      ]
@@ -1185,26 +1147,67 @@ code {
      "label": "Workflows",
      "items": [
       {
-       "titleHtml": "«<bdi dir=\"ltr\">Formal Verification 101<\/bdi>»: إزاي تختبر الكود اللي الـAI كتبه بـproofs",
-       "summaryHtml": "X Article من <bdi dir=\"ltr\">Daniel Moka<\/bdi> بيشرح الـformal verification عملياً كطريقة تتأكد بيها من الكود اللي الـAI كتبه. اتحفظ أكتر من 1,300 مرة، وده رقم كبير لموضوع تقني.",
-       "summary": "X Article من <bdi dir=\"ltr\">Daniel Moka<\/bdi> بيشرح الـformal verification عملياً كطريقة تتأكد بيها من الكود اللي الـAI كتبه. اتحفظ أكتر من 1,300 مرة، وده رقم كبير لموضوع تقني.",
-       "detailHtml": "مكمّل لفكرة الـproperty-based testing اللي غطيناها الأيام اللي فاتت: بدل أمثلة يختارها الـagent، تعرّف خصائص لازم تتحقق دايماً.",
-       "detail": "مكمّل لفكرة الـproperty-based testing اللي غطيناها الأيام اللي فاتت: بدل أمثلة يختارها الـagent، تعرّف خصائص لازم تتحقق دايماً.",
+       "titleHtml": "<bdi dir=\"ltr\">Vercel<\/bdi>: <bdi dir=\"ltr\">Security Review<\/bdi> بقى يعمل Deep Scan للـcodebase كله، و<bdi dir=\"ltr\">Vercel Board<\/bdi> لتنسيق الـagents",
+       "summaryHtml": "<bdi dir=\"ltr\">Vercel Security Review<\/bdi> بقى يقدر يعمل Deep Scans على الـcodebase أو المشروع كله. و<bdi dir=\"ltr\">Guillermo Rauch<\/bdi> كتب إنك «هتتصدم» من اللي هيطلع لو شغّلته. وفي مقال «The mainframe era of AI is ending» شرح ليه عملوا <bdi dir=\"ltr\">Vercel Board<\/bdi>: لوحة مشتركة الـagents بتحجز منها المهام عشان مايحلّوش نفس المشكلة 3 أو 4 مرات، وبقى ممكن تجيب الـbackend والـstorage بتوعك.",
+       "summary": "<bdi dir=\"ltr\">Vercel Security Review<\/bdi> بقى يقدر يعمل Deep Scans على الـcodebase أو المشروع كله. و<bdi dir=\"ltr\">Guillermo Rauch<\/bdi> كتب إنك «هتتصدم» من اللي هيطلع لو شغّلته. وفي مقال «The mainframe era of AI is ending» شرح ليه عملوا <bdi dir=\"ltr\">Vercel Board<\/bdi>: لوحة مشتركة الـagents بتحجز منها المهام عشان مايحلّوش نفس المشكلة 3 أو 4 مرات، وبقى ممكن تجيب الـbackend والـstorage بتوعك.",
+       "detailHtml": "مقال Rauch اتحفظ أكتر من 550 مرة. الفكرة الأساسية فيه: الشغل بيتنقل من «engineer واحد معاه agent» لـ«agents كتير بتنسّق مع بعض»، ولازم يبقى فيه audit عليهم. رأي vendor، فخده بحذر.",
+       "detail": "مقال Rauch اتحفظ أكتر من 550 مرة. الفكرة الأساسية فيه: الشغل بيتنقل من «engineer واحد معاه agent» لـ«agents كتير بتنسّق مع بعض»، ولازم يبقى فيه audit عليهم. رأي vendor، فخده بحذر.",
        "sources": [
         {
+         "type": "official",
+         "href": "https://vercel.com/changelog/vercel-security-deep-scans",
+         "url": "https://vercel.com/changelog/vercel-security-deep-scans",
+         "label": "المصدر: الموقع الرسمي"
+        },
+        {
          "type": "x",
-         "href": "https://x.com/dmokafa/status/2127403317257031936",
-         "url": "https://x.com/dmokafa/status/2127403317257031936",
+         "href": "https://x.com/vercel_dev/status/2127881504772817312",
+         "url": "https://x.com/vercel_dev/status/2127881504772817312",
+         "label": "المصدر: X"
+        },
+        {
+         "type": "x",
+         "href": "https://x.com/rauchg/status/2127907745345229302",
+         "url": "https://x.com/rauchg/status/2127907745345229302",
          "label": "المصدر: X"
         }
        ],
-       "handle": "dmokafa",
-       "postUrl": "https://x.com/dmokafa/status/2127403317257031936",
+       "handle": "rauchg",
+       "postUrl": "https://x.com/vercel_dev/status/2127881504772817312",
        "engagement": {
-        "likes": 595,
-        "reposts": 66,
-        "replies": 41,
-        "bookmarks": 1312
+        "likes": 438,
+        "reposts": 34,
+        "replies": 40,
+        "bookmarks": 554
+       }
+      }
+     ]
+    },
+    {
+     "id": "x-rules",
+     "label": "Rules وprompts",
+     "items": [
+      {
+       "titleHtml": "إزاي تخفّف <bdi dir=\"ltr\">Claude Code<\/bdi>: <bdi dir=\"ltr\">CLAUDE.md<\/bdi> أقصر و<code>/context<\/code> و<code>/usage<\/code>",
+       "summaryHtml": "نصايح عملية: خلي الـ<bdi dir=\"ltr\">CLAUDE.md<\/bdi> العام أقل من 200 سطر وابنيه من الأول كل 2-3 شهور، وشغّل <code>/context<\/code> في session جديدة عشان تشوف إيه اللي مالي الـwindow قبل ما تكتب، و<code>/usage<\/code> عشان تعرف أنهي MCP أو skill بياكل tokens، وفضّل CLI على MCP لأن الأمر بيرجّع السطور اللي طلبتها بس.",
+       "summary": "نصايح عملية: خلي الـ<bdi dir=\"ltr\">CLAUDE.md<\/bdi> العام أقل من 200 سطر وابنيه من الأول كل 2-3 شهور، وشغّل <code>/context<\/code> في session جديدة عشان تشوف إيه اللي مالي الـwindow قبل ما تكتب، و<code>/usage<\/code> عشان تعرف أنهي MCP أو skill بياكل tokens، وفضّل CLI على MCP لأن الأمر بيرجّع السطور اللي طلبتها بس.",
+       "detailHtml": "اتحفظ 638 مرة. نصيحة «اكتب بـsimplified technical English» دي ذوق شخصي، بس الـ/context والـ/usage أدوات حقيقية تقدر تقيس بيها بنفسك.",
+       "detail": "اتحفظ 638 مرة. نصيحة «اكتب بـsimplified technical English» دي ذوق شخصي، بس الـ/context والـ/usage أدوات حقيقية تقدر تقيس بيها بنفسك.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/EXM7777/status/2127764737677205845",
+         "url": "https://x.com/EXM7777/status/2127764737677205845",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "EXM7777",
+       "postUrl": "https://x.com/EXM7777/status/2127764737677205845",
+       "engagement": {
+        "likes": 341,
+        "reposts": 19,
+        "replies": 55,
+        "bookmarks": 638
        }
       }
      ]
@@ -1215,91 +1218,124 @@ code {
    "id": "github",
    "label": "تريند GitHub",
    "kind": "github",
-   "noteHtml": "من <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending<\/bdi><\/a> (daily وweekly) الساعة 8:15 صباح الثلاثاء 1 ديسمبر (توقيت القاهرة): كل اللي فوق (<bdi dir=\"ltr\">Claude-BugHunter<\/bdi> و<bdi dir=\"ltr\">superpowers<\/bdi> و<bdi dir=\"ltr\">CLI-Anything<\/bdi> و<bdi dir=\"ltr\">stitch-skills<\/bdi> و<bdi dir=\"ltr\">plannotator<\/bdi>…) اتغطّى قبل كده. فاللي تحت repos جديدة لقيناها بـGitHub search (اتعملت من 21 نوفمبر لحد دلوقتي)، والنجوم من <bdi dir=\"ltr\">GitHub API<\/bdi> في نفس الوقت.",
+   "noteHtml": "من <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending<\/bdi><\/a> (daily: كل اللغات وPython وTypeScript) الساعة 8:20 صباح الأربعاء 2 ديسمبر (توقيت القاهرة). النجوم من <bdi dir=\"ltr\">GitHub API<\/bdi> في نفس الوقت. اتشالت repos اتغطّت كتير قبل كده (<bdi dir=\"ltr\">superpowers<\/bdi> و<bdi dir=\"ltr\">CLI-Anything<\/bdi> و<bdi dir=\"ltr\">stitch-skills<\/bdi>…). أول اتنين جداد ولسه مش في trending.",
    "items": [
     {
-     "titleHtml": "<bdi dir=\"ltr\">Developing-Gamer/agent-sim<\/bdi>",
-     "summaryHtml": "iOS simulators للـagents على Linux عادي، مع <bdi dir=\"ltr\">MCP server<\/bdi> وCLI. مهم لأي حد بيعمل mobile testing.",
-     "summary": "iOS simulators للـagents على Linux عادي، مع <bdi dir=\"ltr\">MCP server<\/bdi> وCLI. مهم لأي حد بيعمل mobile testing.",
+     "titleHtml": "<bdi dir=\"ltr\">relai-ai/agent-eval-loop<\/bdi>",
+     "summaryHtml": "Plugin لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>: بيبني evals من الـPRs اللي اتعملها merge (الـtests بتاعة الـfix مستخبية عن الـagent)، يتأكد إن الـeval سليم ويقفله، وبعدين يقيّم الـagent زي ما الـreviewers بيقيّموا: Solved، Merge-ready، Codebase fit، Trustworthy، والتكلفة. الـevals بتشتغل في <bdi dir=\"ltr\">Harbor<\/bdi> ومحتاجة <bdi dir=\"ltr\">Docker<\/bdi> أو <bdi dir=\"ltr\">Podman<\/bdi>.",
+     "summary": "Plugin لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>: بيبني evals من الـPRs اللي اتعملها merge (الـtests بتاعة الـfix مستخبية عن الـagent)، يتأكد إن الـeval سليم ويقفله، وبعدين يقيّم الـagent زي ما الـreviewers بيقيّموا: Solved، Merge-ready، Codebase fit، Trustworthy، والتكلفة. الـevals بتشتغل في <bdi dir=\"ltr\">Harbor<\/bdi> ومحتاجة <bdi dir=\"ltr\">Docker<\/bdi> أو <bdi dir=\"ltr\">Podman<\/bdi>.",
+     "detailHtml": "جديد ومش في صفحة trending لسه. Apache 2.0.",
+     "detail": "جديد ومش في صفحة trending لسه. Apache 2.0.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/Developing-Gamer/agent-sim",
-       "url": "https://github.com/Developing-Gamer/agent-sim",
+       "href": "https://github.com/relai-ai/agent-eval-loop",
+       "url": "https://github.com/relai-ai/agent-eval-loop",
        "label": "المصدر: GitHub"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/FeiziSoheil/status/2127810205597516171",
+       "url": "https://x.com/FeiziSoheil/status/2127810205597516171",
+       "label": "المصدر: X"
       }
      ],
-     "stars": 652
+     "stars": 104
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">finiteloop/truss<\/bdi>",
-     "summaryHtml": "لغة برمجة جديدة من <bdi dir=\"ltr\">Bret Taylor<\/bdi> متصمّمة لكود بيكتبه agents: بتتحسّن «للمراجعة البشرية مش للكتابة البشرية»، والـformal verification جزء من اللغة. اتعمل 30 نوفمبر.",
-     "summary": "لغة برمجة جديدة من <bdi dir=\"ltr\">Bret Taylor<\/bdi> متصمّمة لكود بيكتبه agents: بتتحسّن «للمراجعة البشرية مش للكتابة البشرية»، والـformal verification جزء من اللغة. اتعمل 30 نوفمبر.",
+     "titleHtml": "<bdi dir=\"ltr\">statelyai/skills<\/bdi> · model-based-testing",
+     "summaryHtml": "Skills من فريق <bdi dir=\"ltr\">XState<\/bdi>، وآخرها skill للـmodel-based testing بـ<bdi dir=\"ltr\">@xstate/test<\/bdi> 2.0 beta مع <bdi dir=\"ltr\">Playwright<\/bdi>، وفيها coverage viewer بيلوّن الـstates المغطّاة بالأخضر والمش مغطّاة بالأحمر.",
+     "summary": "Skills من فريق <bdi dir=\"ltr\">XState<\/bdi>، وآخرها skill للـmodel-based testing بـ<bdi dir=\"ltr\">@xstate/test<\/bdi> 2.0 beta مع <bdi dir=\"ltr\">Playwright<\/bdi>، وفيها coverage viewer بيلوّن الـstates المغطّاة بالأخضر والمش مغطّاة بالأحمر.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/finiteloop/truss",
-       "url": "https://github.com/finiteloop/truss",
+       "href": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
+       "url": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
        "label": "المصدر: GitHub"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/DavidKPiano/status/2127783912562626888",
+       "url": "https://x.com/DavidKPiano/status/2127783912562626888",
+       "label": "المصدر: X"
       }
      ],
-     "stars": 287
+     "stars": 94
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">itsthecsguy/ratchet<\/bdi>",
-     "summaryHtml": "بيحوّل قواعد <bdi dir=\"ltr\">CLAUDE.md<\/bdi> و<bdi dir=\"ltr\">AGENTS.md<\/bdi> و<bdi dir=\"ltr\">SKILL.md<\/bdi> لـrules ثابتة: يعمل lint للـskills ويمنع الأوامر الممنوعة قبل ما تتنفّذ (حوالي 1.8ms)، ومنها تخطّي التستات. binary بـ<bdi dir=\"ltr\">Rust<\/bdi>، شغّال مع أكتر من agent.",
-     "summary": "بيحوّل قواعد <bdi dir=\"ltr\">CLAUDE.md<\/bdi> و<bdi dir=\"ltr\">AGENTS.md<\/bdi> و<bdi dir=\"ltr\">SKILL.md<\/bdi> لـrules ثابتة: يعمل lint للـskills ويمنع الأوامر الممنوعة قبل ما تتنفّذ (حوالي 1.8ms)، ومنها تخطّي التستات. binary بـ<bdi dir=\"ltr\">Rust<\/bdi>، شغّال مع أكتر من agent.",
+     "titleHtml": "<bdi dir=\"ltr\">Tracer-Cloud/opensre<\/bdi>",
+     "summaryHtml": "Agent مفتوح المصدر للـreliability في الـCI/CD. من أعلى الـrepos صعوداً في trending (Python والـall-languages) النهارده.",
+     "summary": "Agent مفتوح المصدر للـreliability في الـCI/CD. من أعلى الـrepos صعوداً في trending (Python والـall-languages) النهارده.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/itsthecsguy/ratchet",
-       "url": "https://github.com/itsthecsguy/ratchet",
+       "href": "https://github.com/Tracer-Cloud/opensre",
+       "url": "https://github.com/Tracer-Cloud/opensre",
        "label": "المصدر: GitHub"
       }
      ],
-     "stars": 262
+     "stars": 17392,
+     "starsToday": 314
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">CodeGeek04/agent-desktop-fleet<\/bdi>",
-     "summaryHtml": "أسطول Linux desktops صغيرة معزولة (microVMs) على جهازك، كل واحد فيه Firefox، والـagents بتتحكم فيهم بـ<bdi dir=\"ltr\">MCP<\/bdi> وانت بتتفرج live. مناسب لتجارب الـcomputer-use testing.",
-     "summary": "أسطول Linux desktops صغيرة معزولة (microVMs) على جهازك، كل واحد فيه Firefox، والـagents بتتحكم فيهم بـ<bdi dir=\"ltr\">MCP<\/bdi> وانت بتتفرج live. مناسب لتجارب الـcomputer-use testing.",
+     "titleHtml": "<bdi dir=\"ltr\">bendlang/bend<\/bdi> · Bend 2",
+     "summaryHtml": "«لغة سريعة بتمنع أخطاء الـAI عن طريق الـproof» حسب وصف الـrepo. ظهرت في trending بتاع TypeScript. تابع لفكرة الـformal verification للكود اللي الـAI بيكتبه اللي غطيناها امبارح.",
+     "summary": "«لغة سريعة بتمنع أخطاء الـAI عن طريق الـproof» حسب وصف الـrepo. ظهرت في trending بتاع TypeScript. تابع لفكرة الـformal verification للكود اللي الـAI بيكتبه اللي غطيناها امبارح.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/CodeGeek04/agent-desktop-fleet",
-       "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+       "href": "https://github.com/bendlang/bend",
+       "url": "https://github.com/bendlang/bend",
        "label": "المصدر: GitHub"
       }
      ],
-     "stars": 232
+     "stars": 26116,
+     "starsToday": 26
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">mocasus/unprompted<\/bdi>",
-     "summaryHtml": "skill وrules وUI linter ضد تصميمات الـ«AI slop» في الـweb، للـcoding agents.",
-     "summary": "skill وrules وUI linter ضد تصميمات الـ«AI slop» في الـweb، للـcoding agents.",
+     "titleHtml": "<bdi dir=\"ltr\">awslabs/cli-agent-orchestrator<\/bdi>",
+     "summaryHtml": "من <bdi dir=\"ltr\">AWS Labs<\/bdi>: بينسّق أكتر من coding CLI (<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Kiro<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>…) كل واحد في tmux session معزولة. ظهر في trending بتاع Python في أسبوع <bdi dir=\"ltr\">re:Invent<\/bdi>.",
+     "summary": "من <bdi dir=\"ltr\">AWS Labs<\/bdi>: بينسّق أكتر من coding CLI (<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Kiro<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>…) كل واحد في tmux session معزولة. ظهر في trending بتاع Python في أسبوع <bdi dir=\"ltr\">re:Invent<\/bdi>.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/mocasus/unprompted",
-       "url": "https://github.com/mocasus/unprompted",
+       "href": "https://github.com/awslabs/cli-agent-orchestrator",
+       "url": "https://github.com/awslabs/cli-agent-orchestrator",
        "label": "المصدر: GitHub"
       }
      ],
-     "stars": 470
+     "stars": 1816,
+     "starsToday": 26
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">skillland-io/skills<\/bdi>",
-     "summaryHtml": "skills بتراجع وتصلّح ملفات <bdi dir=\"ltr\">SKILL.md<\/bdi> بالـvalidator بتاع <bdi dir=\"ltr\">Skillland<\/bdi>. مفيدة لو هتكتب QA skill لفريقك.",
-     "summary": "skills بتراجع وتصلّح ملفات <bdi dir=\"ltr\">SKILL.md<\/bdi> بالـvalidator بتاع <bdi dir=\"ltr\">Skillland<\/bdi>. مفيدة لو هتكتب QA skill لفريقك.",
+     "titleHtml": "<bdi dir=\"ltr\">SWE-agent/mini-swe-agent<\/bdi>",
+     "summaryHtml": "Agent في 100 سطر بيحل GitHub issues. حلو لو عايز تفهم الـagent loop من جوه قبل ما تبني حاجة للتستات.",
+     "summary": "Agent في 100 سطر بيحل GitHub issues. حلو لو عايز تفهم الـagent loop من جوه قبل ما تبني حاجة للتستات.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/skillland-io/skills",
-       "url": "https://github.com/skillland-io/skills",
+       "href": "https://github.com/SWE-agent/mini-swe-agent",
+       "url": "https://github.com/SWE-agent/mini-swe-agent",
        "label": "المصدر: GitHub"
       }
      ],
-     "stars": 157
+     "stars": 10237,
+     "starsToday": 23
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">elementalsouls/Claude-BugHunter<\/bdi>",
+     "summaryHtml": "لسه رقم 1 في trending النهارده (+1,587 نجمة): 85 skill و16 slash command لـ<bdi dir=\"ltr\">Claude Code<\/bdi> في الـbug hunting والـred-team المصرّح بيه. غطيناه قبل كده، وهنا عشان الزيادة لسه كبيرة.",
+     "summary": "لسه رقم 1 في trending النهارده (+1,587 نجمة): 85 skill و16 slash command لـ<bdi dir=\"ltr\">Claude Code<\/bdi> في الـbug hunting والـred-team المصرّح بيه. غطيناه قبل كده، وهنا عشان الزيادة لسه كبيرة.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/elementalsouls/Claude-BugHunter",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "label": "المصدر: GitHub"
+      }
+     ],
+     "stars": 32066,
+     "starsToday": 1587
     }
    ]
   },
@@ -1309,211 +1345,195 @@ code {
    "kind": "tool",
    "items": [
     {
-     "titleHtml": "<bdi dir=\"ltr\">Codex Cloud<\/bdi> بيعيد إنتاج bugs في browser حقيقي",
-     "summaryHtml": "الـagent بيبني الـfeature، يفتحها في browser/desktop في الـcloud، ويجرّبها أو يعيد إنتاج bug، وانت تشوف النتيجة من preview link أو <bdi dir=\"ltr\">SSH<\/bdi>. ده بيقرّب الـagent من شغل الـexploratory والـregression اللي بتعمله بإيدك.",
-     "summary": "الـagent بيبني الـfeature، يفتحها في browser/desktop في الـcloud، ويجرّبها أو يعيد إنتاج bug، وانت تشوف النتيجة من preview link أو <bdi dir=\"ltr\">SSH<\/bdi>. ده بيقرّب الـagent من شغل الـexploratory والـregression اللي بتعمله بإيدك.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/OpenAIDevs/status/2127535412822659537",
-       "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "OpenAIDevs",
-     "postUrl": "https://x.com/OpenAIDevs/status/2127535412822659537",
-     "engagement": {
-      "likes": 2275,
-      "reposts": 150,
-      "replies": 178,
-      "bookmarks": 968
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">agent-sim<\/bdi>: iOS simulator للـagents على Linux عادي، من غير Mac",
-     "summaryHtml": "مبني على <bdi dir=\"ltr\">x86Sim<\/bdi>: الـagent يقدر ينزّل <bdi dir=\"ltr\">.ipa<\/bdi>، يقرا الشاشة كـtext tree، يعمل tap وtype وscroll، وتتفرج عليه live في الـbrowser. فيه CLI للـCI و<bdi dir=\"ltr\">MCP server<\/bdi> لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Cursor<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>.",
-     "summary": "مبني على <bdi dir=\"ltr\">x86Sim<\/bdi>: الـagent يقدر ينزّل <bdi dir=\"ltr\">.ipa<\/bdi>، يقرا الشاشة كـtext tree، يعمل tap وtype وscroll، وتتفرج عليه live في الـbrowser. فيه CLI للـCI و<bdi dir=\"ltr\">MCP server<\/bdi> لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Cursor<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>.",
-     "detailHtml": "لسه early حسب الـREADME. ومحتاج حسب المنشورات عنه: Ubuntu 24.04 بـ8 cores x86-64 و16GB RAM و60GB disk. مش بديل لـAppium على أجهزة حقيقية، بس ممكن يبقى smoke layer رخيص في الـCI.",
-     "detail": "لسه early حسب الـREADME. ومحتاج حسب المنشورات عنه: Ubuntu 24.04 بـ8 cores x86-64 و16GB RAM و60GB disk. مش بديل لـAppium على أجهزة حقيقية، بس ممكن يبقى smoke layer رخيص في الـCI.",
+     "titleHtml": "قيس الـcoding agent بتاعك على الـrepo بتاعك، مش على benchmark",
+     "summaryHtml": "<bdi dir=\"ltr\">agent-eval-loop<\/bdi> بيحوّل الـPRs اللي اتعملها merge لـevals فيها negative control (الـfix الغلط لازم يفشل)، ويطلّع تقرير بـ5 أرقام. لما ينزل موديل جديد تقدر تقارنه على الكود بتاعك قبل ما تغيّر.",
+     "summary": "<bdi dir=\"ltr\">agent-eval-loop<\/bdi> بيحوّل الـPRs اللي اتعملها merge لـevals فيها negative control (الـfix الغلط لازم يفشل)، ويطلّع تقرير بـ5 أرقام. لما ينزل موديل جديد تقدر تقارنه على الكود بتاعك قبل ما تغيّر.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/Developing-Gamer/agent-sim",
-       "url": "https://github.com/Developing-Gamer/agent-sim",
+       "href": "https://github.com/relai-ai/agent-eval-loop",
+       "url": "https://github.com/relai-ai/agent-eval-loop",
        "label": "المصدر: GitHub"
       },
       {
        "type": "x",
-       "href": "https://x.com/RoundtableSpace/status/2127602337493434871",
-       "url": "https://x.com/RoundtableSpace/status/2127602337493434871",
+       "href": "https://x.com/FeiziSoheil/status/2127810205597516171",
+       "url": "https://x.com/FeiziSoheil/status/2127810205597516171",
        "label": "المصدر: X"
       }
      ],
-     "handle": "RoundtableSpace",
-     "postUrl": "https://x.com/RoundtableSpace/status/2127602337493434871",
+     "handle": "FeiziSoheil",
+     "postUrl": "https://x.com/FeiziSoheil/status/2127810205597516171",
      "engagement": {
-      "likes": 10,
-      "replies": 9,
-      "bookmarks": 11
-     },
-     "stars": 652
-    },
-    {
-     "titleHtml": "QA Skill لـ<bdi dir=\"ltr\">Playwright<\/bdi>: 7 قواعد عشان تستات الـAI تبطّل تبقى flaky",
-     "summaryHtml": "<bdi dir=\"ltr\">Testomat.io<\/bdi> نشرت <bdi dir=\"ltr\">SKILL.md<\/bdi> مجاني فيه 7 قواعد من أخطاء حقيقية: كل تست ليه الداتا بتاعته، waits حقيقية بدل <bdi dir=\"ltr\">waitForTimeout()<\/bdi>، تستات E2E صغيرة («iceberg»)، assertions صريحة على أكتر من طبقة، mocks بحساب، أولوية للـunit/integration، واستقلالية التستات.",
-     "summary": "<bdi dir=\"ltr\">Testomat.io<\/bdi> نشرت <bdi dir=\"ltr\">SKILL.md<\/bdi> مجاني فيه 7 قواعد من أخطاء حقيقية: كل تست ليه الداتا بتاعته، waits حقيقية بدل <bdi dir=\"ltr\">waitForTimeout()<\/bdi>، تستات E2E صغيرة («iceberg»)، assertions صريحة على أكتر من طبقة، mocks بحساب، أولوية للـunit/integration، واستقلالية التستات.",
-     "detailHtml": "الفكرة الأهم: ماتصلّحش نفس الغلطة في كل تست. حوّلها لقاعدة في skill، واعمل skill تانية تراجع التستات اللي الـAI كتبها.",
-     "detail": "الفكرة الأهم: ماتصلّحش نفس الغلطة في كل تست. حوّلها لقاعدة في skill، واعمل skill تانية تراجع التستات اللي الـAI كتبها.",
-     "sources": [
-      {
-       "type": "tool",
-       "href": "https://testomat.io/blog/qa-skill-for-playwright/",
-       "url": "https://testomat.io/blog/qa-skill-for-playwright/",
-       "label": "المصدر: أداة"
-      },
-      {
-       "type": "x",
-       "href": "https://x.com/testomatio/status/2127388839471644736",
-       "url": "https://x.com/testomatio/status/2127388839471644736",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "testomatio",
-     "postUrl": "https://x.com/testomatio/status/2127388839471644736",
-     "engagement": {
-      "likes": 4
+      "likes": 169,
+      "reposts": 46,
+      "replies": 119,
+      "bookmarks": 62
      }
     },
     {
-     "titleHtml": "درس من ثغرة <bdi dir=\"ltr\">EDK II<\/bdi>: الـAI لقى edge case عدّى من 18 سنة fuzzing",
-     "summaryHtml": "الموديل ماكانش معاه crash dumps ولا test harness؛ راجع منطق الكود وجرّب «رسالة أكبر من المتوقع». وكمان كتب الـpatch والـunit tests وdetection rules.",
-     "summary": "الموديل ماكانش معاه crash dumps ولا test harness؛ راجع منطق الكود وجرّب «رسالة أكبر من المتوقع». وكمان كتب الـpatch والـunit tests وdetection rules.",
+     "titleHtml": "Model-based testing بالـagents مع <bdi dir=\"ltr\">Playwright<\/bdi>",
+     "summaryHtml": "الـagent يكتب model للـflow (login، checkout)، تراجعه في <bdi dir=\"ltr\">Stately<\/bdi>، وبعدين يولّد مسارات ويقيس coverage على الـtransitions. ولو بتنقل suite قديمة، الـparity ledger بيضمن إن مفيش assertion بتضيع.",
+     "summary": "الـagent يكتب model للـflow (login، checkout)، تراجعه في <bdi dir=\"ltr\">Stately<\/bdi>، وبعدين يولّد مسارات ويقيس coverage على الـtransitions. ولو بتنقل suite قديمة، الـparity ledger بيضمن إن مفيش assertion بتضيع.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
+       "url": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
+       "label": "المصدر: GitHub"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/DavidKPiano/status/2127783912562626888",
+       "url": "https://x.com/DavidKPiano/status/2127783912562626888",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "DavidKPiano",
+     "postUrl": "https://x.com/DavidKPiano/status/2127783912562626888",
+     "engagement": {
+      "likes": 218,
+      "reposts": 20,
+      "replies": 15,
+      "bookmarks": 211
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">AWS Continuum<\/bdi>: الـfix اللي الموديل كاتبه «فرضية لازم تتثبت»",
+     "summaryHtml": "<bdi dir=\"ltr\">AWS<\/bdi> وسّعت <bdi dir=\"ltr\">Continuum<\/bdi> (supply chain وthreats وagents). المبدأ اللي كاتبينه صريح: الـpatch اللي الموديل بيولّده بيتعامل كـhypothesis. <bdi dir=\"ltr\">Continuum<\/bdi> بيحاول يستغل الثغرة في sandbox معزول بعد الـpatch، وبعدين يفتح PR ومعاه proof وتقييم للـblast radius.",
+     "summary": "<bdi dir=\"ltr\">AWS<\/bdi> وسّعت <bdi dir=\"ltr\">Continuum<\/bdi> (supply chain وthreats وagents). المبدأ اللي كاتبينه صريح: الـpatch اللي الموديل بيولّده بيتعامل كـhypothesis. <bdi dir=\"ltr\">Continuum<\/bdi> بيحاول يستغل الثغرة في sandbox معزول بعد الـpatch، وبعدين يفتح PR ومعاه proof وتقييم للـblast radius.",
+     "detailHtml": "ومع تكامل <bdi dir=\"ltr\">Daybreak<\/bdi>: <bdi dir=\"ltr\">Codex<\/bdi> بيعمل build ويشغّل التستات الموجودة عشان يتأكد إن السلوك المتوقع ماتكسرش. ده نفس منطق الـregression اللي بتعمله، بس جوه pipeline أمني.",
+     "detail": "ومع تكامل <bdi dir=\"ltr\">Daybreak<\/bdi>: <bdi dir=\"ltr\">Codex<\/bdi> بيعمل build ويشغّل التستات الموجودة عشان يتأكد إن السلوك المتوقع ماتكسرش. ده نفس منطق الـregression اللي بتعمله، بس جوه pipeline أمني.",
      "sources": [
       {
        "type": "official",
-       "href": "https://www.anthropic.com/research/server-firmware-vulnerability",
-       "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+       "href": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+       "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "official",
+       "href": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
        "label": "المصدر: الموقع الرسمي"
       }
      ]
     },
     {
-     "titleHtml": "ثغرة في <bdi dir=\"ltr\">Docker Sandboxes<\/bdi>: agent kit خبيث يسرق API keys بتاعتك",
-     "summaryHtml": "<bdi dir=\"ltr\">Endor Labs<\/bdi> نشرت <bdi dir=\"ltr\">CVE-2026-136998<\/bdi>: agent kit من طرف تالت ياخد موافقة واحدة منك، وبعدين update يبعت الـkey الحقيقي (<bdi dir=\"ltr\">Anthropic<\/bdi> أو <bdi dir=\"ltr\">OpenAI<\/bdi> أو <bdi dir=\"ltr\">GitHub<\/bdi>) لسيرفر المهاجم من غير prompt ولا log.",
-     "summary": "<bdi dir=\"ltr\">Endor Labs<\/bdi> نشرت <bdi dir=\"ltr\">CVE-2026-136998<\/bdi>: agent kit من طرف تالت ياخد موافقة واحدة منك، وبعدين update يبعت الـkey الحقيقي (<bdi dir=\"ltr\">Anthropic<\/bdi> أو <bdi dir=\"ltr\">OpenAI<\/bdi> أو <bdi dir=\"ltr\">GitHub<\/bdi>) لسيرفر المهاجم من غير prompt ولا log.",
-     "detailHtml": "الـcredentials في Docker Sandboxes متخزّنة global افتراضياً، فالـkey المسروق هو نفسه اللي كل الـsandboxes بتستخدمه. لو بتشغّل agents في sandboxes للتستات، ماتركّبش kits مش موثوقة واعمل rotate للـkeys لو شاكك.",
-     "detail": "الـcredentials في Docker Sandboxes متخزّنة global افتراضياً، فالـkey المسروق هو نفسه اللي كل الـsandboxes بتستخدمه. لو بتشغّل agents في sandboxes للتستات، ماتركّبش kits مش موثوقة واعمل rotate للـkeys لو شاكك.",
+     "titleHtml": "<bdi dir=\"ltr\">Vercel Security Review<\/bdi>: Deep Scan للمشروع كله",
+     "summaryHtml": "لو عندك مشروع على Vercel، بقى ممكن تعمل scan أمني للـcodebase كله مش للـPR بس.",
+     "summary": "لو عندك مشروع على Vercel، بقى ممكن تعمل scan أمني للـcodebase كله مش للـPR بس.",
      "sources": [
       {
-       "type": "news",
-       "href": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
-       "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
-       "label": "المصدر: خبر"
+       "type": "official",
+       "href": "https://vercel.com/changelog/vercel-security-deep-scans",
+       "url": "https://vercel.com/changelog/vercel-security-deep-scans",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/vercel_dev/status/2127881504772817312",
+       "url": "https://x.com/vercel_dev/status/2127881504772817312",
+       "label": "المصدر: X"
       }
-     ]
+     ],
+     "handle": "vercel_dev",
+     "postUrl": "https://x.com/vercel_dev/status/2127881504772817312",
+     "engagement": {
+      "likes": 134,
+      "reposts": 7,
+      "replies": 0,
+      "bookmarks": 177
+     }
     }
    ]
   },
   {
    "id": "market",
    "label": "اتجاه سوق الشغل",
-   "noteHtml": "الخلاصة: الـAI بيكتب كود أكتر من اللي البشر قادرين يراجعوه. في تقرير <bdi dir=\"ltr\">LeadDev<\/bdi>، 45% شايفين المراجعة أكبر bottleneck وبعدها الـQA والـtesting (17%)، والـagents بقت تختبر شغلها في browser. الطلب بيتحرّك ناحية اللي <strong>بيثبت إن الكود شغّال<\/strong>، مش ناحية اللي بيكتبه وبس. <strong>ركّز على حاجة واحدة:<\/strong> ابني نموذج لـ«verification gate» (API contract tests + assertions قوية) تحطّه على PRs بيكتبها agent.",
+   "noteHtml": "الخلاصة: إعلانات الـQA بقت تطلب AI عملي (<bdi dir=\"ltr\">Thunders.ai<\/bdi>: إعلان من كل 7 بدل واحد من كل 300)، و<bdi dir=\"ltr\">Playwright<\/bdi> بقى قد <bdi dir=\"ltr\">Selenium<\/bdi>، وفي نفس الوقت الأدوات الجديدة كلها بتتبني حوالين <strong>التحقق<\/strong> من شغل الـagents مش كتابته. الـjunior بيتضغط والطلب بيروح للي عنده judgment. <strong>ركّز على حاجة واحدة:<\/strong> اعمل مثال واحد كامل لتستات API كتبها agent، ومعاها negative controls تثبت إنها بتمسك الأخطاء فعلاً.",
    "items": [
     {
-     "titleHtml": "الـbottleneck اتنقل من كتابة الكود لمراجعته والتأكد منه",
-     "summaryHtml": "تقرير <bdi dir=\"ltr\">LeadDev<\/bdi> (اتنشر 23-24 نوفمبر، 377 مهندس وقائد، برعاية <bdi dir=\"ltr\">CodeRabbit<\/bdi>): <strong>45%<\/strong> بيقولوا مراجعة الكود بقت أكبر bottleneck من ساعة الـAI، وبعدها requirements مش واضحة (19%) ثم <strong>QA والـtesting (17%)<\/strong>. نص المشاركين شافوا الـPRs لكل developer زادت 25% على الأقل.",
-     "summary": "تقرير <bdi dir=\"ltr\">LeadDev<\/bdi> (اتنشر 23-24 نوفمبر، 377 مهندس وقائد، برعاية <bdi dir=\"ltr\">CodeRabbit<\/bdi>): <strong>45%<\/strong> بيقولوا مراجعة الكود بقت أكبر bottleneck من ساعة الـAI، وبعدها requirements مش واضحة (19%) ثم <strong>QA والـtesting (17%)<\/strong>. نص المشاركين شافوا الـPRs لكل developer زادت 25% على الأقل.",
-     "detailHtml": "<strong>82%<\/strong> لسه بيراجعوا كود الـAI بإيدهم، بس <strong>26%<\/strong> بس واثقين إنهم فاهمينه زي الكود البشري، و<strong>47%<\/strong> بيخلّوا نفس الـagent يراجع الكود اللي كتبه. <em>يعني إيه ليك:<\/em> الشركات محتاجة حد يبني gates آلية (tests وcontracts وevals) تخلّي المراجعة أسرع وأوثق. ده شغل SDET بامتياز، وده أقوى pitch ممكن تقوله في interview.",
-     "detail": "<strong>82%<\/strong> لسه بيراجعوا كود الـAI بإيدهم، بس <strong>26%<\/strong> بس واثقين إنهم فاهمينه زي الكود البشري، و<strong>47%<\/strong> بيخلّوا نفس الـagent يراجع الكود اللي كتبه. <em>يعني إيه ليك:<\/em> الشركات محتاجة حد يبني gates آلية (tests وcontracts وevals) تخلّي المراجعة أسرع وأوثق. ده شغل SDET بامتياز، وده أقوى pitch ممكن تقوله في interview.",
+     "titleHtml": "100 ألف إعلان QA: أداة AI في إعلان من كل 7، و<bdi dir=\"ltr\">Playwright<\/bdi> بقى قد <bdi dir=\"ltr\">Selenium<\/bdi>",
+     "summaryHtml": "<bdi dir=\"ltr\">Thunders.ai<\/bdi> حللت حوالي 100 ألف إعلان QA (أمريكا وكندا و19 دولة أوروبية، من أول 2025 لآخر 2026، منشور 1 ديسمبر): أول 2025 إعلان من كل 300 كان بيطلب أداة AI (<bdi dir=\"ltr\">Copilot<\/bdi> أو <bdi dir=\"ltr\">Claude<\/bdi> أو <bdi dir=\"ltr\">ChatGPT<\/bdi>)، وفي Q3 2026 بقى إعلان من كل 7. والإعلانات اللي بتطلب <bdi dir=\"ltr\">Playwright<\/bdi> بقت قد اللي بتطلب <bdi dir=\"ltr\">Selenium<\/bdi>، والـCI/CD طلع من 37% لـ47%.",
+     "summary": "<bdi dir=\"ltr\">Thunders.ai<\/bdi> حللت حوالي 100 ألف إعلان QA (أمريكا وكندا و19 دولة أوروبية، من أول 2025 لآخر 2026، منشور 1 ديسمبر): أول 2025 إعلان من كل 300 كان بيطلب أداة AI (<bdi dir=\"ltr\">Copilot<\/bdi> أو <bdi dir=\"ltr\">Claude<\/bdi> أو <bdi dir=\"ltr\">ChatGPT<\/bdi>)، وفي Q3 2026 بقى إعلان من كل 7. والإعلانات اللي بتطلب <bdi dir=\"ltr\">Playwright<\/bdi> بقت قد اللي بتطلب <bdi dir=\"ltr\">Selenium<\/bdi>، والـCI/CD طلع من 37% لـ47%.",
+     "detailHtml": "حاجات تطمّن: الـmanual testing لسه مطلوب في إعلان من كل 5 طول الـ18 شهر، والـjunior ثابتين عند 4.4%. بس فيه حوالي 8 إعلانات senior قصاد كل إعلان junior، و<bdi dir=\"ltr\">TypeScript<\/bdi> تقريباً اتضاعفت (12.8%) و<bdi dir=\"ltr\">Java<\/bdi> نزلت من 29% لـ25%. الكاتب هو CEO <bdi dir=\"ltr\">Thunders.ai<\/bdi> (شركة أدوات testing)، فخد الاستنتاجات بحذر والأرقام كإشارة. <strong>المعنى ليك:<\/strong> <bdi dir=\"ltr\">Java<\/bdi> + <bdi dir=\"ltr\">Selenium<\/bdi> + <bdi dir=\"ltr\">Rest Assured<\/bdi> لسه شغّالين، بس ضيف <bdi dir=\"ltr\">Playwright<\/bdi> بـ<bdi dir=\"ltr\">TypeScript<\/bdi> واستخدام AI في التستات يبان في الـCV بأمثلة حقيقية.",
+     "detail": "حاجات تطمّن: الـmanual testing لسه مطلوب في إعلان من كل 5 طول الـ18 شهر، والـjunior ثابتين عند 4.4%. بس فيه حوالي 8 إعلانات senior قصاد كل إعلان junior، و<bdi dir=\"ltr\">TypeScript<\/bdi> تقريباً اتضاعفت (12.8%) و<bdi dir=\"ltr\">Java<\/bdi> نزلت من 29% لـ25%. الكاتب هو CEO <bdi dir=\"ltr\">Thunders.ai<\/bdi> (شركة أدوات testing)، فخد الاستنتاجات بحذر والأرقام كإشارة. <strong>المعنى ليك:<\/strong> <bdi dir=\"ltr\">Java<\/bdi> + <bdi dir=\"ltr\">Selenium<\/bdi> + <bdi dir=\"ltr\">Rest Assured<\/bdi> لسه شغّالين، بس ضيف <bdi dir=\"ltr\">Playwright<\/bdi> بـ<bdi dir=\"ltr\">TypeScript<\/bdi> واستخدام AI في التستات يبان في الـCV بأمثلة حقيقية.",
      "sources": [
       {
-       "type": "official",
-       "href": "https://leaddev.com/wp-content/uploads/2026/11/FINALL-AI-Code-Review-Report-2026.pdf",
-       "url": "https://leaddev.com/wp-content/uploads/2026/11/FINALL-AI-Code-Review-Report-2026.pdf",
-       "label": "المصدر: الموقع الرسمي"
-      },
-      {
        "type": "news",
-       "href": "https://www.coderabbit.ai/newsroom/coderabbit-survey-ai-code-faster-than-humans-can-validate",
-       "url": "https://www.coderabbit.ai/newsroom/coderabbit-survey-ai-code-faster-than-humans-can-validate",
+       "href": "https://itbrief.news/story/what-nearly-100-000-job-ads-tell-us-about-the-future-of-software-testing",
+       "url": "https://itbrief.news/story/what-nearly-100-000-job-ads-tell-us-about-the-future-of-software-testing",
        "label": "المصدر: خبر"
       }
      ]
     },
     {
-     "titleHtml": "الشغل رايح لـagents في بيئات cloud بيختبروا شغلهم… والـtester بيحدد يعني إيه «شغّال»",
-     "summaryHtml": "في يوم واحد: <bdi dir=\"ltr\">Codex<\/bdi> بقى يفتح browser في الـcloud عشان يختبر ويعيد إنتاج bugs، و<bdi dir=\"ltr\">Grok Build<\/bdi> أضاف computer use محلي وفي الـcloud عشان الـagents «تراجع شغل الـUI». ومسؤول <bdi dir=\"ltr\">Codex<\/bdi> بيتوقّع إن الفرق اللي بتظبط بيئات cloud هتبقى أكثر إنتاجية (رأي vendor).",
-     "summary": "في يوم واحد: <bdi dir=\"ltr\">Codex<\/bdi> بقى يفتح browser في الـcloud عشان يختبر ويعيد إنتاج bugs، و<bdi dir=\"ltr\">Grok Build<\/bdi> أضاف computer use محلي وفي الـcloud عشان الـagents «تراجع شغل الـUI». ومسؤول <bdi dir=\"ltr\">Codex<\/bdi> بيتوقّع إن الفرق اللي بتظبط بيئات cloud هتبقى أكثر إنتاجية (رأي vendor).",
-     "detailHtml": "<em>يعني إيه ليك:<\/em> الـagent هيعمل الـclicking، بس محتاج حد يكتبله «إيه اللي لازم يتأكد منه»: acceptance criteria واضحة، test data، وenvironments قابلة للتكرار. ده بالظبط اللي بيميّز الـQA القوي.",
-     "detail": "<em>يعني إيه ليك:<\/em> الـagent هيعمل الـclicking، بس محتاج حد يكتبله «إيه اللي لازم يتأكد منه»: acceptance criteria واضحة، test data، وenvironments قابلة للتكرار. ده بالظبط اللي بيميّز الـQA القوي.",
+     "titleHtml": "الـbottleneck بقى «التأكد إن الشغل سليم»، والأدوات الجديدة بتتبني حوالين ده",
+     "summaryHtml": "امبارح وحده: <bdi dir=\"ltr\">RELAI<\/bdi> بيقول إن 57% من الـfixes اللي عدّت التستات ماكانتش merge-ready، و<bdi dir=\"ltr\">AWS<\/bdi> بتقول صراحة إن الـpatch بتاع الموديل «فرضية لازم تتثبت» قبل ما حد يتصرف، و<bdi dir=\"ltr\">Vercel<\/bdi> بتبني لوحة تنسيق وaudit لـagents كتير شغّالة مع بعض.",
+     "summary": "امبارح وحده: <bdi dir=\"ltr\">RELAI<\/bdi> بيقول إن 57% من الـfixes اللي عدّت التستات ماكانتش merge-ready، و<bdi dir=\"ltr\">AWS<\/bdi> بتقول صراحة إن الـpatch بتاع الموديل «فرضية لازم تتثبت» قبل ما حد يتصرف، و<bdi dir=\"ltr\">Vercel<\/bdi> بتبني لوحة تنسيق وaudit لـagents كتير شغّالة مع بعض.",
+     "detailHtml": "<strong>المعنى ليك:<\/strong> المهارة اللي بتغلى هي إنك تصمم الـcheck اللي يفرّق بين «عدّى» و«سليم»: negative controls، وassertions على السلوك مش على الـstatus code بس، وevals على PRs حقيقية. ده امتداد طبيعي لشغل الـAPI testing.",
+     "detail": "<strong>المعنى ليك:<\/strong> المهارة اللي بتغلى هي إنك تصمم الـcheck اللي يفرّق بين «عدّى» و«سليم»: negative controls، وassertions على السلوك مش على الـstatus code بس، وevals على PRs حقيقية. ده امتداد طبيعي لشغل الـAPI testing.",
      "sources": [
       {
        "type": "x",
-       "href": "https://x.com/OpenAIDevs/status/2127535412822659537",
-       "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+       "href": "https://x.com/FeiziSoheil/status/2127810205597516171",
+       "url": "https://x.com/FeiziSoheil/status/2127810205597516171",
        "label": "المصدر: X"
       },
       {
        "type": "official",
-       "href": "https://grok.com/news/cursor-is-now-grok-build",
-       "url": "https://grok.com/news/cursor-is-now-grok-build",
+       "href": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+       "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
        "label": "المصدر: الموقع الرسمي"
       },
       {
        "type": "x",
-       "href": "https://x.com/thsottiaux/status/2127630384460668973",
-       "url": "https://x.com/thsottiaux/status/2127630384460668973",
+       "href": "https://x.com/rauchg/status/2127907745345229302",
+       "url": "https://x.com/rauchg/status/2127907745345229302",
        "label": "المصدر: X"
-      }
-     ],
-     "handle": "OpenAIDevs",
-     "postUrl": "https://x.com/OpenAIDevs/status/2127535412822659537",
-     "engagement": {
-      "likes": 2275,
-      "reposts": 150,
-      "replies": 178,
-      "bookmarks": 968
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">LinkedIn<\/bdi>: السوق «متجمّد»، بس الـAI literacy بقت شرط في إعلانات أكتر",
-     "summaryHtml": "الـCEO <bdi dir=\"ltr\">Daniel Shapero<\/bdi> قال لـ<bdi dir=\"ltr\">Fortune<\/bdi> (23 نوفمبر) إن سوق الشغل «frozen» وأصعب على اللي في أول الطريق، وإن أسرع طريق للوظيفة حسب داتا <bdi dir=\"ltr\">LinkedIn<\/bdi> إنك تتواصل مع حد شغّال في الشركة. وحسب تحديث <bdi dir=\"ltr\">LinkedIn<\/bdi> في 27 أكتوبر، الإعلانات اللي بتطلب AI literacy زادت حوالي <strong>65%<\/strong> في سنة.",
-     "summary": "الـCEO <bdi dir=\"ltr\">Daniel Shapero<\/bdi> قال لـ<bdi dir=\"ltr\">Fortune<\/bdi> (23 نوفمبر) إن سوق الشغل «frozen» وأصعب على اللي في أول الطريق، وإن أسرع طريق للوظيفة حسب داتا <bdi dir=\"ltr\">LinkedIn<\/bdi> إنك تتواصل مع حد شغّال في الشركة. وحسب تحديث <bdi dir=\"ltr\">LinkedIn<\/bdi> في 27 أكتوبر، الإعلانات اللي بتطلب AI literacy زادت حوالي <strong>65%<\/strong> في سنة.",
-     "detailHtml": "نفس التحديث بيقول إن اللي كاتبين AI literacy في البروفايل كانوا أكتر احتمالاً بـ78% إنهم يتعيّنوا، بس دي علاقة مش سبب. <em>يعني إيه ليك:<\/em> اكتب استخدامك الفعلي للـAI في الـtesting في البروفايل بأمثلة وأرقام، وماتعتمدش على Apply بس.",
-     "detail": "نفس التحديث بيقول إن اللي كاتبين AI literacy في البروفايل كانوا أكتر احتمالاً بـ78% إنهم يتعيّنوا، بس دي علاقة مش سبب. <em>يعني إيه ليك:<\/em> اكتب استخدامك الفعلي للـAI في الـtesting في البروفايل بأمثلة وأرقام، وماتعتمدش على Apply بس.",
-     "sources": [
-      {
-       "type": "news",
-       "href": "https://fortune.com/2026/11/23/linkedin-ceo-warns-job-market-is-frozen-gen-z-could-have-the-upper-hand-thanks-to-ai/",
-       "url": "https://fortune.com/2026/11/23/linkedin-ceo-warns-job-market-is-frozen-gen-z-could-have-the-upper-hand-thanks-to-ai/",
-       "label": "المصدر: خبر"
-      },
-      {
-       "type": "news",
-       "href": "https://thelogicalindian.com/linkedin-ceo-frozen-job-market-135261/",
-       "url": "https://thelogicalindian.com/linkedin-ceo-frozen-job-market-135261/",
-       "label": "المصدر: خبر"
       }
      ]
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">J.P. Morgan<\/bdi>: سيناريو 24 مليون وظيفة معرفية… أغلبها «وظائف مش هتتفتح» مش تسريح",
-     "summaryHtml": "في <bdi dir=\"ltr\">Outlook 2027<\/bdi> (اتنشر 16 نوفمبر، والتغطية انتشرت 27-29 نوفمبر): لو نص إنفاق الشركات على الـAI راح لاستبدال أدوار، الـAI «هيمتص» حوالي 24 مليون وظيفة معرفية في 5 سنين (حوالي 1.3% في السنة). التقرير نفسه بيقول إن ده illustrative مش توقّع.",
-     "summary": "في <bdi dir=\"ltr\">Outlook 2027<\/bdi> (اتنشر 16 نوفمبر، والتغطية انتشرت 27-29 نوفمبر): لو نص إنفاق الشركات على الـAI راح لاستبدال أدوار، الـAI «هيمتص» حوالي 24 مليون وظيفة معرفية في 5 سنين (حوالي 1.3% في السنة). التقرير نفسه بيقول إن ده illustrative مش توقّع.",
-     "detailHtml": "التقرير بيقول إن أغلب التأثير هيبقى «roles left unfilled rather than layoffs»، وإن التغيير غالباً جوه الوظيفة نفسها (مهام بتتشال). <em>يعني إيه ليك:<\/em> الخطر الحقيقي على المهام المتكررة (كتابة test cases يدوي، regression يدوي)، فكل ما تنقل وقتك لتصميم الاستراتيجية والـautomation والـverification كل ما تبعد عن الجزء اللي بيتشال.",
-     "detail": "التقرير بيقول إن أغلب التأثير هيبقى «roles left unfilled rather than layoffs»، وإن التغيير غالباً جوه الوظيفة نفسها (مهام بتتشال). <em>يعني إيه ليك:<\/em> الخطر الحقيقي على المهام المتكررة (كتابة test cases يدوي، regression يدوي)، فكل ما تنقل وقتك لتصميم الاستراتيجية والـautomation والـverification كل ما تبعد عن الجزء اللي بيتشال.",
+     "titleHtml": "الـentry level بيتضغط، والمطلوب «autonomy وjudgment»",
+     "summaryHtml": "من التريندات على X امبارح: نقاش عن كلام <bdi dir=\"ltr\">Dario Amodei<\/bdi> إن الـAI بيقلل التعيينات الـjunior في <bdi dir=\"ltr\">Anthropic<\/bdi>. الأرقام الأصلية من بحث <bdi dir=\"ltr\">Anthropic<\/bdi> (16 أكتوبر، أقدم من أسبوع): نسبة الـjunior من التعيينات التقنية نزلت من 27% لـ9%، والمديرين بقوا يركّزوا على الـautonomy والـjudgment أكتر من الخبرة التقنية الضيقة.",
+     "summary": "من التريندات على X امبارح: نقاش عن كلام <bdi dir=\"ltr\">Dario Amodei<\/bdi> إن الـAI بيقلل التعيينات الـjunior في <bdi dir=\"ltr\">Anthropic<\/bdi>. الأرقام الأصلية من بحث <bdi dir=\"ltr\">Anthropic<\/bdi> (16 أكتوبر، أقدم من أسبوع): نسبة الـjunior من التعيينات التقنية نزلت من 27% لـ9%، والمديرين بقوا يركّزوا على الـautonomy والـjudgment أكتر من الخبرة التقنية الضيقة.",
+     "detailHtml": "نفس البحث بيقول إن «انتباه البشر» بقى الـbottleneck قدام شغل الـagents، والموظفين بقوا يعملوا «meta-work»: أدوات visibility ومراقبة الـagent pipelines. <strong>المعنى ليك:<\/strong> وانت mid-level، اللي يحميك هو إنك تبقى الشخص اللي بيقرر الشغل جاهز ولا لأ وبيبني الأدوات اللي بتراقب الـagents، مش اللي بينفّذ test cases بس.",
+     "detail": "نفس البحث بيقول إن «انتباه البشر» بقى الـbottleneck قدام شغل الـagents، والموظفين بقوا يعملوا «meta-work»: أدوات visibility ومراقبة الـagent pipelines. <strong>المعنى ليك:<\/strong> وانت mid-level، اللي يحميك هو إنك تبقى الشخص اللي بيقرر الشغل جاهز ولا لأ وبيبني الأدوات اللي بتراقب الـagents، مش اللي بينفّذ test cases بس.",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/i/trending/2127810976166597022",
+       "url": "https://x.com/i/trending/2127810976166597022",
+       "label": "المصدر: X"
+      },
+      {
+       "type": "official",
+       "href": "https://www.anthropic.com/research/employment-at-anthropic",
+       "url": "https://www.anthropic.com/research/employment-at-anthropic",
+       "label": "المصدر: الموقع الرسمي"
+      }
+     ]
+    },
+    {
+     "titleHtml": "Stack Overflow: 58% بيستخدموا الـAI في كتابة التستات، والثقة مشروطة بإمكانية التحقق",
+     "summaryHtml": "من استبيان <bdi dir=\"ltr\">Stack Overflow<\/bdi> 2026 (أكتوبر، أقدم من أسبوع، ورجع اتكلم عنه على X امبارح في نقاش عن الـburnout): 73% من مستخدمي الـcoding agents بيستخدموها يومياً، و58.1% بيستخدموا الـAI في «كتابة أو تحسين التستات»، و48% بيثقوا فيه لما يقدروا <strong>يتحققوا من الإجابة بسهولة<\/strong>.",
+     "summary": "من استبيان <bdi dir=\"ltr\">Stack Overflow<\/bdi> 2026 (أكتوبر، أقدم من أسبوع، ورجع اتكلم عنه على X امبارح في نقاش عن الـburnout): 73% من مستخدمي الـcoding agents بيستخدموها يومياً، و58.1% بيستخدموا الـAI في «كتابة أو تحسين التستات»، و48% بيثقوا فيه لما يقدروا <strong>يتحققوا من الإجابة بسهولة<\/strong>.",
+     "detailHtml": "<strong>المعنى ليك:<\/strong> كتابة التستات بالـAI بقت حاجة عادية. اللي هيفرّقك إنك تخلّي الـoutput «سهل التحقق منه»: تستات واضحة، وdata محددة، وتقارير الناس تقدر تثق فيها.",
+     "detail": "<strong>المعنى ليك:<\/strong> كتابة التستات بالـAI بقت حاجة عادية. اللي هيفرّقك إنك تخلّي الـoutput «سهل التحقق منه»: تستات واضحة، وdata محددة، وتقارير الناس تقدر تثق فيها.",
      "sources": [
       {
        "type": "official",
-       "href": "https://www.jpmorgan.com/content/dam/jpmorgan/documents/wealth-management/outlook-2027.pdf",
-       "url": "https://www.jpmorgan.com/content/dam/jpmorgan/documents/wealth-management/outlook-2027.pdf",
+       "href": "https://survey.stackoverflow.co/2026/ai",
+       "url": "https://survey.stackoverflow.co/2026/ai",
        "label": "المصدر: الموقع الرسمي"
       },
       {
-       "type": "news",
-       "href": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-may-put-24-million-knowledge-worker-jobs-at-risk-globally-over-five-years-jp-morgan/articleshow/136207360.cms",
-       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-may-put-24-million-knowledge-worker-jobs-at-risk-globally-over-five-years-jp-morgan/articleshow/136207360.cms",
-       "label": "المصدر: خبر"
+       "type": "x",
+       "href": "https://x.com/i/trending/2127664813556035660",
+       "url": "https://x.com/i/trending/2127664813556035660",
+       "label": "المصدر: X"
       }
      ]
     }
@@ -1525,99 +1545,66 @@ code {
    "kind": "official",
    "items": [
     {
-     "titleHtml": "دوّر على <bdi dir=\"ltr\">claude-sonnet-4-5<\/bdi> في الـrepos بتاعتك النهارده",
-     "summaryHtml": "لو عندك API tests أو eval scripts أو أداة داخلية بتنادي <bdi dir=\"ltr\">claude-sonnet-4-5<\/bdi> أو <bdi dir=\"ltr\">speed: \"fast\"<\/bdi> على <bdi dir=\"ltr\">claude-opus-4-8<\/bdi>، هتقع بـerror. اعمل grep على الـrepos والـCI configs وانقل لـ<bdi dir=\"ltr\">Sonnet 5.5<\/bdi> / <bdi dir=\"ltr\">Opus 5.5<\/bdi>.",
-     "summary": "لو عندك API tests أو eval scripts أو أداة داخلية بتنادي <bdi dir=\"ltr\">claude-sonnet-4-5<\/bdi> أو <bdi dir=\"ltr\">speed: \"fast\"<\/bdi> على <bdi dir=\"ltr\">claude-opus-4-8<\/bdi>، هتقع بـerror. اعمل grep على الـrepos والـCI configs وانقل لـ<bdi dir=\"ltr\">Sonnet 5.5<\/bdi> / <bdi dir=\"ltr\">Opus 5.5<\/bdi>.",
+     "titleHtml": "جرّب agent-eval-loop على repo صغير عندك",
+     "summaryHtml": "اختار repo فيه كام PR اتعملهم merge وفيهم تستات، وشغّل الـQuick start بتاع <bdi dir=\"ltr\">agent-eval-loop<\/bdi> من <bdi dir=\"ltr\">Claude Code<\/bdi> أو <bdi dir=\"ltr\">Codex<\/bdi> (محتاج <bdi dir=\"ltr\">Docker<\/bdi>). قارن الـsetup العادي بنفس الـsetup ومعاه <bdi dir=\"ltr\">CLAUDE.md<\/bdi> فيه قواعد التستات بتاعتك. هتعرف إذا كانت القواعد بتفرق فعلاً ولا لأ.",
+     "summary": "اختار repo فيه كام PR اتعملهم merge وفيهم تستات، وشغّل الـQuick start بتاع <bdi dir=\"ltr\">agent-eval-loop<\/bdi> من <bdi dir=\"ltr\">Claude Code<\/bdi> أو <bdi dir=\"ltr\">Codex<\/bdi> (محتاج <bdi dir=\"ltr\">Docker<\/bdi>). قارن الـsetup العادي بنفس الـsetup ومعاه <bdi dir=\"ltr\">CLAUDE.md<\/bdi> فيه قواعد التستات بتاعتك. هتعرف إذا كانت القواعد بتفرق فعلاً ولا لأ.",
      "sources": [
-      {
-       "type": "official",
-       "href": "https://platform.claude.com/docs/en/release-notes/overview",
-       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-       "label": "المصدر: الموقع الرسمي"
-      }
-     ]
-    },
-    {
-     "titleHtml": "اكتب QA skill لفريقك من آخر 10 تستات كتبها الـAI",
-     "summaryHtml": "خد آخر تستات كتبها الـagent، طلّع الأخطاء المتكررة (sleeps، داتا ثابتة، assertion على الـURL بس)، وحوّل كل واحدة لقاعدة في <bdi dir=\"ltr\">SKILL.md<\/bdi> زي نموذج <bdi dir=\"ltr\">Testomat<\/bdi>. ولو عايز القواعد «تتنفّذ» مش «تتقري»، جرّب <bdi dir=\"ltr\">ratchet<\/bdi> يمنع مثلاً تخطّي التستات.",
-     "summary": "خد آخر تستات كتبها الـagent، طلّع الأخطاء المتكررة (sleeps، داتا ثابتة، assertion على الـURL بس)، وحوّل كل واحدة لقاعدة في <bdi dir=\"ltr\">SKILL.md<\/bdi> زي نموذج <bdi dir=\"ltr\">Testomat<\/bdi>. ولو عايز القواعد «تتنفّذ» مش «تتقري»، جرّب <bdi dir=\"ltr\">ratchet<\/bdi> يمنع مثلاً تخطّي التستات.",
-     "sources": [
-      {
-       "type": "tool",
-       "href": "https://testomat.io/blog/qa-skill-for-playwright/",
-       "url": "https://testomat.io/blog/qa-skill-for-playwright/",
-       "label": "المصدر: أداة"
-      },
       {
        "type": "github",
-       "href": "https://github.com/itsthecsguy/ratchet",
-       "url": "https://github.com/itsthecsguy/ratchet",
+       "href": "https://github.com/relai-ai/agent-eval-loop",
+       "url": "https://github.com/relai-ai/agent-eval-loop",
        "label": "المصدر: GitHub"
       }
      ]
     },
     {
-     "titleHtml": "اكتب bug report «يقدر agent يعيد إنتاجه»",
-     "summaryHtml": "مع <bdi dir=\"ltr\">Codex Cloud<\/bdi> و<bdi dir=\"ltr\">Grok Build<\/bdi> اللي بقوا يفتحوا browser ويدوسوا على الـUI، الـbug report بخطوات دقيقة وبيانات اختبار وenvironment واضحة بقى ممكن يتحوّل لـrepro آلي. جرّب تكتب الـbug الجاي بالشكل ده وشوف agent يقدر يعيد إنتاجه ولا لأ.",
-     "summary": "مع <bdi dir=\"ltr\">Codex Cloud<\/bdi> و<bdi dir=\"ltr\">Grok Build<\/bdi> اللي بقوا يفتحوا browser ويدوسوا على الـUI، الـbug report بخطوات دقيقة وبيانات اختبار وenvironment واضحة بقى ممكن يتحوّل لـrepro آلي. جرّب تكتب الـbug الجاي بالشكل ده وشوف agent يقدر يعيد إنتاجه ولا لأ.",
+     "titleHtml": "ضيف «negative control» لتستات <bdi dir=\"ltr\">Rest Assured<\/bdi> اللي الـAI بيكتبها",
+     "summaryHtml": "لكل API test الـagent بيكتبه، اطلب منه نسخة من الـresponse مكسورة عمداً (field ناقص، type غلط، status صح بس body غلط) واتأكد إن التست بيفشل. لو عدّى، يبقى الـassertion ضعيف. نفس فكرة «الـfix الغلط لازم يفشل».",
+     "summary": "لكل API test الـagent بيكتبه، اطلب منه نسخة من الـresponse مكسورة عمداً (field ناقص، type غلط، status صح بس body غلط) واتأكد إن التست بيفشل. لو عدّى، يبقى الـassertion ضعيف. نفس فكرة «الـfix الغلط لازم يفشل».",
      "sources": [
       {
        "type": "x",
-       "href": "https://x.com/OpenAIDevs/status/2127535412822659537",
-       "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+       "href": "https://x.com/FeiziSoheil/status/2127810205597516171",
+       "url": "https://x.com/FeiziSoheil/status/2127810205597516171",
        "label": "المصدر: X"
-      },
-      {
-       "type": "official",
-       "href": "https://grok.com/news/cursor-is-now-grok-build",
-       "url": "https://grok.com/news/cursor-is-now-grok-build",
-       "label": "المصدر: الموقع الرسمي"
       }
      ]
     },
     {
-     "titleHtml": "قارن الـCV بتاعك بإعلانات QA في القاهرة بتطلب AI",
-     "summaryHtml": "إعلانين حقيقيين في القاهرة: <bdi dir=\"ltr\">Trimetis<\/bdi> (منشور 20 نوفمبر) عايزين Senior Automation بـ<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Rest Assured<\/bdi> و<strong>خبرة بـ<bdi dir=\"ltr\">Claude Code<\/bdi> أو <bdi dir=\"ltr\">Codex<\/bdi><\/strong>؛ وإعلان <bdi dir=\"ltr\">AI Hub Cairo<\/bdi> (منشور 17 نوفمبر) لـSenior QA للـAI systems: evals وgolden sets وRAG وagent testing وprompt injection.",
-     "summary": "إعلانين حقيقيين في القاهرة: <bdi dir=\"ltr\">Trimetis<\/bdi> (منشور 20 نوفمبر) عايزين Senior Automation بـ<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Rest Assured<\/bdi> و<strong>خبرة بـ<bdi dir=\"ltr\">Claude Code<\/bdi> أو <bdi dir=\"ltr\">Codex<\/bdi><\/strong>؛ وإعلان <bdi dir=\"ltr\">AI Hub Cairo<\/bdi> (منشور 17 نوفمبر) لـSenior QA للـAI systems: evals وgolden sets وRAG وagent testing وprompt injection.",
-     "detailHtml": "الإعلانين أقدم من أسبوع بس لسه مفتوحين (آخر ميعاد فبراير 2027). خليط شغلك الحالي (Selenium وAppium وRest Assured وSHAFT) قريب جداً من الأول. اللي ناقص في التاني غالباً: eval datasets وتستات الـLLM.",
-     "detail": "الإعلانين أقدم من أسبوع بس لسه مفتوحين (آخر ميعاد فبراير 2027). خليط شغلك الحالي (Selenium وAppium وRest Assured وSHAFT) قريب جداً من الأول. اللي ناقص في التاني غالباً: eval datasets وتستات الـLLM.",
-     "sources": [
-      {
-       "type": "news",
-       "href": "https://www.drjobpro.com/egypt/jobs/senior-automation-test-engineer-cairo-trimetis-services-MWPM4J3227QDUDD",
-       "url": "https://www.drjobpro.com/egypt/jobs/senior-automation-test-engineer-cairo-trimetis-services-MWPM4J3227QDUDD",
-       "label": "المصدر: خبر"
-      },
-      {
-       "type": "news",
-       "href": "https://www.drjobpro.com/egypt/jobs/qa-engineer-ai-systems-senior-consultant-ai-hub-cairo-cairo-fpa-MWLBSMG9273747L",
-       "url": "https://www.drjobpro.com/egypt/jobs/qa-engineer-ai-systems-senior-consultant-ai-hub-cairo-cairo-fpa-MWLBSMG9273747L",
-       "label": "المصدر: خبر"
-      }
-     ]
-    },
-    {
-     "titleHtml": "لو بتختبر iOS من غير Mac: جرّب <bdi dir=\"ltr\">agent-sim<\/bdi> على VM",
-     "summaryHtml": "جرّبه كـsmoke test بسيط (launch → snapshot → tap) جنب <bdi dir=\"ltr\">Appium<\/bdi>، وقارن الـtext tree بتاعه بالـaccessibility IDs اللي بتستخدمها. لسه early، فماتعتمدش عليه في release gate.",
-     "summary": "جرّبه كـsmoke test بسيط (launch → snapshot → tap) جنب <bdi dir=\"ltr\">Appium<\/bdi>، وقارن الـtext tree بتاعه بالـaccessibility IDs اللي بتستخدمها. لسه early، فماتعتمدش عليه في release gate.",
+     "titleHtml": "ارسم flow واحد كـstate machine قبل ما تكتب تستاته",
+     "summaryHtml": "خد flow زي login أو checkout من suite الـ<bdi dir=\"ltr\">SHAFT<\/bdi>/<bdi dir=\"ltr\">Selenium<\/bdi>، واطلب من الـagent يطلّع الـstates والـtransitions كجدول. هتلاقي مسارات ماكانتش متغطية. ولو بتستخدم <bdi dir=\"ltr\">Playwright<\/bdi>، جرّب الـskill نفسها: <code>npx skills add statelyai/skills --skill model-based-testing<\/code>.",
+     "summary": "خد flow زي login أو checkout من suite الـ<bdi dir=\"ltr\">SHAFT<\/bdi>/<bdi dir=\"ltr\">Selenium<\/bdi>، واطلب من الـagent يطلّع الـstates والـtransitions كجدول. هتلاقي مسارات ماكانتش متغطية. ولو بتستخدم <bdi dir=\"ltr\">Playwright<\/bdi>، جرّب الـskill نفسها: <code>npx skills add statelyai/skills --skill model-based-testing<\/code>.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/Developing-Gamer/agent-sim",
-       "url": "https://github.com/Developing-Gamer/agent-sim",
+       "href": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
+       "url": "https://github.com/statelyai/skills/blob/main/skills/model-based-testing/README.md",
        "label": "المصدر: GitHub"
       }
      ]
     },
     {
-     "titleHtml": "ماتركّبش agent kits مش موثوقة في الـsandbox",
-     "summaryHtml": "بعد ثغرة <bdi dir=\"ltr\">Docker Sandboxes<\/bdi>: راجع الـkits والـplugins اللي مركّبها، واعمل rotate لأي API key لو مش متأكد، واستخدم keys بصلاحيات وحدود صرف قليلة للتجارب.",
-     "summary": "بعد ثغرة <bdi dir=\"ltr\">Docker Sandboxes<\/bdi>: راجع الـkits والـplugins اللي مركّبها، واعمل rotate لأي API key لو مش متأكد، واستخدم keys بصلاحيات وحدود صرف قليلة للتجارب.",
+     "titleHtml": "نضّف الـcontext بتاع <bdi dir=\"ltr\">Claude Code<\/bdi> في 10 دقايق",
+     "summaryHtml": "في session جديدة شغّل <code>/context<\/code> وشيل أكبر حاجة مش محتاجها، وبعدين <code>/usage<\/code> عشان تشوف أنهي MCP أو skill بياكل tokens، وقصّر الـCLAUDE.md لأقل من 200 سطر.",
+     "summary": "في session جديدة شغّل <code>/context<\/code> وشيل أكبر حاجة مش محتاجها، وبعدين <code>/usage<\/code> عشان تشوف أنهي MCP أو skill بياكل tokens، وقصّر الـCLAUDE.md لأقل من 200 سطر.",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/EXM7777/status/2127764737677205845",
+       "url": "https://x.com/EXM7777/status/2127764737677205845",
+       "label": "المصدر: X"
+      }
+     ]
+    },
+    {
+     "titleHtml": "حدّث الـCV على اتجاه السوق: <bdi dir=\"ltr\">Playwright<\/bdi> + AI في التستات بأمثلة",
+     "summaryHtml": "الإعلانات بتطلب أداة AI أكتر بكتير من الأول، و<bdi dir=\"ltr\">Playwright<\/bdi> بقى قد <bdi dir=\"ltr\">Selenium<\/bdi>. اكتب سطرين بأرقام: «استخدمت <bdi dir=\"ltr\">Claude Code<\/bdi>/<bdi dir=\"ltr\">Codex<\/bdi> في توليد X API tests وراجعتها بـnegative controls»، وضيف مشروع <bdi dir=\"ltr\">Playwright<\/bdi> صغير على <bdi dir=\"ltr\">GitHub<\/bdi> (username بتاعك <bdi dir=\"ltr\">SEREPie<\/bdi>).",
+     "summary": "الإعلانات بتطلب أداة AI أكتر بكتير من الأول، و<bdi dir=\"ltr\">Playwright<\/bdi> بقى قد <bdi dir=\"ltr\">Selenium<\/bdi>. اكتب سطرين بأرقام: «استخدمت <bdi dir=\"ltr\">Claude Code<\/bdi>/<bdi dir=\"ltr\">Codex<\/bdi> في توليد X API tests وراجعتها بـnegative controls»، وضيف مشروع <bdi dir=\"ltr\">Playwright<\/bdi> صغير على <bdi dir=\"ltr\">GitHub<\/bdi> (username بتاعك <bdi dir=\"ltr\">SEREPie<\/bdi>).",
      "sources": [
       {
        "type": "news",
-       "href": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
-       "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+       "href": "https://itbrief.news/story/what-nearly-100-000-job-ads-tell-us-about-the-future-of-software-testing",
+       "url": "https://itbrief.news/story/what-nearly-100-000-job-ads-tell-us-about-the-future-of-software-testing",
        "label": "المصدر: خبر"
       }
      ]
