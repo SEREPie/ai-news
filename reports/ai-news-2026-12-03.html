@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>تقرير أخبار الـAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --paper: #f1f3f8;
+  --surface: #ffffff;
+  --ink: #14182a;
+  --muted: #5a6280;
+  --line: #d5dae8;
+  --accent: #2a46d6;
+  --accent-soft: #e8ecff;
+  --rose: #c43c6a;
+  --rose-soft: #fdeef3;
+  --x-ink: #1c1917;
+  --gh: #157a45;
+  --gh-soft: #e8f8ee;
+  --tool: #b45309;
+  --tool-soft: #fff4e6;
+  --official: #0f6b66;
+  --official-soft: #e6f7f5;
+  --news: #6b21a8;
+  --news-soft: #f4e8ff;
+  --shadow: 0 10px 28px rgba(20, 24, 42, 0.07);
+  --radius: 18px;
+  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+  --font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+  --shell: 1440px;
+  --pad: 1.15rem;
+  --nav: 16.5rem;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0c1020;
+  --surface: #161b2e;
+  --ink: #e8ebf6;
+  --muted: #9aa3bb;
+  --line: #2b3150;
+  --accent: #8aa2ff;
+  --accent-soft: #1c2450;
+  --rose: #f081a3;
+  --rose-soft: #3a1b2a;
+  --x-ink: #e7e5e4;
+  --gh: #6ee7a8;
+  --gh-soft: #123226;
+  --tool: #fdba74;
+  --tool-soft: #3a2710;
+  --official: #5eead4;
+  --official-soft: #133734;
+  --news: #e9d5ff;
+  --news-soft: #2e1a4a;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+}
+
+html[data-theme="light"] { color-scheme: light; }
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0c1020;
+    --surface: #161b2e;
+    --ink: #e8ebf6;
+    --muted: #9aa3bb;
+    --line: #2b3150;
+    --accent: #8aa2ff;
+    --accent-soft: #1c2450;
+    --rose: #f081a3;
+    --rose-soft: #3a1b2a;
+    --x-ink: #e7e5e4;
+    --gh: #6ee7a8;
+    --gh-soft: #123226;
+    --tool: #fdba74;
+    --tool-soft: #3a2710;
+    --official: #5eead4;
+    --official-soft: #133734;
+    --news: #e9d5ff;
+    --news-soft: #2e1a4a;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(1400px 520px at 100% -12%, rgba(42, 70, 214, 0.10), transparent 58%),
+    radial-gradient(900px 380px at 0% 8%, rgba(196, 60, 106, 0.05), transparent 50%),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 17.5px;
+  line-height: 1.85;
+  touch-action: manipulation;
+}
+@media (pointer: fine) {
+  html { overscroll-behavior: none; }
+}
+
+.skip {
+  position: absolute;
+  right: 1rem;
+  top: -3.5rem;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  z-index: 100;
+}
+.skip:focus { top: 0.6rem; }
+
+.shell {
+  width: 100%;
+  max-width: var(--shell);
+  margin: 0 auto;
+  padding: 1.15rem var(--pad) 4rem;
+  padding-inline: max(var(--pad), env(safe-area-inset-right, 0px), env(safe-area-inset-left, 0px));
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    "stamp copy theme"
+    "intro intro intro";
+  gap: 0.85rem 1.1rem;
+  align-items: start;
+  margin-bottom: 1.75rem;
+}
+.hero-copy { grid-area: copy; min-width: 0; }
+.hero-meta { display: contents; }
+.stamp { grid-area: stamp; }
+.icon-btn { grid-area: theme; justify-self: end; }
+.intro { grid-area: intro; }
+
+.stamp {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 16px;
+  min-width: 4.7rem;
+  padding: 0.65rem 0.7rem 0.55rem;
+  text-align: center;
+  line-height: 1.15;
+}
+.stamp .day {
+  font-size: 1.9rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: block;
+}
+.stamp .mon {
+  font-size: 0.8rem;
+  opacity: 0.86;
+  display: block;
+  margin-top: 0.15rem;
+}
+.hero-copy h1 {
+  margin: 0;
+  font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+  line-height: 1.3;
+  font-weight: 700;
+  text-wrap: balance;
+}
+.hero-copy .date {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.intro {
+  margin: 0;
+  max-width: 46rem;
+  color: var(--ink);
+}
+
+.icon-btn {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.icon-btn:hover { border-color: var(--accent); }
+.icon-btn:focus-visible,
+.tab:focus-visible,
+.more:focus-visible,
+a:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.icon-btn svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.kicker {
+  margin: 0 0 0.85rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  margin-bottom: 1.8rem;
+  align-items: stretch;
+}
+.hl {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem 0.95rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.hl::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: 5px;
+  background: var(--rose);
+}
+.hl h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  font-weight: 700;
+  text-wrap: pretty;
+  hyphens: none;
+}
+.hl h3 bdi, .item-title bdi, .hero-copy h1 bdi { white-space: nowrap; }
+.rank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 8px;
+  background: var(--rose-soft);
+  color: var(--rose);
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.55rem;
+}
+.summary { margin: 0; color: var(--ink); }
+.muted { color: var(--muted); }
+
+.detail {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s ease;
+}
+.detail > .detail-inner { overflow: hidden; min-height: 0; }
+.is-open > .detail,
+.hl.is-open .detail { grid-template-rows: 1fr; }
+.detail-inner { padding-top: 0; }
+.is-open .detail-inner { padding-top: 0.7rem; }
+.detail-inner p { margin: 0 0 0.7rem; }
+.detail-inner p:last-child { margin-bottom: 0; }
+.detail-inner ul { margin: 0.3rem 0 0.7rem; padding: 0 1.1rem 0 0; }
+.detail-inner li { margin: 0 0 0.45rem; }
+
+.more {
+  appearance: none;
+  margin-top: auto;
+  padding-top: 0.8rem;
+  align-self: start;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding-inline: 0;
+  padding-bottom: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.more::after { content: " ⌄"; }
+.is-open > .more::after,
+.hl.is-open .more::after { content: " ⌃"; }
+
+.badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0 0; }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.45;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  text-decoration: none;
+  color: inherit;
+}
+.badge:hover { filter: brightness(0.96); color: inherit; }
+.badge-official { background: var(--official-soft); color: var(--official); }
+.badge-x { background: #ececec; color: var(--x-ink); }
+html[data-theme="dark"] .badge-x,
+html:not([data-theme="light"]) .badge-x { background: #2a2725; color: var(--x-ink); }
+@media (prefers-color-scheme: light) {
+  html:not([data-theme="dark"]) .badge-x { background: #ececec; color: #1c1917; }
+}
+.badge-news { background: var(--news-soft); color: var(--news); }
+.badge-tool { background: var(--tool-soft); color: var(--tool); }
+.badge-github { background: var(--gh-soft); color: var(--gh); }
+
+.panel, .hl, .item { scroll-margin-top: 4.75rem; }
+
+.board { display: block; }
+.panels { min-width: 0; }
+
+.tabs-wrap {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 20;
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 0.45rem 0 0.55rem;
+  margin: 0 -0.15rem 1rem;
+  scroll-margin-top: 0.5rem;
+}
+.tabs {
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  padding: 0.15rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.tab[aria-selected="true"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.count {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.75rem;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  padding: 0 0.38rem;
+  border-radius: 999px;
+  line-height: 1.5;
+}
+
+.panel[hidden] { display: none; }
+.panel-note { color: var(--muted); margin: 0 0 0.9rem; font-size: 0.98rem; }
+.subhead {
+  margin: 1.35rem 0 0.7rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding-inline-start: 0.65rem;
+  border-inline-start: 3px solid var(--accent);
+}
+.subhead:first-child { margin-top: 0.2rem; }
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+.item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.95rem 1.05rem;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.item.kind-x { border-inline-start: 4px solid var(--x-ink); }
+.item.kind-github { border-inline-start: 4px solid var(--gh); }
+.item.kind-tool { border-inline-start: 4px solid var(--tool); }
+.item.kind-official { border-inline-start: 4px solid var(--official); }
+.item-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.item-title:empty { display: none; }
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.8rem;
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.handle { font-weight: 700; unicode-bidi: isolate; direction: ltr; }
+bdi, [dir="ltr"] { unicode-bidi: isolate; }
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.16em; }
+a:hover { color: var(--ink); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--accent-soft);
+  border-radius: 6px;
+  padding: 0.05em 0.35em;
+  direction: ltr;
+  unicode-bidi: isolate;
+  white-space: nowrap;
+}
+
+.hl, .item, .intro, .hero-copy { overflow-wrap: break-word; }
+
+@media (hover: hover) and (pointer: fine) {
+  .hl, .item {
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .hl:hover, .item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px rgba(20, 24, 42, 0.11);
+    border-color: color-mix(in srgb, var(--accent) 38%, var(--line));
+  }
+}
+
+.panel.is-entering {
+  animation: panel-in 0.34s ease both;
+}
+@keyframes panel-in {
+  from { opacity: 0; transform: translateX(-14px); }
+  to { opacity: 1; transform: none; }
+}
+.hl.is-entering {
+  animation: hl-in 0.45s ease both;
+}
+.hl.is-entering:nth-child(2) { animation-delay: 0.07s; }
+.hl.is-entering:nth-child(3) { animation-delay: 0.14s; }
+@keyframes hl-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hl, .panel, .detail, .item { animation: none !important; transition: none !important; }
+  .hl:hover, .item:hover { transform: none; }
+}
+
+/* Tablet: 768–1023 */
+@media (min-width: 768px) {
+  :root { --pad: 1.6rem; }
+  body { font-size: 17.5px; }
+  .shell { padding-top: 1.5rem; }
+  .stamp { min-width: 5.2rem; padding: 0.7rem 0.75rem 0.6rem; }
+  .stamp .day { font-size: 2.15rem; }
+  .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 21.25rem), 1fr)); gap: 0.9rem; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .highlights .hl:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+/* Desktop: 1024+ split hero, 3-col highlights, item card grid */
+@media (min-width: 1024px) {
+  :root { --pad: 2rem; }
+  .shell { padding-top: 2rem; padding-bottom: 4.5rem; }
+  .hero {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "copy meta"
+      "intro meta";
+    column-gap: 2.5rem;
+    row-gap: 0.8rem;
+    align-items: start;
+    margin-bottom: 2.1rem;
+  }
+  .hero-copy { grid-area: copy; }
+  .intro { grid-area: intro; margin: 0; max-width: 46rem; }
+  .hero-meta {
+    display: flex;
+    grid-area: meta;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+    min-width: 7.2rem;
+  }
+  .stamp, .icon-btn { grid-area: auto; justify-self: auto; }
+  .stamp { min-width: 6.4rem; padding: 0.95rem 0.9rem 0.8rem; border-radius: 20px; }
+  .stamp .day { font-size: 2.7rem; }
+  .stamp .mon { font-size: 0.9rem; }
+  .hero-copy h1 {
+    font-size: clamp(2rem, 2.4vw, 2.65rem);
+  }
+  .hero-copy .date { font-size: 1.02rem; }
+  .highlights { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.05rem; }
+  .hl { padding: 1.15rem 1.2rem 1.05rem; }
+  .list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 21.25rem), 1fr)); }
+  .panel, .hl, .item { scroll-margin-top: 5.25rem; }
+}
+
+/* Wide desktop: vertical sticky section nav on the RTL start (right) */
+@media (min-width: 1280px) {
+  .board {
+    display: grid;
+    grid-template-columns: var(--nav) minmax(0, 1fr);
+    gap: 1.6rem 1.75rem;
+    align-items: start;
+  }
+  .tabs-wrap {
+    position: sticky;
+    top: max(1rem, env(safe-area-inset-top, 0px));
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .tabs {
+    flex-direction: column;
+    overflow: visible;
+    padding: 0.45rem;
+    gap: 0.28rem;
+    border-radius: 18px;
+  }
+  .tab {
+    width: 100%;
+    justify-content: space-between;
+    white-space: normal;
+    text-align: start;
+    padding: 0.72rem 0.85rem;
+    line-height: 1.45;
+  }
+  .panel, .hl, .item { scroll-margin-top: 1.25rem; }
+}
+
+@media (max-width: 767px) {
+  body { font-size: 16.5px; }
+  .shell { padding-top: 1rem; padding-bottom: 3.4rem; }
+  .hero {
+    grid-template-areas:
+      "stamp copy theme"
+      "date date date"
+      "intro intro intro";
+  }
+  .hero-copy { display: contents; }
+  .hero-copy h1 { grid-area: copy; }
+  .hero-copy .date { grid-area: date; margin: 0; }
+}
+
+@media print {
+  body { background: #fff; }
+  .board { display: block; }
+  .tabs-wrap, .icon-btn, .more, .skip { display: none !important; }
+  .panel[hidden] { display: block !important; }
+  .detail { grid-template-rows: 1fr !important; }
+  .hl, .item { box-shadow: none; break-inside: avoid; transform: none; }
+  .highlights, .list { grid-template-columns: 1fr 1fr; }
+}
+
+.err { padding: 2rem; color: #b91c1c; }
+
+  </style>
+</head>
+<body>
+  <a class="skip" href="#app">تخطي إلى المحتوى</a>
+  <div id="app"></div>
+  <noscript><p class="err">افتح الملف في متصفح فيه JavaScript عشان التبويبات والبطاقات تشتغل.</p></noscript>
+  <!--
+  بيانات التقرير موجودة في عنصر script type=application/json بالمعرّف report-data.
+  الصفحة بترسم الواجهة كلها من الـJSON ده. لتقرير جديد: انسخ template.html واملأ الـJSON فقط.
+
+  المخطط (schema):
+  {
+    title, titleHtml, pageTitle, date, day, monthShort, introHtml, highlightsTitle,
+    highlights: [ Highlight, ... ],
+    tabs: [ Tab, ... ]
+  }
+
+  Highlight: { title او titleHtml, summary, detail, sources: [Source] }
+  Source: { type: official | x | news | tool | github, label, url }
+  Tab: { id, label, kind, noteHtml?, items: [Item], subsections?: [{label, items}] }
+  Item: { title او titleHtml, summary, detail?, sources,
+          handle?, postUrl?, engagement?: {likes, reposts, replies, bookmarks},
+          stars?, starsToday?, repoUrl? }
+
+  قواعد: لا تخترع أخبار أو حسابات أو أرقام. احذف أي تبويب فرعي في X فاضي.
+  المصطلحات الإنجليزية داخل bdi. كل رابط: target=_blank و rel=noopener noreferrer.
+-->
+
+  <script type="application/json" id="report-data">
+{
+ "title": "تقرير أخبار الـAI الصباحي",
+ "pageTitle": "تقرير أخبار الـAI · الخميس 3 ديسمبر 2026",
+ "date": "الخميس 3 ديسمبر 2026 (توقيت القاهرة)",
+ "day": "3",
+ "monthShort": "ديسمبر",
+ "introHtml": "صباح الخير يا حسام ☕ النهارده <bdi dir=\"ltr\">OpenAI<\/bdi> رجعت موديلاتها لـ<bdi dir=\"ltr\">Grok Build<\/bdi>، و<bdi dir=\"ltr\">dots<\/bdi> بقت بتعمل triage للـbugs وتفتح PRs لمستخدمي <bdi dir=\"ltr\">Plus<\/bdi>. بس أهم حاجة ليك نقاش عن إن الـbottleneck بقى «إثبات إن الكود شغّال»: e2e + digital twins.",
+ "highlightsTitle": "لازم تبص عليها",
+ "highlights": [
+  {
+   "titleHtml": "«الـbottleneck بقى إنك تثبت إنه شغّال»: <bdi dir=\"ltr\">headless e2e<\/bdi> + <bdi dir=\"ltr\">digital twins<\/bdi> بدل الـunit tests",
+   "summaryHtml": "بوست عليه أكتر من 1200 bookmark: فريق بيقول إن اللي خلّاهم يطلّعوا مئات الـPRs في اليوم لكل engineer من غير ما يقروا الكود هو إنهم راحوا all-in على <strong>e2e tests headless<\/strong> (الـagent بيتحكم في المنتج programmatically من غير UI) ومعاها <strong>digital twins<\/strong>: نسخ mock شغّالة بالكامل لكل خدمة خارجية (<bdi dir=\"ltr\">Stripe<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">Gmail<\/bdi>…).",
+   "summary": "بوست عليه أكتر من 1200 bookmark: فريق بيقول إن اللي خلّاهم يطلّعوا مئات الـPRs في اليوم لكل engineer من غير ما يقروا الكود هو إنهم راحوا all-in على <strong>e2e tests headless<\/strong> (الـagent بيتحكم في المنتج programmatically من غير UI) ومعاها <strong>digital twins<\/strong>: نسخ mock شغّالة بالكامل لكل خدمة خارجية (<bdi dir=\"ltr\">Stripe<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">Gmail<\/bdi>…).",
+   "detailHtml": "التفاصيل: لكل تست فيه web server بـ<bdi dir=\"ltr\">FastAPI<\/bdi> بيقلّد كل الـAPI routes بتاعة الخدمات دي، والأبلكيشن وقت التست بيغيّر الـbase URLs بس. ورأيهم إن الـunit tests «بقت مالهاش لازمة تقريباً» لأنها بتتكسر مع كل refactor والـagent بيضيّع وقته يصلّحها. <strong>رأينا:<\/strong> ده رأي فريق واحد مش قاعدة، وشيل الـunit tests بالكامل مخاطرة. بس الفكرة الأساسية (mocks للخدمات الخارجية + e2e بتطلّع artifact يتراجع) هي بالظبط شغلك في الـAPI testing، ومع <bdi dir=\"ltr\">Rest Assured<\/bdi> + <bdi dir=\"ltr\">WireMock<\/bdi> تقدر تعمل نسخة منها.",
+   "detail": "التفاصيل: لكل تست فيه web server بـ<bdi dir=\"ltr\">FastAPI<\/bdi> بيقلّد كل الـAPI routes بتاعة الخدمات دي، والأبلكيشن وقت التست بيغيّر الـbase URLs بس. ورأيهم إن الـunit tests «بقت مالهاش لازمة تقريباً» لأنها بتتكسر مع كل refactor والـagent بيضيّع وقته يصلّحها. <strong>رأينا:<\/strong> ده رأي فريق واحد مش قاعدة، وشيل الـunit tests بالكامل مخاطرة. بس الفكرة الأساسية (mocks للخدمات الخارجية + e2e بتطلّع artifact يتراجع) هي بالظبط شغلك في الـAPI testing، ومع <bdi dir=\"ltr\">Rest Assured<\/bdi> + <bdi dir=\"ltr\">WireMock<\/bdi> تقدر تعمل نسخة منها.",
+   "sources": [
+    {
+     "type": "x",
+     "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
+     "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+     "label": "المصدر: X"
+    }
+   ],
+   "handle": "Voxyz_ai",
+   "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
+   "engagement": {
+    "likes": 629,
+    "reposts": 29,
+    "replies": 66,
+    "bookmarks": 1214
+   },
+   "rank": 1
+  },
+  {
+   "titleHtml": "<bdi dir=\"ltr\">dots<\/bdi> من <bdi dir=\"ltr\">OpenAI<\/bdi> بقت في <bdi dir=\"ltr\">Plus<\/bdi> وفي أوروبا: agent بيعمل triage للـbugs ويكتب fixes ويفتح PRs",
+   "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
+   "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
+   "detailHtml": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
+   "detail": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
+   "sources": [
+    {
+     "type": "official",
+     "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+     "label": "المصدر: الموقع الرسمي"
+    },
+    {
+     "type": "x",
+     "href": "https://x.com/OpenAI/status/2128136924430991456",
+     "url": "https://x.com/OpenAI/status/2128136924430991456",
+     "label": "المصدر: X"
+    },
+    {
+     "type": "x",
+     "href": "https://x.com/OpenAIDevs/status/2128148538475552819",
+     "url": "https://x.com/OpenAIDevs/status/2128148538475552819",
+     "label": "المصدر: X"
+    }
+   ],
+   "handle": "OpenAI",
+   "postUrl": "https://x.com/OpenAI/status/2128136924430991456",
+   "engagement": {
+    "likes": 14667,
+    "reposts": 1275,
+    "replies": 1129,
+    "bookmarks": 2207
+   },
+   "rank": 2
+  },
+  {
+   "titleHtml": "موديلات <bdi dir=\"ltr\">OpenAI<\/bdi> رجعت لـ<bdi dir=\"ltr\">Grok Build<\/bdi> (اللي كان اسمه <bdi dir=\"ltr\">Cursor<\/bdi>)",
+   "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
+   "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
+   "detailHtml": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
+   "detail": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
+   "sources": [
+    {
+     "type": "x",
+     "href": "https://x.com/OpenAI/status/2128275305320399293",
+     "url": "https://x.com/OpenAI/status/2128275305320399293",
+     "label": "المصدر: X"
+    },
+    {
+     "type": "x",
+     "href": "https://x.com/build/status/2128274521883054094",
+     "url": "https://x.com/build/status/2128274521883054094",
+     "label": "المصدر: X"
+    }
+   ],
+   "handle": "OpenAI",
+   "postUrl": "https://x.com/OpenAI/status/2128275305320399293",
+   "engagement": {
+    "likes": 16915,
+    "reposts": 1084,
+    "replies": 933,
+    "bookmarks": 1688
+   },
+   "rank": 3
+  }
+ ],
+ "tabs": [
+  {
+   "id": "official",
+   "label": "إصدارات رسمية",
+   "kind": "official",
+   "noteHtml": "من الأربعاء 2 ديسمبر الصبح لحد الخميس 3 ديسمبر الصبح (توقيت القاهرة). وكمان: <a href=\"https://x.com/claudeai/status/2128280613883162826\" target=\"_blank\" rel=\"noopener\">Claude on-premises<\/a> اللي اتكلمنا عنه امبارح بقى متاح رسمياً عن طريق <bdi dir=\"ltr\">AWS AI Factories<\/bdi>.",
+   "items": [
+    {
+     "titleHtml": "موديلات <bdi dir=\"ltr\">OpenAI<\/bdi> رجعت لـ<bdi dir=\"ltr\">Grok Build<\/bdi> (اللي كان اسمه <bdi dir=\"ltr\">Cursor<\/bdi>)",
+     "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
+     "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
+     "detailHtml": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
+     "detail": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/OpenAI/status/2128275305320399293",
+       "url": "https://x.com/OpenAI/status/2128275305320399293",
+       "label": "المصدر: X"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/build/status/2128274521883054094",
+       "url": "https://x.com/build/status/2128274521883054094",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "OpenAI",
+     "postUrl": "https://x.com/OpenAI/status/2128275305320399293",
+     "engagement": {
+      "likes": 16915,
+      "reposts": 1084,
+      "replies": 933,
+      "bookmarks": 1688
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">dots<\/bdi> من <bdi dir=\"ltr\">OpenAI<\/bdi> بقت في <bdi dir=\"ltr\">Plus<\/bdi> وفي أوروبا: agent بيعمل triage للـbugs ويكتب fixes ويفتح PRs",
+     "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
+     "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
+     "detailHtml": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
+     "detail": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/OpenAI/status/2128136924430991456",
+       "url": "https://x.com/OpenAI/status/2128136924430991456",
+       "label": "المصدر: X"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/OpenAIDevs/status/2128148538475552819",
+       "url": "https://x.com/OpenAIDevs/status/2128148538475552819",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "OpenAI",
+     "postUrl": "https://x.com/OpenAI/status/2128136924430991456",
+     "engagement": {
+      "likes": 14667,
+      "reposts": 1275,
+      "replies": 1129,
+      "bookmarks": 2207
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">Claude Code<\/bdi> 2.1.335: <bdi dir=\"ltr\">harness-audit<\/bdi> وhook جديد للـInterrupt",
+     "summaryHtml": "نزل ليلة امبارح (حوالي 11:54 مساءً بتوقيت القاهرة). أهم حاجات: <code>/claude-api harness-audit<\/code> بيدوّر على كود agent harness مكتوب لموديلات أقدم (loop limits وsub-agents وcontext management) ويقترح fixes كـdiff، وhook جديد اسمه <code>Interrupt<\/code> بيقولك مين وقف الـturn، والـcloud sessions بقت بتحمّل الـskills اللي في <code>.claude/skills<\/code> جوه الـrepo.",
+     "summary": "نزل ليلة امبارح (حوالي 11:54 مساءً بتوقيت القاهرة). أهم حاجات: <code>/claude-api harness-audit<\/code> بيدوّر على كود agent harness مكتوب لموديلات أقدم (loop limits وsub-agents وcontext management) ويقترح fixes كـdiff، وhook جديد اسمه <code>Interrupt<\/code> بيقولك مين وقف الـturn، والـcloud sessions بقت بتحمّل الـskills اللي في <code>.claude/skills<\/code> جوه الـrepo.",
+     "detailHtml": "كمان: <code>claude mcp add --web<\/code> بيضيف MCP server بعيد كـconnector من الـterminal (للخطط المدفوعة)، و<code>/desktop<\/code> على Linux، وإصلاح لمشكلة إن <code>~/.claude.json<\/code> كان بيرجع للإعدادات الافتراضية بعد I/O error. <strong>المعنى ليك:<\/strong> لو عندك skills للتستات في الـrepo، دلوقتي هتشتغل في الـcloud sessions كمان من غير setup إضافي.",
+     "detail": "كمان: <code>claude mcp add --web<\/code> بيضيف MCP server بعيد كـconnector من الـterminal (للخطط المدفوعة)، و<code>/desktop<\/code> على Linux، وإصلاح لمشكلة إن <code>~/.claude.json<\/code> كان بيرجع للإعدادات الافتراضية بعد I/O error. <strong>المعنى ليك:<\/strong> لو عندك skills للتستات في الـrepo، دلوقتي هتشتغل في الـcloud sessions كمان من غير setup إضافي.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+       "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+       "url": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "ClaudeCodeLog",
+     "postUrl": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+     "engagement": {
+      "likes": 117,
+      "reposts": 7,
+      "replies": 8,
+      "bookmarks": 29
+     }
+    },
+    {
+     "titleHtml": "Skill جديدة من <bdi dir=\"ltr\">OpenAI<\/bdi> لنقل تطبيقات الـLLM لـ<bdi dir=\"ltr\">Responses API<\/bdi>",
+     "summaryHtml": "الـ<bdi dir=\"ltr\">OpenAI Developers plugin<\/bdi> لـ<bdi dir=\"ltr\">ChatGPT<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بقى فيه skill مدمجة بتنقل تطبيقات LLM موجودة لـ<bdi dir=\"ltr\">Responses API<\/bdi>.",
+     "summary": "الـ<bdi dir=\"ltr\">OpenAI Developers plugin<\/bdi> لـ<bdi dir=\"ltr\">ChatGPT<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بقى فيه skill مدمجة بتنقل تطبيقات LLM موجودة لـ<bdi dir=\"ltr\">Responses API<\/bdi>.",
+     "detailHtml": "<strong>المعنى ليك:<\/strong> أي migration زي دي معناها regression testing. لو فريقك هيستخدمها، جهّز قبلها contract tests على الـresponses الحالية عشان تقارن قبل وبعد.",
+     "detail": "<strong>المعنى ليك:<\/strong> أي migration زي دي معناها regression testing. لو فريقك هيستخدمها، جهّز قبلها contract tests على الـresponses الحالية عشان تقارن قبل وبعد.",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/OpenAIDevs/status/2128203645791641664",
+       "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "OpenAIDevs",
+     "postUrl": "https://x.com/OpenAIDevs/status/2128203645791641664",
+     "engagement": {
+      "likes": 800,
+      "reposts": 41,
+      "replies": 83,
+      "bookmarks": 188
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">Gemini 4 Live<\/bdi> و<bdi dir=\"ltr\">Gemini 4 Live Translate<\/bdi>: صوت أسرع 3 مرات",
+     "summaryHtml": "<bdi dir=\"ltr\">Google<\/bdi> نزّلت موديلين صوت: <bdi dir=\"ltr\">Gemini 4 Live<\/bdi> بيقلل وقت أول رد صوتي لـ0.39 ثانية (أسرع من 3 مرات من <bdi dir=\"ltr\">Gemini 3.8 Live<\/bdi>) ومعاه thinking level اختياري، و<bdi dir=\"ltr\">Live Translate<\/bdi> لأكتر من 70 لغة. متاحين في <bdi dir=\"ltr\">AI Studio<\/bdi> و<bdi dir=\"ltr\">Gemini Live API<\/bdi>.",
+     "summary": "<bdi dir=\"ltr\">Google<\/bdi> نزّلت موديلين صوت: <bdi dir=\"ltr\">Gemini 4 Live<\/bdi> بيقلل وقت أول رد صوتي لـ0.39 ثانية (أسرع من 3 مرات من <bdi dir=\"ltr\">Gemini 3.8 Live<\/bdi>) ومعاه thinking level اختياري، و<bdi dir=\"ltr\">Live Translate<\/bdi> لأكتر من 70 لغة. متاحين في <bdi dir=\"ltr\">AI Studio<\/bdi> و<bdi dir=\"ltr\">Gemini Live API<\/bdi>.",
+     "detailHtml": "على الـhigh thinking وصل 79.6% على <bdi dir=\"ltr\">Tau Voice v2<\/bdi> (كان 65.1%). ملاحظة مهمة من الـdocs: وضع الـthinking محتاج function calls من نوع <code>NON_BLOCKING<\/code> بس، فأي تستات بتعتمد على <code>BLOCKING<\/code> calls هتتأثر.",
+     "detail": "على الـhigh thinking وصل 79.6% على <bdi dir=\"ltr\">Tau Voice v2<\/bdi> (كان 65.1%). ملاحظة مهمة من الـdocs: وضع الـthinking محتاج function calls من نوع <code>NON_BLOCKING<\/code> بس، فأي تستات بتعتمد على <code>BLOCKING<\/code> calls هتتأثر.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "official",
+       "href": "https://aistudio.google.com/docs/models/gemini-4-live",
+       "url": "https://aistudio.google.com/docs/models/gemini-4-live",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/GoogleAIStudio/status/2128177324956721495",
+       "url": "https://x.com/GoogleAIStudio/status/2128177324956721495",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "GoogleAIStudio",
+     "postUrl": "https://x.com/GoogleAIStudio/status/2128177324956721495",
+     "engagement": {
+      "likes": 1176,
+      "reposts": 74,
+      "replies": 46,
+      "bookmarks": 360
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">GLM-5.4<\/bdi> من <bdi dir=\"ltr\">Z.ai<\/bdi> نزل ومتاح من أول يوم على <bdi dir=\"ltr\">Mistral Cloud<\/bdi>",
+     "summaryHtml": "أول موديل مبني على معمارية <bdi dir=\"ltr\">Loop Transformer<\/bdi> اللي بتزوّد عمق الـreasoning من غير ما تزوّد الـparameters، وبياخد صور كمان فالـagents تقدر تشتغل من screenshots للـUI أو diagrams.",
+     "summary": "أول موديل مبني على معمارية <bdi dir=\"ltr\">Loop Transformer<\/bdi> اللي بتزوّد عمق الـreasoning من غير ما تزوّد الـparameters، وبياخد صور كمان فالـagents تقدر تشتغل من screenshots للـUI أو diagrams.",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/Zai_org/status/2127978422441767192",
+       "url": "https://x.com/Zai_org/status/2127978422441767192",
+       "label": "المصدر: X"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/MistralAI/status/2128172448981885077",
+       "url": "https://x.com/MistralAI/status/2128172448981885077",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "Zai_org",
+     "postUrl": "https://x.com/Zai_org/status/2127978422441767192",
+     "engagement": {
+      "likes": 2024,
+      "reposts": 137,
+      "replies": 151,
+      "bookmarks": 196
+     }
+    },
+    {
+     "titleHtml": "بيان مشترك من 8 شركات كبار: انقلوا للـpost-quantum cryptography بسرعة",
+     "summaryHtml": "<bdi dir=\"ltr\">Amazon<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Apple<\/bdi> و<bdi dir=\"ltr\">Cloudflare<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">Oracle<\/bdi> بيدعموا توجيه الحكومة الأمريكية إن المؤسسات تنقل لخوارزميات <bdi dir=\"ltr\">NIST PQC<\/bdi> في أسرع وقت. بوست <bdi dir=\"ltr\">Anthropic<\/bdi> عليه أكتر من 17 ألف لايك.",
+     "summary": "<bdi dir=\"ltr\">Amazon<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Apple<\/bdi> و<bdi dir=\"ltr\">Cloudflare<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">Oracle<\/bdi> بيدعموا توجيه الحكومة الأمريكية إن المؤسسات تنقل لخوارزميات <bdi dir=\"ltr\">NIST PQC<\/bdi> في أسرع وقت. بوست <bdi dir=\"ltr\">Anthropic<\/bdi> عليه أكتر من 17 ألف لايك.",
+     "detailHtml": "<strong>المعنى ليك:<\/strong> مش حاجة هتلمسها النهارده، بس لو بتختبر أنظمة فيها TLS أو تشفير، دي هتبقى test area جديدة السنة الجاية (compatibility والـperformance مع الخوارزميات الجديدة).",
+     "detail": "<strong>المعنى ليك:<\/strong> مش حاجة هتلمسها النهارده، بس لو بتختبر أنظمة فيها TLS أو تشفير، دي هتبقى test area جديدة السنة الجاية (compatibility والـperformance مع الخوارزميات الجديدة).",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/AnthropicAI/status/2128328091781226844",
+       "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+       "label": "المصدر: X"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/OpenAI/status/2128337212819357795",
+       "url": "https://x.com/OpenAI/status/2128337212819357795",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "AnthropicAI",
+     "postUrl": "https://x.com/AnthropicAI/status/2128328091781226844",
+     "engagement": {
+      "likes": 17512,
+      "reposts": 3012,
+      "replies": 1172,
+      "bookmarks": 6497
+     }
+    }
+   ]
+  },
+  {
+   "id": "x",
+   "label": "من X",
+   "kind": "x",
+   "noteHtml": "الأرقام من <bdi dir=\"ltr\">X API<\/bdi> الساعة 8:20 صباح الخميس 3 ديسمبر (توقيت القاهرة).",
+   "subsections": [
+    {
+     "id": "x-trending",
+     "label": "تريند الناس بتتكلم عنه",
+     "items": [
+      {
+       "titleHtml": "موديلات <bdi dir=\"ltr\">OpenAI<\/bdi> رجعت لـ<bdi dir=\"ltr\">Grok Build<\/bdi> (اللي كان اسمه <bdi dir=\"ltr\">Cursor<\/bdi>)",
+       "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
+       "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
+       "detailHtml": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
+       "detail": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/OpenAI/status/2128275305320399293",
+         "url": "https://x.com/OpenAI/status/2128275305320399293",
+         "label": "المصدر: X"
+        },
+        {
+         "type": "x",
+         "href": "https://x.com/build/status/2128274521883054094",
+         "url": "https://x.com/build/status/2128274521883054094",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "OpenAI",
+       "postUrl": "https://x.com/OpenAI/status/2128275305320399293",
+       "engagement": {
+        "likes": 16915,
+        "reposts": 1084,
+        "replies": 933,
+        "bookmarks": 1688
+       }
+      },
+      {
+       "titleHtml": "<bdi dir=\"ltr\">dots<\/bdi> من <bdi dir=\"ltr\">OpenAI<\/bdi> بقت في <bdi dir=\"ltr\">Plus<\/bdi> وفي أوروبا: agent بيعمل triage للـbugs ويكتب fixes ويفتح PRs",
+       "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
+       "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
+       "detailHtml": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
+       "detail": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
+       "sources": [
+        {
+         "type": "official",
+         "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+         "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+         "label": "المصدر: الموقع الرسمي"
+        },
+        {
+         "type": "x",
+         "href": "https://x.com/OpenAI/status/2128136924430991456",
+         "url": "https://x.com/OpenAI/status/2128136924430991456",
+         "label": "المصدر: X"
+        },
+        {
+         "type": "x",
+         "href": "https://x.com/OpenAIDevs/status/2128148538475552819",
+         "url": "https://x.com/OpenAIDevs/status/2128148538475552819",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "OpenAI",
+       "postUrl": "https://x.com/OpenAI/status/2128136924430991456",
+       "engagement": {
+        "likes": 14667,
+        "reposts": 1275,
+        "replies": 1129,
+        "bookmarks": 2207
+       }
+      },
+      {
+       "titleHtml": "بيان مشترك من 8 شركات كبار: انقلوا للـpost-quantum cryptography بسرعة",
+       "summaryHtml": "<bdi dir=\"ltr\">Amazon<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Apple<\/bdi> و<bdi dir=\"ltr\">Cloudflare<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">Oracle<\/bdi> بيدعموا توجيه الحكومة الأمريكية إن المؤسسات تنقل لخوارزميات <bdi dir=\"ltr\">NIST PQC<\/bdi> في أسرع وقت. بوست <bdi dir=\"ltr\">Anthropic<\/bdi> عليه أكتر من 17 ألف لايك.",
+       "summary": "<bdi dir=\"ltr\">Amazon<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Apple<\/bdi> و<bdi dir=\"ltr\">Cloudflare<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">Oracle<\/bdi> بيدعموا توجيه الحكومة الأمريكية إن المؤسسات تنقل لخوارزميات <bdi dir=\"ltr\">NIST PQC<\/bdi> في أسرع وقت. بوست <bdi dir=\"ltr\">Anthropic<\/bdi> عليه أكتر من 17 ألف لايك.",
+       "detailHtml": "<strong>المعنى ليك:<\/strong> مش حاجة هتلمسها النهارده، بس لو بتختبر أنظمة فيها TLS أو تشفير، دي هتبقى test area جديدة السنة الجاية (compatibility والـperformance مع الخوارزميات الجديدة).",
+       "detail": "<strong>المعنى ليك:<\/strong> مش حاجة هتلمسها النهارده، بس لو بتختبر أنظمة فيها TLS أو تشفير، دي هتبقى test area جديدة السنة الجاية (compatibility والـperformance مع الخوارزميات الجديدة).",
+       "sources": [
+        {
+         "type": "official",
+         "href": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+         "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+         "label": "المصدر: الموقع الرسمي"
+        },
+        {
+         "type": "x",
+         "href": "https://x.com/AnthropicAI/status/2128328091781226844",
+         "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+         "label": "المصدر: X"
+        },
+        {
+         "type": "x",
+         "href": "https://x.com/OpenAI/status/2128337212819357795",
+         "url": "https://x.com/OpenAI/status/2128337212819357795",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "AnthropicAI",
+       "postUrl": "https://x.com/AnthropicAI/status/2128328091781226844",
+       "engagement": {
+        "likes": 17512,
+        "reposts": 3012,
+        "replies": 1172,
+        "bookmarks": 6497
+       }
+      }
+     ]
+    },
+    {
+     "id": "x-skills",
+     "label": "Skills مهمة نزلت",
+     "items": [
+      {
+       "titleHtml": "Skill جديدة من <bdi dir=\"ltr\">OpenAI<\/bdi> لنقل تطبيقات الـLLM لـ<bdi dir=\"ltr\">Responses API<\/bdi>",
+       "summaryHtml": "الـ<bdi dir=\"ltr\">OpenAI Developers plugin<\/bdi> لـ<bdi dir=\"ltr\">ChatGPT<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بقى فيه skill مدمجة بتنقل تطبيقات LLM موجودة لـ<bdi dir=\"ltr\">Responses API<\/bdi>.",
+       "summary": "الـ<bdi dir=\"ltr\">OpenAI Developers plugin<\/bdi> لـ<bdi dir=\"ltr\">ChatGPT<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بقى فيه skill مدمجة بتنقل تطبيقات LLM موجودة لـ<bdi dir=\"ltr\">Responses API<\/bdi>.",
+       "detailHtml": "<strong>المعنى ليك:<\/strong> أي migration زي دي معناها regression testing. لو فريقك هيستخدمها، جهّز قبلها contract tests على الـresponses الحالية عشان تقارن قبل وبعد.",
+       "detail": "<strong>المعنى ليك:<\/strong> أي migration زي دي معناها regression testing. لو فريقك هيستخدمها، جهّز قبلها contract tests على الـresponses الحالية عشان تقارن قبل وبعد.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/OpenAIDevs/status/2128203645791641664",
+         "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "OpenAIDevs",
+       "postUrl": "https://x.com/OpenAIDevs/status/2128203645791641664",
+       "engagement": {
+        "likes": 800,
+        "reposts": 41,
+        "replies": 83,
+        "bookmarks": 188
+       }
+      },
+      {
+       "titleHtml": "<bdi dir=\"ltr\">Claude Code<\/bdi> 2.1.335: <bdi dir=\"ltr\">harness-audit<\/bdi> وhook جديد للـInterrupt",
+       "summaryHtml": "نزل ليلة امبارح (حوالي 11:54 مساءً بتوقيت القاهرة). أهم حاجات: <code>/claude-api harness-audit<\/code> بيدوّر على كود agent harness مكتوب لموديلات أقدم (loop limits وsub-agents وcontext management) ويقترح fixes كـdiff، وhook جديد اسمه <code>Interrupt<\/code> بيقولك مين وقف الـturn، والـcloud sessions بقت بتحمّل الـskills اللي في <code>.claude/skills<\/code> جوه الـrepo.",
+       "summary": "نزل ليلة امبارح (حوالي 11:54 مساءً بتوقيت القاهرة). أهم حاجات: <code>/claude-api harness-audit<\/code> بيدوّر على كود agent harness مكتوب لموديلات أقدم (loop limits وsub-agents وcontext management) ويقترح fixes كـdiff، وhook جديد اسمه <code>Interrupt<\/code> بيقولك مين وقف الـturn، والـcloud sessions بقت بتحمّل الـskills اللي في <code>.claude/skills<\/code> جوه الـrepo.",
+       "detailHtml": "كمان: <code>claude mcp add --web<\/code> بيضيف MCP server بعيد كـconnector من الـterminal (للخطط المدفوعة)، و<code>/desktop<\/code> على Linux، وإصلاح لمشكلة إن <code>~/.claude.json<\/code> كان بيرجع للإعدادات الافتراضية بعد I/O error. <strong>المعنى ليك:<\/strong> لو عندك skills للتستات في الـrepo، دلوقتي هتشتغل في الـcloud sessions كمان من غير setup إضافي.",
+       "detail": "كمان: <code>claude mcp add --web<\/code> بيضيف MCP server بعيد كـconnector من الـterminal (للخطط المدفوعة)، و<code>/desktop<\/code> على Linux، وإصلاح لمشكلة إن <code>~/.claude.json<\/code> كان بيرجع للإعدادات الافتراضية بعد I/O error. <strong>المعنى ليك:<\/strong> لو عندك skills للتستات في الـrepo، دلوقتي هتشتغل في الـcloud sessions كمان من غير setup إضافي.",
+       "sources": [
+        {
+         "type": "official",
+         "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+         "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+         "label": "المصدر: الموقع الرسمي"
+        },
+        {
+         "type": "x",
+         "href": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+         "url": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "ClaudeCodeLog",
+       "postUrl": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+       "engagement": {
+        "likes": 117,
+        "reposts": 7,
+        "replies": 8,
+        "bookmarks": 29
+       }
+      }
+     ]
+    },
+    {
+     "id": "x-workflows",
+     "label": "Workflows",
+     "items": [
+      {
+       "titleHtml": "«الـbottleneck بقى إنك تثبت إنه شغّال»: <bdi dir=\"ltr\">headless e2e<\/bdi> + <bdi dir=\"ltr\">digital twins<\/bdi> بدل الـunit tests",
+       "summaryHtml": "بوست عليه أكتر من 1200 bookmark: فريق بيقول إن اللي خلّاهم يطلّعوا مئات الـPRs في اليوم لكل engineer من غير ما يقروا الكود هو إنهم راحوا all-in على <strong>e2e tests headless<\/strong> (الـagent بيتحكم في المنتج programmatically من غير UI) ومعاها <strong>digital twins<\/strong>: نسخ mock شغّالة بالكامل لكل خدمة خارجية (<bdi dir=\"ltr\">Stripe<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">Gmail<\/bdi>…).",
+       "summary": "بوست عليه أكتر من 1200 bookmark: فريق بيقول إن اللي خلّاهم يطلّعوا مئات الـPRs في اليوم لكل engineer من غير ما يقروا الكود هو إنهم راحوا all-in على <strong>e2e tests headless<\/strong> (الـagent بيتحكم في المنتج programmatically من غير UI) ومعاها <strong>digital twins<\/strong>: نسخ mock شغّالة بالكامل لكل خدمة خارجية (<bdi dir=\"ltr\">Stripe<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">Gmail<\/bdi>…).",
+       "detailHtml": "التفاصيل: لكل تست فيه web server بـ<bdi dir=\"ltr\">FastAPI<\/bdi> بيقلّد كل الـAPI routes بتاعة الخدمات دي، والأبلكيشن وقت التست بيغيّر الـbase URLs بس. ورأيهم إن الـunit tests «بقت مالهاش لازمة تقريباً» لأنها بتتكسر مع كل refactor والـagent بيضيّع وقته يصلّحها. <strong>رأينا:<\/strong> ده رأي فريق واحد مش قاعدة، وشيل الـunit tests بالكامل مخاطرة. بس الفكرة الأساسية (mocks للخدمات الخارجية + e2e بتطلّع artifact يتراجع) هي بالظبط شغلك في الـAPI testing، ومع <bdi dir=\"ltr\">Rest Assured<\/bdi> + <bdi dir=\"ltr\">WireMock<\/bdi> تقدر تعمل نسخة منها.",
+       "detail": "التفاصيل: لكل تست فيه web server بـ<bdi dir=\"ltr\">FastAPI<\/bdi> بيقلّد كل الـAPI routes بتاعة الخدمات دي، والأبلكيشن وقت التست بيغيّر الـbase URLs بس. ورأيهم إن الـunit tests «بقت مالهاش لازمة تقريباً» لأنها بتتكسر مع كل refactor والـagent بيضيّع وقته يصلّحها. <strong>رأينا:<\/strong> ده رأي فريق واحد مش قاعدة، وشيل الـunit tests بالكامل مخاطرة. بس الفكرة الأساسية (mocks للخدمات الخارجية + e2e بتطلّع artifact يتراجع) هي بالظبط شغلك في الـAPI testing، ومع <bdi dir=\"ltr\">Rest Assured<\/bdi> + <bdi dir=\"ltr\">WireMock<\/bdi> تقدر تعمل نسخة منها.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
+         "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "Voxyz_ai",
+       "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "engagement": {
+        "likes": 629,
+        "reposts": 29,
+        "replies": 66,
+        "bookmarks": 1214
+       }
+      },
+      {
+       "titleHtml": "Pipeline شبه أوتوماتيك بالكامل: 6-10 agents ليل ونهار، والـbugs من الـproduction بتتحوّل PRs لوحدها",
+       "summaryHtml": "فريق صغير بيوصف الـsetup بتاعه: mac mini عليه 6-10 agents بيقروا tickets بـmilestones واضحة، وسيرفرين لـCI والـe2e، والـcrashes في الـproduction بتتبعت لقناة <bdi dir=\"ltr\">Slack<\/bdi> وagent بيلقطها ويفتح PR.",
+       "summary": "فريق صغير بيوصف الـsetup بتاعه: mac mini عليه 6-10 agents بيقروا tickets بـmilestones واضحة، وسيرفرين لـCI والـe2e، والـcrashes في الـproduction بتتبعت لقناة <bdi dir=\"ltr\">Slack<\/bdi> وagent بيلقطها ويفتح PR.",
+       "detailHtml": "التفاعل صغير (37 لايك) بس الوصف عملي. لاحظ إن الـe2e على سيرفرات منفصلة هي اللي ماسكة الجودة في الـpipeline ده كله.",
+       "detail": "التفاعل صغير (37 لايك) بس الوصف عملي. لاحظ إن الـe2e على سيرفرات منفصلة هي اللي ماسكة الجودة في الـpipeline ده كله.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/jesse_vermeulen/status/2128313444139172087",
+         "url": "https://x.com/jesse_vermeulen/status/2128313444139172087",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "jesse_vermeulen",
+       "postUrl": "https://x.com/jesse_vermeulen/status/2128313444139172087",
+       "engagement": {
+        "likes": 37,
+        "reposts": 0,
+        "replies": 7,
+        "bookmarks": 33
+       }
+      }
+     ]
+    },
+    {
+     "id": "x-rules",
+     "label": "Rules وprompts",
+     "items": [
+      {
+       "titleHtml": "قاعدتين في <bdi dir=\"ltr\">AGENTS.md<\/bdi>: «ماتكتبش unit tests بعد الكود» و«e2e تطلّع artifact يتراجع»",
+       "summaryHtml": "نفس البوست بتاع الـdigital twins بيقترح تضيف للـ<bdi dir=\"ltr\">AGENTS.md<\/bdi>: ماتكتبش unit tests بعد ما تكتب الكود، وفضّل الـE2E كوسيلة التحقق الأساسية، وفي آخر كل E2E طلّع artifact «قابل للتحقق ويتكرر».",
+       "summary": "نفس البوست بتاع الـdigital twins بيقترح تضيف للـ<bdi dir=\"ltr\">AGENTS.md<\/bdi>: ماتكتبش unit tests بعد ما تكتب الكود، وفضّل الـE2E كوسيلة التحقق الأساسية، وفي آخر كل E2E طلّع artifact «قابل للتحقق ويتكرر».",
+       "detailHtml": "<strong>خد منها الجزء التاني بس:<\/strong> «كل تست يطلّع artifact» (screenshot، response محفوظ، log) فكرة ممتازة لتقارير <bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">Appium<\/bdi>. أما منع الـunit tests فده قرار فريق مش best practice عام.",
+       "detail": "<strong>خد منها الجزء التاني بس:<\/strong> «كل تست يطلّع artifact» (screenshot، response محفوظ، log) فكرة ممتازة لتقارير <bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">Appium<\/bdi>. أما منع الـunit tests فده قرار فريق مش best practice عام.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
+         "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "Voxyz_ai",
+       "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "engagement": {
+        "likes": 629,
+        "reposts": 29,
+        "replies": 66,
+        "bookmarks": 1214
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "label": "تريند GitHub",
+   "kind": "github",
+   "noteHtml": "من <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending<\/bdi><\/a> (daily وweekly) والـGitHub search الساعة 8:20 صباح الخميس 3 ديسمبر (توقيت القاهرة)، والنجوم من <bdi dir=\"ltr\">GitHub API<\/bdi> في نفس الوقت. يوم هادي: أغلب الـtrending اتغطّى قبل كده (<bdi dir=\"ltr\">Claude-BugHunter<\/bdi> لسه الأول بـ1,595 نجمة النهارده، و<bdi dir=\"ltr\">superpowers<\/bdi> و<bdi dir=\"ltr\">CLI-Anything<\/bdi>…).",
+   "items": [
+    {
+     "titleHtml": "<bdi dir=\"ltr\">wrong-nebula/forma<\/bdi>",
+     "summaryHtml": "اتعمل امبارح وعدّى 1,700 نجمة: إعادة كتابة لـheadless <bdi dir=\"ltr\">Blender<\/bdi> بـ<bdi dir=\"ltr\">Rust<\/bdi> في حوالي 1.7MB، معمولة للـagents (CLI وMCP server وSKILL.md). مش testing، بس مثال واضح لاتجاه «أدوات مصممة للـagent من الأول».",
+     "summary": "اتعمل امبارح وعدّى 1,700 نجمة: إعادة كتابة لـheadless <bdi dir=\"ltr\">Blender<\/bdi> بـ<bdi dir=\"ltr\">Rust<\/bdi> في حوالي 1.7MB، معمولة للـagents (CLI وMCP server وSKILL.md). مش testing، بس مثال واضح لاتجاه «أدوات مصممة للـagent من الأول».",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/wrong-nebula/forma",
+       "url": "https://github.com/wrong-nebula/forma",
+       "label": "المصدر: GitHub"
+      }
+     ],
+     "stars": 1773
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">alibaba/open-code-review<\/bdi>",
+     "summaryHtml": "أداة code review هجين: pipelines ثابتة (deterministic) + LLM agent وتعليقات على مستوى السطر. في الـweekly trending (+1,678 نجمة الأسبوع ده). الفكرة اللي تهمك: الـchecks الثابتة بتمسك المضمون، والـLLM للباقي.",
+     "summary": "أداة code review هجين: pipelines ثابتة (deterministic) + LLM agent وتعليقات على مستوى السطر. في الـweekly trending (+1,678 نجمة الأسبوع ده). الفكرة اللي تهمك: الـchecks الثابتة بتمسك المضمون، والـLLM للباقي.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/alibaba/open-code-review",
+       "url": "https://github.com/alibaba/open-code-review",
+       "label": "المصدر: GitHub"
+      }
+     ],
+     "stars": 57940
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">p-e-w/heretic<\/bdi>",
+     "summaryHtml": "أداة بتعدّل سلوك language models من غير training (تقليل الـsycophancy والـslop وغيره). من أعلى الـrepos صعوداً في trending Python النهارده.",
+     "summary": "أداة بتعدّل سلوك language models من غير training (تقليل الـsycophancy والـslop وغيره). من أعلى الـrepos صعوداً في trending Python النهارده.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/p-e-w/heretic",
+       "url": "https://github.com/p-e-w/heretic",
+       "label": "المصدر: GitHub"
+      }
+     ],
+     "stars": 45139,
+     "starsToday": 497
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">agentscope-ai/agentscope<\/bdi>",
+     "summaryHtml": "<bdi dir=\"ltr\">AgentScope 2.0<\/bdi>: framework للـagents شعاره «agents تقدر تشوفها وتفهمها وتثق فيها»، فيه <bdi dir=\"ltr\">TeamPipeline<\/bdi> وSOPs. ظهر في trending Python.",
+     "summary": "<bdi dir=\"ltr\">AgentScope 2.0<\/bdi>: framework للـagents شعاره «agents تقدر تشوفها وتفهمها وتثق فيها»، فيه <bdi dir=\"ltr\">TeamPipeline<\/bdi> وSOPs. ظهر في trending Python.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/agentscope-ai/agentscope",
+       "url": "https://github.com/agentscope-ai/agentscope",
+       "label": "المصدر: GitHub"
+      }
+     ],
+     "stars": 37090,
+     "starsToday": 65
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">test-zeus-ai/testzeus-hearth<\/bdi>",
+     "summaryHtml": "جديد (اتعمل 1 ديسمبر) ولسه صغير: device/browser farm مفتوح المصدر على Kubernetes، URL واحد لـ<bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> Grid و<bdi dir=\"ltr\">Appium<\/bdi>. لقيناه من GitHub search مش من trending.",
+     "summary": "جديد (اتعمل 1 ديسمبر) ولسه صغير: device/browser farm مفتوح المصدر على Kubernetes، URL واحد لـ<bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> Grid و<bdi dir=\"ltr\">Appium<\/bdi>. لقيناه من GitHub search مش من trending.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/test-zeus-ai/testzeus-hearth",
+       "url": "https://github.com/test-zeus-ai/testzeus-hearth",
+       "label": "المصدر: GitHub"
+      }
+     ],
+     "stars": 10
+    }
+   ]
+  },
+  {
+   "id": "qa",
+   "label": "أدوات QA",
+   "kind": "tool",
+   "items": [
+    {
+     "titleHtml": "<bdi dir=\"ltr\">Digital twins<\/bdi> للخدمات الخارجية في تستات الـe2e",
+     "summaryHtml": "بدل ما الـe2e تكلّم <bdi dir=\"ltr\">Stripe<\/bdi> أو <bdi dir=\"ltr\">Gmail<\/bdi> الحقيقيين، server صغير بيقلّد الـroutes بتاعتهم والأبلكيشن بيغيّر الـbase URL وقت التست. ده نفس مبدأ الـservice virtualization، بس متطبّق عشان الـagents تقدر تثبت إن شغلها سليم.",
+     "summary": "بدل ما الـe2e تكلّم <bdi dir=\"ltr\">Stripe<\/bdi> أو <bdi dir=\"ltr\">Gmail<\/bdi> الحقيقيين، server صغير بيقلّد الـroutes بتاعتهم والأبلكيشن بيغيّر الـbase URL وقت التست. ده نفس مبدأ الـservice virtualization، بس متطبّق عشان الـagents تقدر تثبت إن شغلها سليم.",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "Voxyz_ai",
+     "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
+     "engagement": {
+      "likes": 629,
+      "reposts": 29,
+      "replies": 66,
+      "bookmarks": 1214
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">TestZeus Hearth<\/bdi>: grid واحد لـ<bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Appium<\/bdi>",
+     "summaryHtml": "Helm chart واحد وبعدها كل تستات <bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Appium<\/bdi> (iOS simulators وAndroid emulators) بتشاور على URL واحد، مع video لكل session وUI تشوف فيه الـsession live. بيقدّم نفسه كبديل مجاني لـ<bdi dir=\"ltr\">BrowserStack<\/bdi> و<bdi dir=\"ltr\">Sauce Labs<\/bdi>، ومن نفس الناس اللي عاملين <bdi dir=\"ltr\">Hercules<\/bdi> QA agent.",
+     "summary": "Helm chart واحد وبعدها كل تستات <bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Appium<\/bdi> (iOS simulators وAndroid emulators) بتشاور على URL واحد، مع video لكل session وUI تشوف فيه الـsession live. بيقدّم نفسه كبديل مجاني لـ<bdi dir=\"ltr\">BrowserStack<\/bdi> و<bdi dir=\"ltr\">Sauce Labs<\/bdi>، ومن نفس الناس اللي عاملين <bdi dir=\"ltr\">Hercules<\/bdi> QA agent.",
+     "detailHtml": "تنبيه: بيبعت telemetry افتراضياً (ممكن تقفلها بـ<code>--no-telemetry<\/code>)، والمشروع عمره يومين و10 نجوم بس، فجرّبه local مش في الـproduction CI.",
+     "detail": "تنبيه: بيبعت telemetry افتراضياً (ممكن تقفلها بـ<code>--no-telemetry<\/code>)، والمشروع عمره يومين و10 نجوم بس، فجرّبه local مش في الـproduction CI.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/test-zeus-ai/testzeus-hearth",
+       "url": "https://github.com/test-zeus-ai/testzeus-hearth",
+       "label": "المصدر: GitHub"
+      }
+     ]
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">QyrusAI Assure Plugin<\/bdi>: تستات تتعمل مرة وتتعاد من غير ما الـagent يحرق tokens",
+     "summaryHtml": "Plugin للـcoding agents بيخلّي التست (web وmobile وAPI) يتحفظ ويتشغّل تاني بدل ما الـagent يعيد بناه كل مرة. الأرقام المنشورة مقارنة بـ<bdi dir=\"ltr\">Playwright MCP<\/bdi>: 75% tokens أقل لكل خطوة browser، و97% أقل على 10 مرات تشغيل لنفس التست.",
+     "summary": "Plugin للـcoding agents بيخلّي التست (web وmobile وAPI) يتحفظ ويتشغّل تاني بدل ما الـagent يعيد بناه كل مرة. الأرقام المنشورة مقارنة بـ<bdi dir=\"ltr\">Playwright MCP<\/bdi>: 75% tokens أقل لكل خطوة browser، و97% أقل على 10 مرات تشغيل لنفس التست.",
+     "detailHtml": "دي أرقام الشركة نفسها ومعاها مسابقة بجوايز، فخدها كإشارة مش benchmark مستقل. الفكرة نفسها صح: «agent يكتشف، وscript ثابت يعيد».",
+     "detail": "دي أرقام الشركة نفسها ومعاها مسابقة بجوايز، فخدها كإشارة مش benchmark مستقل. الفكرة نفسها صح: «agent يكتشف، وscript ثابت يعيد».",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/QyrusAI/status/2128104528243311042",
+       "url": "https://x.com/QyrusAI/status/2128104528243311042",
+       "label": "المصدر: X"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/nrqa__/status/2128216582887489622",
+       "url": "https://x.com/nrqa__/status/2128216582887489622",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "QyrusAI",
+     "postUrl": "https://x.com/QyrusAI/status/2128104528243311042",
+     "engagement": {
+      "likes": 19,
+      "reposts": 4,
+      "replies": 12,
+      "bookmarks": 12
+     }
+    },
+    {
+     "titleHtml": "الـagents بتفتح PRs بنفسها: الـreview والـverification بقوا شغلانة",
+     "summaryHtml": "<bdi dir=\"ltr\">dots<\/bdi> بقت بتعمل triage للـbugs وتكتب وتختبر fixes وتفتح PRs، و<bdi dir=\"ltr\">Claude Code<\/bdi> بقى بيحمّل skills الـrepo في الـcloud sessions. كل ده بيزوّد عدد الـPRs اللي محتاجة حد يتأكد منها.",
+     "summary": "<bdi dir=\"ltr\">dots<\/bdi> بقت بتعمل triage للـbugs وتكتب وتختبر fixes وتفتح PRs، و<bdi dir=\"ltr\">Claude Code<\/bdi> بقى بيحمّل skills الـrepo في الـcloud sessions. كل ده بيزوّد عدد الـPRs اللي محتاجة حد يتأكد منها.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/OpenAIDevs/status/2128148538475552819",
+       "url": "https://x.com/OpenAIDevs/status/2128148538475552819",
+       "label": "المصدر: X"
+      },
+      {
+       "type": "official",
+       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+       "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+       "label": "المصدر: الموقع الرسمي"
+      }
+     ],
+     "handle": "OpenAIDevs",
+     "postUrl": "https://x.com/OpenAIDevs/status/2128148538475552819",
+     "engagement": {
+      "likes": 875,
+      "reposts": 30,
+      "replies": 101,
+      "bookmarks": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "label": "اتجاه سوق الشغل",
+   "noteHtml": "الخلاصة: الأرقام الجديدة متفقة إن الـAI لسه مش بيمسح وظائف بالجملة، بس الضغط على الـentry level، والطلب بيروح لـ<strong>evals وagents وAPI + AI<\/strong>، وفي مصر فيه إعلانات «QA للـAI» حتى للـjunior. <strong>ركّز على حاجة واحدة:<\/strong> اعمل eval صغير لـfeature فيها LLM (golden dataset + assertions) وحطه في الـCV جنب الـAPI testing.",
+   "items": [
+    {
+     "titleHtml": "OECD + Goldman: الـAI لسه مش بيقلل الوظائف كتير… بس لما بيقلل، الـjunior هو اللي بيدفع التمن",
+     "summaryHtml": "تقرير <bdi dir=\"ltr\">OECD<\/bdi> (1 ديسمبر، 8000+ employer و22000+ عامل في 13 دولة): 11% بس من الشركات اللي بتستخدم AI قللت عدد الموظفين، و39% زوّدت. بس لما الـAI يكون له دور في التخفيض، 47% بيقولوا إن الـearly-career اتأثروا أكتر (قصاد 9% العكس). و<bdi dir=\"ltr\">Goldman Sachs<\/bdi> (2 ديسمبر) بتعد 208 ألف layoff منسوبين للـAI من مايو 2023، والبطالة عند شباب التك أعلى من متوسط التك.",
+     "summary": "تقرير <bdi dir=\"ltr\">OECD<\/bdi> (1 ديسمبر، 8000+ employer و22000+ عامل في 13 دولة): 11% بس من الشركات اللي بتستخدم AI قللت عدد الموظفين، و39% زوّدت. بس لما الـAI يكون له دور في التخفيض، 47% بيقولوا إن الـearly-career اتأثروا أكتر (قصاد 9% العكس). و<bdi dir=\"ltr\">Goldman Sachs<\/bdi> (2 ديسمبر) بتعد 208 ألف layoff منسوبين للـAI من مايو 2023، والبطالة عند شباب التك أعلى من متوسط التك.",
+     "detailHtml": "كمان في OECD: اللي مش بيستخدموا الـAI بقوا أكتر قلقاً على شغلهم من اللي بيستخدموه. <strong>المعنى ليك:<\/strong> وانت مش junior، الخطر عليك أقل، بس الميزة الحقيقية إنك تبقى «مستخدم ثقيل» للـAI في الـtesting وبتوري ده بأمثلة.",
+     "detail": "كمان في OECD: اللي مش بيستخدموا الـAI بقوا أكتر قلقاً على شغلهم من اللي بيستخدموه. <strong>المعنى ليك:<\/strong> وانت مش junior، الخطر عليك أقل، بس الميزة الحقيقية إنك تبقى «مستخدم ثقيل» للـAI في الـtesting وبتوري ده بأمثلة.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+       "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "news",
+       "href": "https://ca.finance.yahoo.com/news/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+       "url": "https://ca.finance.yahoo.com/news/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "في شركات الـAI: «Evals» في 21% من الوظائف التقنية و«Agents» في 20%",
+     "summaryHtml": "<bdi dir=\"ltr\">AI Career Atlas<\/bdi> (1 ديسمبر، 9,202 وظيفة في 80 شركة AI): أكتر المهارات طلباً <bdi dir=\"ltr\">Python<\/bdi> 48%، وبعدها LLMs 26% (+2)، و<strong>Evals 21% (+2)<\/strong>، وAgents 20% (+1)، وMCP 2%. وفيه 141 وظيفة في عيلة «Evals / Data» لوحدها.",
+     "summary": "<bdi dir=\"ltr\">AI Career Atlas<\/bdi> (1 ديسمبر، 9,202 وظيفة في 80 شركة AI): أكتر المهارات طلباً <bdi dir=\"ltr\">Python<\/bdi> 48%، وبعدها LLMs 26% (+2)، و<strong>Evals 21% (+2)<\/strong>، وAgents 20% (+1)، وMCP 2%. وفيه 141 وظيفة في عيلة «Evals / Data» لوحدها.",
+     "detailHtml": "<strong>المعنى ليك:<\/strong> الـevals هي أقرب حاجة للـtesting جوه شركات الـAI، وطلبها بيزيد شهر ورا شهر. ابدأ بـeval صغير: golden dataset + assertions على output موديل.",
+     "detail": "<strong>المعنى ليك:<\/strong> الـevals هي أقرب حاجة للـtesting جوه شركات الـAI، وطلبها بيزيد شهر ورا شهر. ابدأ بـeval صغير: golden dataset + assertions على output موديل.",
+     "sources": [
+      {
+       "type": "news",
+       "href": "https://aicareeratlas.com/index/2026-12/",
+       "url": "https://aicareeratlas.com/index/2026-12/",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "مهارات الـQA (آخر 30 يوم): الـAPI والـAI طالعين، و<bdi dir=\"ltr\">Playwright<\/bdi> بيعدّي <bdi dir=\"ltr\">Selenium<\/bdi>",
+     "summaryHtml": "<bdi dir=\"ltr\">Findyet<\/bdi> (تحديث 3 ديسمبر، 26,329 إعلان QA): api تاني أكتر مهارة (1,626، +227)، وai (1,307، +206)، و<bdi dir=\"ltr\">Playwright<\/bdi> (1,012، +149) قصاد <bdi dir=\"ltr\">Selenium<\/bdi> (862، −47) و<bdi dir=\"ltr\">Postman<\/bdi> (806، −100)، وllm (+62).",
+     "summary": "<bdi dir=\"ltr\">Findyet<\/bdi> (تحديث 3 ديسمبر، 26,329 إعلان QA): api تاني أكتر مهارة (1,626، +227)، وai (1,307، +206)، و<bdi dir=\"ltr\">Playwright<\/bdi> (1,012، +149) قصاد <bdi dir=\"ltr\">Selenium<\/bdi> (862، −47) و<bdi dir=\"ltr\">Postman<\/bdi> (806، −100)، وllm (+62).",
+     "detailHtml": "ده موقع تجميع واحد ومنهجيته مش منشورة بالتفصيل، فخد الاتجاه مش الرقم. بس الاتجاه نفسه اتكرر في تقرير <bdi dir=\"ltr\">Thunders.ai<\/bdi> اللي غطيناه امبارح. <strong>المعنى ليك:<\/strong> خبرتك في الـAPI testing بـ<bdi dir=\"ltr\">Rest Assured<\/bdi> في المكان الصح، والإضافة الأهم: <bdi dir=\"ltr\">Playwright<\/bdi> + AI.",
+     "detail": "ده موقع تجميع واحد ومنهجيته مش منشورة بالتفصيل، فخد الاتجاه مش الرقم. بس الاتجاه نفسه اتكرر في تقرير <bdi dir=\"ltr\">Thunders.ai<\/bdi> اللي غطيناه امبارح. <strong>المعنى ليك:<\/strong> خبرتك في الـAPI testing بـ<bdi dir=\"ltr\">Rest Assured<\/bdi> في المكان الصح، والإضافة الأهم: <bdi dir=\"ltr\">Playwright<\/bdi> + AI.",
+     "sources": [
+      {
+       "type": "news",
+       "href": "https://findyet.devjoys.com/insights/skills/qa",
+       "url": "https://findyet.devjoys.com/insights/skills/qa",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "OpenAI: الأدوار التقنية بتستخدم الموديلات الأقوى أكتر، والطلب اتضاعف 3.5 مرة",
+     "summaryHtml": "دراسة <bdi dir=\"ltr\">OpenAI Economic Research<\/bdi> (2 ديسمبر): الطلبات الأسبوعية لكل مستخدم business على الـreasoning models الكبيرة زادت 3.5x بين 20 أبريل و22 نوفمبر (قصاد 1.4x للطلبات كلها)، والـengineering والـIT بيستخدموها أكتر من باقي الأقسام.",
+     "summary": "دراسة <bdi dir=\"ltr\">OpenAI Economic Research<\/bdi> (2 ديسمبر): الطلبات الأسبوعية لكل مستخدم business على الـreasoning models الكبيرة زادت 3.5x بين 20 أبريل و22 نوفمبر (قصاد 1.4x للطلبات كلها)، والـengineering والـIT بيستخدموها أكتر من باقي الأقسام.",
+     "detailHtml": "<strong>المعنى ليك:<\/strong> المهام الصعبة (تحليل bugs معقدة، تصميم test strategy) هي اللي الناس بتدفع فيها لموديلات أقوى. اتعلم إمتى تستخدم الموديل الكبير وإمتى الصغير يكفي، ده جزء من الشغل دلوقتي.",
+     "detail": "<strong>المعنى ليك:<\/strong> المهام الصعبة (تحليل bugs معقدة، تصميم test strategy) هي اللي الناس بتدفع فيها لموديلات أقوى. اتعلم إمتى تستخدم الموديل الكبير وإمتى الصغير يكفي، ده جزء من الشغل دلوقتي.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+       "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+       "label": "المصدر: الموقع الرسمي"
+      }
+     ]
+    },
+    {
+     "titleHtml": "مصر: Siemens بتدوّر على QA للـAI في القاهرة، من 0 لـ3 سنين خبرة",
+     "summaryHtml": "إعلان <bdi dir=\"ltr\">EDAi QA Engineer<\/bdi> من <bdi dir=\"ltr\">Siemens<\/bdi> (منشور 1 ديسمبر، hybrid): تصميم test plans لـconversational flows وAPIs، manual وautomation بـ<bdi dir=\"ltr\">Python<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi> أو <bdi dir=\"ltr\">Postman<\/bdi>، ومعرفة بمفاهيم AI/ML. المرتب المنشور 17,700–35,400 دولار في السنة.",
+     "summary": "إعلان <bdi dir=\"ltr\">EDAi QA Engineer<\/bdi> من <bdi dir=\"ltr\">Siemens<\/bdi> (منشور 1 ديسمبر، hybrid): تصميم test plans لـconversational flows وAPIs، manual وautomation بـ<bdi dir=\"ltr\">Python<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi> أو <bdi dir=\"ltr\">Postman<\/bdi>، ومعرفة بمفاهيم AI/ML. المرتب المنشور 17,700–35,400 دولار في السنة.",
+     "detailHtml": "<strong>المعنى ليك:<\/strong> المطلوب هنا قريب جداً من خبرتك (API + <bdi dir=\"ltr\">Selenium<\/bdi>)، والفرق الوحيد هو «اختبار AI». ده دليل إن الطلب المحلي على «QA للـAI» موجود حتى في الـentry level.",
+     "detail": "<strong>المعنى ليك:<\/strong> المطلوب هنا قريب جداً من خبرتك (API + <bdi dir=\"ltr\">Selenium<\/bdi>)، والفرق الوحيد هو «اختبار AI». ده دليل إن الطلب المحلي على «QA للـAI» موجود حتى في الـentry level.",
+     "sources": [
+      {
+       "type": "news",
+       "href": "https://bosla-jobs.com/job/edai-qa-engineer-c61c9284-20fc-40fd-b4b5-4f6c7d700c26",
+       "url": "https://bosla-jobs.com/job/edai-qa-engineer-c61c9284-20fc-40fd-b4b5-4f6c7d700c26",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "من الممارسين: «لما الكود بيتولد أسرع ما تقدر تراجعه، الـbottleneck بيبقى إثبات إنه شغّال»",
+     "summaryHtml": "البوست بتاع الـdigital twins (1200+ bookmark) بيلخّص الاتجاه: الفرق اللي بتسيب الـagents تكتب الكود بتستثمر في بنية التحقق (e2e + mocks للخدمات + artifacts). ده شغل testing بالأساس.",
+     "summary": "البوست بتاع الـdigital twins (1200+ bookmark) بيلخّص الاتجاه: الفرق اللي بتسيب الـagents تكتب الكود بتستثمر في بنية التحقق (e2e + mocks للخدمات + artifacts). ده شغل testing بالأساس.",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "Voxyz_ai",
+     "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
+     "engagement": {
+      "likes": 629,
+      "reposts": 29,
+      "replies": 66,
+      "bookmarks": 1214
+     }
+    }
+   ]
+  },
+  {
+   "id": "tester",
+   "label": "مفيد لشغلك",
+   "kind": "official",
+   "items": [
+    {
+     "titleHtml": "اعمل «digital twin» لخدمة خارجية واحدة في suite الـ<bdi dir=\"ltr\">Rest Assured<\/bdi>",
+     "summaryHtml": "اختار API خارجي الأبلكيشن بيكلّمه (payment أو email)، واعمله mock بـ<bdi dir=\"ltr\">WireMock<\/bdi> أو server صغير، وخلّي الـbase URL يتغيّر بالـconfig وقت التست. بعدها اطلب من الـagent يكتب e2e يعدّي على السيناريوهات الحلوة والوحشة (timeout، 500، body ناقص).",
+     "summary": "اختار API خارجي الأبلكيشن بيكلّمه (payment أو email)، واعمله mock بـ<bdi dir=\"ltr\">WireMock<\/bdi> أو server صغير، وخلّي الـbase URL يتغيّر بالـconfig وقت التست. بعدها اطلب من الـagent يكتب e2e يعدّي على السيناريوهات الحلوة والوحشة (timeout، 500، body ناقص).",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "label": "المصدر: X"
+      }
+     ]
+    },
+    {
+     "titleHtml": "خلّي كل تست <bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">Appium<\/bdi> يطلّع artifact",
+     "summaryHtml": "في آخر كل e2e احفظ screenshot وآخر response وlog في فولدر باسم التست. لما الـagent (أو زميلك) يراجع الفشل، بيبقى قدامه دليل بدل «التست وقع».",
+     "summary": "في آخر كل e2e احفظ screenshot وآخر response وlog في فولدر باسم التست. لما الـagent (أو زميلك) يراجع الفشل، بيبقى قدامه دليل بدل «التست وقع».",
+     "sources": [
+      {
+       "type": "x",
+       "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "label": "المصدر: X"
+      }
+     ]
+    },
+    {
+     "titleHtml": "اعمل أول eval صغير ليك: 10 أسئلة + assertions",
+     "summaryHtml": "خد feature فيها LLM (chatbot أو summarization) واكتب 10 inputs بالـoutputs المقبولة، وassertions على حاجات واضحة (فيه رقم معيّن؟ مفيش PII؟ الرد بالعربي؟). ده نفس اللي إعلانات زي Siemens بتطلبه، ونفس الـ«Evals» اللي طلبها بيزيد.",
+     "summary": "خد feature فيها LLM (chatbot أو summarization) واكتب 10 inputs بالـoutputs المقبولة، وassertions على حاجات واضحة (فيه رقم معيّن؟ مفيش PII؟ الرد بالعربي؟). ده نفس اللي إعلانات زي Siemens بتطلبه، ونفس الـ«Evals» اللي طلبها بيزيد.",
+     "sources": [
+      {
+       "type": "news",
+       "href": "https://aicareeratlas.com/index/2026-12/",
+       "url": "https://aicareeratlas.com/index/2026-12/",
+       "label": "المصدر: خبر"
+      },
+      {
+       "type": "news",
+       "href": "https://bosla-jobs.com/job/edai-qa-engineer-c61c9284-20fc-40fd-b4b5-4f6c7d700c26",
+       "url": "https://bosla-jobs.com/job/edai-qa-engineer-c61c9284-20fc-40fd-b4b5-4f6c7d700c26",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "جرّب <bdi dir=\"ltr\">Hearth<\/bdi> local عشان تشغّل <bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Appium<\/bdi> من URL واحد",
+     "summaryHtml": "لو عندك <bdi dir=\"ltr\">Docker<\/bdi>: <code>hearth up local<\/code> بيعمل kind cluster ويطلعلك URL وAPI key. وجّه تست <bdi dir=\"ltr\">Selenium<\/bdi> واحد وتست <bdi dir=\"ltr\">Appium<\/bdi> واحد عليه وشوف الـvideo بتاع الـsession. اقفل الـtelemetry بـ<code>--no-telemetry<\/code>.",
+     "summary": "لو عندك <bdi dir=\"ltr\">Docker<\/bdi>: <code>hearth up local<\/code> بيعمل kind cluster ويطلعلك URL وAPI key. وجّه تست <bdi dir=\"ltr\">Selenium<\/bdi> واحد وتست <bdi dir=\"ltr\">Appium<\/bdi> واحد عليه وشوف الـvideo بتاع الـsession. اقفل الـtelemetry بـ<code>--no-telemetry<\/code>.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/test-zeus-ai/testzeus-hearth",
+       "url": "https://github.com/test-zeus-ai/testzeus-hearth",
+       "label": "المصدر: GitHub"
+      }
+     ]
+    },
+    {
+     "titleHtml": "حدّث <bdi dir=\"ltr\">Claude Code<\/bdi> وحط skills التستات في <code>.claude/skills<\/code>",
+     "summaryHtml": "من 2.1.335 الـcloud sessions بقت بتحمّل الـskills اللي في الـrepo. لو عندك قواعد كتابة تستات <bdi dir=\"ltr\">Rest Assured<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، حطها هناك كـskill وكده هتشتغل محلياً وفي الـcloud بنفس الطريقة.",
+     "summary": "من 2.1.335 الـcloud sessions بقت بتحمّل الـskills اللي في الـrepo. لو عندك قواعد كتابة تستات <bdi dir=\"ltr\">Rest Assured<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، حطها هناك كـskill وكده هتشتغل محلياً وفي الـcloud بنفس الطريقة.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+       "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+       "label": "المصدر: الموقع الرسمي"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <script>
+(function () {
+  "use strict";
+
+  var app = document.getElementById("app");
+  var raw = document.getElementById("report-data");
+  var root = document.documentElement;
+  var data;
+  try {
+    data = JSON.parse(raw.textContent);
+  } catch (err) {
+    app.innerHTML = '<p class="err">تعذر قراءة بيانات التقرير.</p>';
+    return;
+  }
+
+  var THEME_KEY = "ai-news-theme";
+  var THEMES = ["system", "light", "dark"];
+  var THEME_LABEL = { system: "تلقائي", light: "فاتح", dark: "داكن" };
+  var THEME_NEXT = { system: "الفاتح", light: "الداكن", dark: "التلقائي" };
+
+  function getTheme() {
+    var t = null;
+    try { t = localStorage.getItem(THEME_KEY); } catch (e) {}
+    return THEMES.indexOf(t) >= 0 ? t : "system";
+  }
+
+  function applyTheme(t) {
+    if (t === "system") root.removeAttribute("data-theme");
+    else root.setAttribute("data-theme", t);
+    try { localStorage.setItem(THEME_KEY, t); } catch (e) {}
+  }
+
+  function esc(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function fmt(n) {
+    return Number(n).toLocaleString("en-US");
+  }
+
+  function badges(sources) {
+    if (!sources || !sources.length) return "";
+    return (
+      '<div class="badges">' +
+      sources
+        .map(function (s) {
+          return (
+            '<a class="badge badge-' +
+            esc(s.type) +
+            '" href="' +
+            esc(s.url || s.href || "#") +
+            '" target="_blank" rel="noopener noreferrer">' +
+            esc(/^المصدر:/.test(String(s.label)) ? s.label : 'المصدر: ' + s.label) +
+            "</a>"
+          );
+        })
+        .join("") +
+      "</div>"
+    );
+  }
+
+  function engagement(e) {
+    if (!e) return "";
+    var parts = [];
+    if (e.likes) parts.push(fmt(e.likes) + " إعجاب");
+    if (e.reposts) parts.push(fmt(e.reposts) + " إعادة نشر");
+    if (e.replies) parts.push(fmt(e.replies) + " رد");
+    if (e.bookmarks) parts.push(fmt(e.bookmarks) + " حفظ");
+    if (!parts.length) return "";
+    return '<div class="meta">' + parts.join("، ") + "</div>";
+  }
+
+  function stars(item) {
+    if (item.stars == null) return "";
+    var t = fmt(item.stars) + " نجمة";
+    if (item.starsToday != null) t += "، +" + fmt(item.starsToday) + " اليوم";
+    return '<div class="meta">' + t + "</div>";
+  }
+
+  function moreBtn(id, open) {
+    return (
+      '<button class="more" type="button" data-toggle="' +
+      esc(id) +
+      '" aria-expanded="' +
+      (open ? "true" : "false") +
+      '">' +
+      (open ? "أقل" : "المزيد") +
+      "</button>"
+    );
+  }
+
+  var openSet = {};
+
+  function itemBlock(item, kind, prefix, i) {
+    var id = prefix + "-" + i;
+    var hasDetail = !!(item.detail && String(item.detail).trim());
+    var open = !!openSet[id];
+    var handle = item.handle
+      ? '<a class="handle" href="' +
+        esc(item.postUrl || item.sources && item.sources[0] && item.sources[0].url || "#") +
+        '" target="_blank" rel="noopener noreferrer">@' +
+        esc(item.handle) +
+        "</a>"
+      : "";
+    var title = item.titleHtml || esc(item.title || "");
+    return (
+      '<article class="item kind-' +
+      esc(kind || "official") +
+      (open ? " is-open" : "") +
+      '" id="' +
+      esc(id) +
+      '">' +
+      (handle ? '<div class="meta">' + handle + "</div>" : "") +
+      '<h3 class="item-title">' +
+      title +
+      "</h3>" +
+      (item.summary ? '<p class="summary">' + item.summary + "</p>" : "") +
+      engagement(item.engagement) +
+      stars(item) +
+      badges(item.sources) +
+      (hasDetail
+        ? '<div class="detail"><div class="detail-inner">' +
+          item.detail +
+          "</div></div>" +
+          moreBtn(id, open)
+        : "") +
+      "</article>"
+    );
+  }
+
+  function currentTheme() {
+    return getTheme();
+  }
+
+  function themeIcon(t) {
+    if (t === "dark") {
+      return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.3A8.5 8.5 0 1 1 9.7 3 7 7 0 0 0 21 14.3z"/></svg>';
+    }
+    if (t === "light") {
+      return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M5 12H3M21 12h-2M6.2 6.2 7.6 7.6M16.4 16.4l1.4 1.4M17.8 6.2 16.4 7.6M7.6 16.4 6.2 17.8"/></svg>';
+    }
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg>';
+  }
+
+  var tabs = data.tabs || [];
+  var tabIds = tabs.map(function (t) { return t.id; });
+
+  function tabFromHash() {
+    var id = (location.hash || "").replace(/^#/, "");
+    return tabIds.indexOf(id) >= 0 ? id : (tabIds[0] || "");
+  }
+
+  function render(activeId, opts) {
+    opts = opts || {};
+    var theme = currentTheme();
+    var highlights = data.highlights || [];
+    var html = "";
+    html += '<div class="shell">';
+    html += '<header class="hero">';
+    html += '<div class="hero-copy"><h1>' + (data.titleHtml || esc(data.title || "")) + "</h1>";
+    html += '<p class="date">' + esc(data.date || "") + "</p></div>";
+    html += '<div class="hero-meta">';
+    html += '<div class="stamp" aria-hidden="true"><span class="day">' + esc(data.day || "") + '</span><span class="mon">' + esc(data.monthShort || "") + "</span></div>";
+    html +=
+      '<button class="icon-btn" type="button" id="theme-btn" aria-label="المظهر الحالي: ' +
+      THEME_LABEL[theme] +
+      ". اضغط للتبديل إلى " +
+      THEME_NEXT[theme] +
+      '">' +
+      themeIcon(theme) +
+      "</button>";
+    html += "</div>";
+    html += (data.introHtml ? '<p class="intro">' + data.introHtml + "</p>" : "") + "</header>";
+
+    html += '<section aria-labelledby="must-look">';
+    html += '<h2 class="kicker" id="must-look">' + esc(data.highlightsTitle || "لازم تبص عليها") + "</h2>";
+    html += '<div class="highlights">';
+    highlights.forEach(function (h, i) {
+      var id = "hl-" + i;
+      var open = !!openSet[id];
+      var hasDetail = !!(h.detail && String(h.detail).trim());
+      html +=
+        '<article class="hl' +
+        (open ? " is-open" : "") +
+        (opts.enterHighlights ? " is-entering" : "") +
+        '" id="' +
+        id +
+        '">';
+      html += '<span class="rank" aria-hidden="true">' + (i + 1) + "</span>";
+      html += "<h3>" + (h.titleHtml || esc(h.title || "")) + "</h3>";
+      if (h.summary) html += '<p class="summary">' + h.summary + "</p>";
+      html += badges(h.sources);
+      if (hasDetail) {
+        html += '<div class="detail"><div class="detail-inner">' + h.detail + "</div></div>";
+        html += moreBtn(id, open);
+      }
+      html += "</article>";
+    });
+    html += "</div></section>";
+
+    html += '<div class="board">';
+    html += '<div class="tabs-wrap" id="sections">';
+    html += '<div class="tabs" role="tablist" aria-label="أقسام التقرير">';
+    tabs.forEach(function (tab) {
+      var selected = tab.id === activeId;
+      var count = tab.count;
+      if (count == null) {
+        count = tab.items ? tab.items.length : 0;
+        if (tab.subsections) {
+          count += tab.subsections.reduce(function (n, s) { return n + (s.items ? s.items.length : 0); }, 0);
+        }
+      }
+      html +=
+        '<button class="tab" role="tab" type="button" id="tab-' +
+        esc(tab.id) +
+        '" aria-controls="panel-' +
+        esc(tab.id) +
+        '" aria-selected="' +
+        (selected ? "true" : "false") +
+        '" tabindex="' +
+        (selected ? "0" : "-1") +
+        '" data-tab="' +
+        esc(tab.id) +
+        '">' +
+        esc(tab.label) +
+        '<span class="count">' +
+        fmt(count) +
+        "</span></button>";
+    });
+    html += "</div></div>";
+
+    html += '<div class="panels">';
+    tabs.forEach(function (tab) {
+      var selected = tab.id === activeId;
+      html +=
+        '<section class="panel' +
+        (selected && opts.enterPanel ? " is-entering" : "") +
+        '" role="tabpanel" id="panel-' +
+        esc(tab.id) +
+        '" aria-labelledby="tab-' +
+        esc(tab.id) +
+        '"' +
+        (selected ? "" : " hidden") +
+        ">";
+      if (tab.noteHtml) html += '<p class="panel-note">' + tab.noteHtml + "</p>";
+      if (tab.subsections) {
+        tab.subsections.forEach(function (sub, si) {
+          html += '<h3 class="subhead">' + esc(sub.label) + "</h3>";
+          html += '<div class="list">';
+          (sub.items || []).forEach(function (item, ii) {
+            html += itemBlock(item, tab.kind || tab.id, tab.id + "-" + si, ii);
+          });
+          html += "</div>";
+        });
+      } else {
+        html += '<div class="list">';
+        (tab.items || []).forEach(function (item, ii) {
+          html += itemBlock(item, tab.kind || tab.id, tab.id, ii);
+        });
+        html += "</div>";
+      }
+      html += "</section>";
+    });
+    html += "</div>";
+    html += "</div>";
+    html += "</div>";
+    app.innerHTML = html;
+    bind(activeId);
+    revealActiveTab(activeId);
+  }
+
+  function revealActiveTab(id) {
+    var tab = document.getElementById("tab-" + id);
+    var list = tab && tab.closest ? tab.closest(".tabs") : null;
+    if (!tab || !list) return;
+    var tabRect = tab.getBoundingClientRect();
+    var listRect = list.getBoundingClientRect();
+    if (tabRect.left >= listRect.left - 1 && tabRect.right <= listRect.right + 1) return;
+    var delta = (tabRect.left + tabRect.right) / 2 - (listRect.left + listRect.right) / 2;
+    list.scrollLeft += delta;
+  }
+
+  function setTab(id, push) {
+    if (tabIds.indexOf(id) < 0) return;
+    if (push !== false) {
+      if (location.hash.replace(/^#/, "") !== id) {
+        history.replaceState(null, "", "#" + id);
+      }
+    }
+    render(id, { enterPanel: true });
+    var panel = document.getElementById("panel-" + id);
+    var tab = document.getElementById("tab-" + id);
+    if (tab) tab.focus();
+  }
+
+  function bind(activeId) {
+    var themeBtn = document.getElementById("theme-btn");
+    if (themeBtn) {
+      themeBtn.addEventListener("click", function () {
+        var cur = getTheme();
+        var next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
+        applyTheme(next);
+        render(tabFromHash());
+        var btn = document.getElementById("theme-btn");
+        if (btn) btn.focus();
+      });
+    }
+
+    app.querySelectorAll("[data-toggle]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-toggle");
+        openSet[id] = !openSet[id];
+        render(tabFromHash());
+        var again = app.querySelector('[data-toggle="' + id + '"]');
+        if (again) again.focus();
+      });
+    });
+
+    var tabButtons = Array.prototype.slice.call(app.querySelectorAll('[role="tab"]'));
+    tabButtons.forEach(function (btn, index) {
+      btn.addEventListener("click", function () {
+        setTab(btn.getAttribute("data-tab"));
+      });
+      btn.addEventListener("keydown", function (ev) {
+        var next = index;
+        if (ev.key === "ArrowLeft") next = (index + 1) % tabButtons.length;
+        else if (ev.key === "ArrowRight") next = (index - 1 + tabButtons.length) % tabButtons.length;
+        else if (ev.key === "Home") next = 0;
+        else if (ev.key === "End") next = tabButtons.length - 1;
+        else return;
+        ev.preventDefault();
+        setTab(tabButtons[next].getAttribute("data-tab"));
+      });
+    });
+  }
+
+  applyTheme(getTheme());
+  var start = tabFromHash();
+  if (location.hash.replace(/^#/, "") !== start && start) {
+    history.replaceState(null, "", "#" + start);
+  }
+  render(start, { enterHighlights: true });
+
+  window.addEventListener("hashchange", function () {
+    render(tabFromHash(), { enterPanel: true });
+  });
+})();
+  </script>
+</body>
+</html>
