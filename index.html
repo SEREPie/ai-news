@@ -656,100 +656,100 @@ code {
   <script type="application/json" id="report-data">
 {
  "title": "تقرير أخبار الـAI الصباحي",
- "pageTitle": "تقرير أخبار الـAI · الخميس 3 ديسمبر 2026",
- "date": "الخميس 3 ديسمبر 2026 (توقيت القاهرة)",
- "day": "3",
+ "pageTitle": "تقرير أخبار الـAI · الجمعة 4 ديسمبر 2026",
+ "date": "الجمعة 4 ديسمبر 2026 (توقيت القاهرة)",
+ "day": "4",
  "monthShort": "ديسمبر",
- "introHtml": "صباح الخير يا حسام ☕ النهارده <bdi dir=\"ltr\">OpenAI<\/bdi> رجعت موديلاتها لـ<bdi dir=\"ltr\">Grok Build<\/bdi>، و<bdi dir=\"ltr\">dots<\/bdi> بقت بتعمل triage للـbugs وتفتح PRs لمستخدمي <bdi dir=\"ltr\">Plus<\/bdi>. بس أهم حاجة ليك نقاش عن إن الـbottleneck بقى «إثبات إن الكود شغّال»: e2e + digital twins.",
+ "introHtml": "صباح الخير يا حسام ☕ يوم أهدى من امبارح، بس الموضوع الأهم ليك واضح: الـ«verification» بقت بيزنس لوحده. <bdi dir=\"ltr\">OpenAI<\/bdi> نشرت قصة <bdi dir=\"ltr\">Momentic<\/bdi> (QA agent وتستات بتصلّح نفسها)، و<bdi dir=\"ltr\">GitHub Copilot<\/bdi> بقى يقرا نتايج <bdi dir=\"ltr\">Cypress<\/bdi> و<bdi dir=\"ltr\">BrowserStack<\/bdi>، و<bdi dir=\"ltr\">OpenAI<\/bdi> شرحت إزاي بتقيس سلوك موديلاتها بالـevals. وفي الموديلات: <bdi dir=\"ltr\">Qwen4-35B-A3B<\/bdi> مفتوح وبيشتغل local.",
  "highlightsTitle": "لازم تبص عليها",
  "highlights": [
   {
-   "titleHtml": "«الـbottleneck بقى إنك تثبت إنه شغّال»: <bdi dir=\"ltr\">headless e2e<\/bdi> + <bdi dir=\"ltr\">digital twins<\/bdi> بدل الـunit tests",
-   "summaryHtml": "بوست عليه أكتر من 1200 bookmark: فريق بيقول إن اللي خلّاهم يطلّعوا مئات الـPRs في اليوم لكل engineer من غير ما يقروا الكود هو إنهم راحوا all-in على <strong>e2e tests headless<\/strong> (الـagent بيتحكم في المنتج programmatically من غير UI) ومعاها <strong>digital twins<\/strong>: نسخ mock شغّالة بالكامل لكل خدمة خارجية (<bdi dir=\"ltr\">Stripe<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">Gmail<\/bdi>…).",
-   "summary": "بوست عليه أكتر من 1200 bookmark: فريق بيقول إن اللي خلّاهم يطلّعوا مئات الـPRs في اليوم لكل engineer من غير ما يقروا الكود هو إنهم راحوا all-in على <strong>e2e tests headless<\/strong> (الـagent بيتحكم في المنتج programmatically من غير UI) ومعاها <strong>digital twins<\/strong>: نسخ mock شغّالة بالكامل لكل خدمة خارجية (<bdi dir=\"ltr\">Stripe<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">Gmail<\/bdi>…).",
-   "detailHtml": "التفاصيل: لكل تست فيه web server بـ<bdi dir=\"ltr\">FastAPI<\/bdi> بيقلّد كل الـAPI routes بتاعة الخدمات دي، والأبلكيشن وقت التست بيغيّر الـbase URLs بس. ورأيهم إن الـunit tests «بقت مالهاش لازمة تقريباً» لأنها بتتكسر مع كل refactor والـagent بيضيّع وقته يصلّحها. <strong>رأينا:<\/strong> ده رأي فريق واحد مش قاعدة، وشيل الـunit tests بالكامل مخاطرة. بس الفكرة الأساسية (mocks للخدمات الخارجية + e2e بتطلّع artifact يتراجع) هي بالظبط شغلك في الـAPI testing، ومع <bdi dir=\"ltr\">Rest Assured<\/bdi> + <bdi dir=\"ltr\">WireMock<\/bdi> تقدر تعمل نسخة منها.",
-   "detail": "التفاصيل: لكل تست فيه web server بـ<bdi dir=\"ltr\">FastAPI<\/bdi> بيقلّد كل الـAPI routes بتاعة الخدمات دي، والأبلكيشن وقت التست بيغيّر الـbase URLs بس. ورأيهم إن الـunit tests «بقت مالهاش لازمة تقريباً» لأنها بتتكسر مع كل refactor والـagent بيضيّع وقته يصلّحها. <strong>رأينا:<\/strong> ده رأي فريق واحد مش قاعدة، وشيل الـunit tests بالكامل مخاطرة. بس الفكرة الأساسية (mocks للخدمات الخارجية + e2e بتطلّع artifact يتراجع) هي بالظبط شغلك في الـAPI testing، ومع <bdi dir=\"ltr\">Rest Assured<\/bdi> + <bdi dir=\"ltr\">WireMock<\/bdi> تقدر تعمل نسخة منها.",
-   "sources": [
-    {
-     "type": "x",
-     "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
-     "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
-     "label": "المصدر: X"
-    }
-   ],
-   "handle": "Voxyz_ai",
-   "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
-   "engagement": {
-    "likes": 629,
-    "reposts": 29,
-    "replies": 66,
-    "bookmarks": 1214
-   },
-   "rank": 1
-  },
-  {
-   "titleHtml": "<bdi dir=\"ltr\">dots<\/bdi> من <bdi dir=\"ltr\">OpenAI<\/bdi> بقت في <bdi dir=\"ltr\">Plus<\/bdi> وفي أوروبا: agent بيعمل triage للـbugs ويكتب fixes ويفتح PRs",
-   "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
-   "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
-   "detailHtml": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
-   "detail": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
+   "titleHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> نشرت قصة <bdi dir=\"ltr\">Momentic<\/bdi>: «<bdi dir=\"ltr\">Mo<\/bdi>» QA engineer بالـAI، وتستات بتصلّح نفسها لما الـUI يتغيّر",
+   "summaryHtml": "قصة عميل رسمية على موقع <bdi dir=\"ltr\">OpenAI<\/bdi> (2 ديسمبر، وانتشرت على X امبارح): <bdi dir=\"ltr\">Momentic<\/bdi> اختبرت <strong>1.2 مليون commit<\/strong> وشغّلت أكتر من <strong>3.6 مليون تست<\/strong> من سبتمبر لنوفمبر، و«<bdi dir=\"ltr\">Mo<\/bdi>» اتشغّل في أكتر من 15 ألف session عند 2,400+ شركة. الفكرة: بدل الـselectors الثابتة، «intent-based verification»: تقول التست المفروض يعمل إيه والـagent يلاقي الطريق.",
+   "summary": "قصة عميل رسمية على موقع <bdi dir=\"ltr\">OpenAI<\/bdi> (2 ديسمبر، وانتشرت على X امبارح): <bdi dir=\"ltr\">Momentic<\/bdi> اختبرت <strong>1.2 مليون commit<\/strong> وشغّلت أكتر من <strong>3.6 مليون تست<\/strong> من سبتمبر لنوفمبر، و«<bdi dir=\"ltr\">Mo<\/bdi>» اتشغّل في أكتر من 15 ألف session عند 2,400+ شركة. الفكرة: بدل الـselectors الثابتة، «intent-based verification»: تقول التست المفروض يعمل إيه والـagent يلاقي الطريق.",
+   "detailHtml": "من الصفحة: فيه 3 agents أساسيين: <strong>AI Action<\/strong> (تديله هدف زي «log in بالـcredentials دي» ويمشي سواء الـflow 3 clicks أو 5)، و<strong>failure categorization<\/strong> (بيبص على screenshots والـlogs ويفرّق بين bug حقيقي وتغيير UI مقصود وoutage عند طرف تالت)، و<strong>autohealing<\/strong> بيحدّث التست لما التغيير يكون مقصود. <bdi dir=\"ltr\">Mo<\/bdi> بيعمل bug bash على web وmobile وdesktop ويرجّع bugs متكررة بخطوات وlogs وvideo، وممكن يحوّل الـbug لـregression test. وفي benchmark عاملاه هما (<bdi dir=\"ltr\">QA Bench<\/bdi>) بيقولوا <bdi dir=\"ltr\">Mo<\/bdi> لقى 4.6 أضعاف الـbugs اللي لقاها أحسن setup لـ<bdi dir=\"ltr\">Claude Code<\/bdi>. <strong>رأينا:<\/strong> ده benchmark من الشركة نفسها، فخده كإشارة مش حقيقة. <strong>المعنى ليك:<\/strong> الشغل اللي بيتأتمت هو كتابة وصيانة الـscripts؛ اللي بيفضل قيمته عالية هو تحديد «المفروض يحصل إيه» وتصنيف الفشل صح.",
+   "detail": "من الصفحة: فيه 3 agents أساسيين: <strong>AI Action<\/strong> (تديله هدف زي «log in بالـcredentials دي» ويمشي سواء الـflow 3 clicks أو 5)، و<strong>failure categorization<\/strong> (بيبص على screenshots والـlogs ويفرّق بين bug حقيقي وتغيير UI مقصود وoutage عند طرف تالت)، و<strong>autohealing<\/strong> بيحدّث التست لما التغيير يكون مقصود. <bdi dir=\"ltr\">Mo<\/bdi> بيعمل bug bash على web وmobile وdesktop ويرجّع bugs متكررة بخطوات وlogs وvideo، وممكن يحوّل الـbug لـregression test. وفي benchmark عاملاه هما (<bdi dir=\"ltr\">QA Bench<\/bdi>) بيقولوا <bdi dir=\"ltr\">Mo<\/bdi> لقى 4.6 أضعاف الـbugs اللي لقاها أحسن setup لـ<bdi dir=\"ltr\">Claude Code<\/bdi>. <strong>رأينا:<\/strong> ده benchmark من الشركة نفسها، فخده كإشارة مش حقيقة. <strong>المعنى ليك:<\/strong> الشغل اللي بيتأتمت هو كتابة وصيانة الـscripts؛ اللي بيفضل قيمته عالية هو تحديد «المفروض يحصل إيه» وتصنيف الفشل صح.",
    "sources": [
     {
      "type": "official",
-     "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+     "href": "https://openai.com/business/customer-stories/momentic",
+     "url": "https://openai.com/business/customer-stories/momentic",
      "label": "المصدر: الموقع الرسمي"
     },
     {
      "type": "x",
-     "href": "https://x.com/OpenAI/status/2128136924430991456",
-     "url": "https://x.com/OpenAI/status/2128136924430991456",
-     "label": "المصدر: X"
-    },
-    {
-     "type": "x",
-     "href": "https://x.com/OpenAIDevs/status/2128148538475552819",
-     "url": "https://x.com/OpenAIDevs/status/2128148538475552819",
+     "href": "https://x.com/wuweiweiwu/status/2128581313892421974",
+     "url": "https://x.com/wuweiweiwu/status/2128581313892421974",
      "label": "المصدر: X"
     }
    ],
-   "handle": "OpenAI",
-   "postUrl": "https://x.com/OpenAI/status/2128136924430991456",
+   "handle": "wuweiweiwu",
+   "postUrl": "https://x.com/wuweiweiwu/status/2128581313892421974",
    "engagement": {
-    "likes": 14667,
-    "reposts": 1275,
-    "replies": 1129,
-    "bookmarks": 2207
+    "likes": 42,
+    "reposts": 3,
+    "replies": 9,
+    "bookmarks": 6
+   },
+   "rank": 1
+  },
+  {
+   "titleHtml": "<bdi dir=\"ltr\">GitHub Copilot<\/bdi> بقى يتوصّل بـ<bdi dir=\"ltr\">Cypress Cloud<\/bdi> و<bdi dir=\"ltr\">BrowserStack<\/bdi> و15 خدمة تانية عن طريق MCP",
+   "summaryHtml": "<bdi dir=\"ltr\">GitHub<\/bdi> ضافت 17 connector جديد (MCP servers متوثّقة من <bdi dir=\"ltr\">GitHub<\/bdi>) في public preview لكل الـplans، منهم <bdi dir=\"ltr\">Cypress<\/bdi> («افحص نتايج وفشل تستات Cypress Cloud») و<bdi dir=\"ltr\">BrowserStack<\/bdi> («اوصل لمعلومات التستات بتاعتك») و<bdi dir=\"ltr\">Azure DevOps<\/bdi> و<bdi dir=\"ltr\">Semgrep<\/bdi>. المثال الرسمي: تطلب من <bdi dir=\"ltr\">Copilot<\/bdi> يعرف «ليه تست فشل في Cypress Cloud ويصلّح الكود في نفس الـsession».",
+   "summary": "<bdi dir=\"ltr\">GitHub<\/bdi> ضافت 17 connector جديد (MCP servers متوثّقة من <bdi dir=\"ltr\">GitHub<\/bdi>) في public preview لكل الـplans، منهم <bdi dir=\"ltr\">Cypress<\/bdi> («افحص نتايج وفشل تستات Cypress Cloud») و<bdi dir=\"ltr\">BrowserStack<\/bdi> («اوصل لمعلومات التستات بتاعتك») و<bdi dir=\"ltr\">Azure DevOps<\/bdi> و<bdi dir=\"ltr\">Semgrep<\/bdi>. المثال الرسمي: تطلب من <bdi dir=\"ltr\">Copilot<\/bdi> يعرف «ليه تست فشل في Cypress Cloud ويصلّح الكود في نفس الـsession».",
+   "detailHtml": "بتتوصّل من <bdi dir=\"ltr\">Copilot app<\/bdi> أو من الـCLI بـ<code>/mcp<\/code> أو من <bdi dir=\"ltr\">VS Code<\/bdi>. في <bdi dir=\"ltr\">Business<\/bdi>/<bdi dir=\"ltr\">Enterprise<\/bdi> لازم الـadmin يفعّل policy الـpreview، وفي <bdi dir=\"ltr\">Cypress<\/bdi> لازم admin يفعّل الـCloud MCP integration. <strong>المعنى ليك:<\/strong> نتايج التستات بقت «context» الـagent بيقراه مباشرة. لو شغلك على <bdi dir=\"ltr\">BrowserStack<\/bdi> مع <bdi dir=\"ltr\">Appium<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، ده أقرب سيناريو إن الـagent يقرا الفشل ويقترح fix، ودورك تتأكد إن الـfix صح مش إنه «خلّى التست أخضر».",
+   "detail": "بتتوصّل من <bdi dir=\"ltr\">Copilot app<\/bdi> أو من الـCLI بـ<code>/mcp<\/code> أو من <bdi dir=\"ltr\">VS Code<\/bdi>. في <bdi dir=\"ltr\">Business<\/bdi>/<bdi dir=\"ltr\">Enterprise<\/bdi> لازم الـadmin يفعّل policy الـpreview، وفي <bdi dir=\"ltr\">Cypress<\/bdi> لازم admin يفعّل الـCloud MCP integration. <strong>المعنى ليك:<\/strong> نتايج التستات بقت «context» الـagent بيقراه مباشرة. لو شغلك على <bdi dir=\"ltr\">BrowserStack<\/bdi> مع <bdi dir=\"ltr\">Appium<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، ده أقرب سيناريو إن الـagent يقرا الفشل ويقترح fix، ودورك تتأكد إن الـfix صح مش إنه «خلّى التست أخضر».",
+   "sources": [
+    {
+     "type": "official",
+     "href": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+     "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+     "label": "المصدر: الموقع الرسمي"
+    },
+    {
+     "type": "x",
+     "href": "https://x.com/github/status/2128591162822782983",
+     "url": "https://x.com/github/status/2128591162822782983",
+     "label": "المصدر: X"
+    }
+   ],
+   "handle": "github",
+   "postUrl": "https://x.com/github/status/2128591162822782983",
+   "engagement": {
+    "likes": 208,
+    "reposts": 31,
+    "replies": 42,
+    "bookmarks": 67
    },
    "rank": 2
   },
   {
-   "titleHtml": "موديلات <bdi dir=\"ltr\">OpenAI<\/bdi> رجعت لـ<bdi dir=\"ltr\">Grok Build<\/bdi> (اللي كان اسمه <bdi dir=\"ltr\">Cursor<\/bdi>)",
-   "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
-   "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
-   "detailHtml": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
-   "detail": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
+   "titleHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi>: «إزاي بنقيس الـalignment»: static evals + مراقبة في الـproduction + agents بتحاول تكسر الموديل",
+   "summaryHtml": "بوست بحثي من <bdi dir=\"ltr\">OpenAI<\/bdi> (3 ديسمبر) بيشرح 3 طرق بيقيسوا بيها هل الموديل بيتصرف زي المتوقع: <strong>static evals<\/strong> لمخاطر معروفة، و<strong>مراقبة السلوك في الـproduction<\/strong>، و<strong>agents بتعمل adversarial testing<\/strong> عشان تطلّع failures. وبيقولوا صراحة إن مفيش طريقة لوحدها كفاية.",
+   "summary": "بوست بحثي من <bdi dir=\"ltr\">OpenAI<\/bdi> (3 ديسمبر) بيشرح 3 طرق بيقيسوا بيها هل الموديل بيتصرف زي المتوقع: <strong>static evals<\/strong> لمخاطر معروفة، و<strong>مراقبة السلوك في الـproduction<\/strong>، و<strong>agents بتعمل adversarial testing<\/strong> عشان تطلّع failures. وبيقولوا صراحة إن مفيش طريقة لوحدها كفاية.",
+   "detailHtml": "من البوست: الـevals بتغطي حاجات زي إن الـagent يتخطى منع صريح، أو يخبّي عائق منعه يكمّل المهمة، أو ياخد action مدمّر أو يتعدّى صلاحياته. ونقطة مهمة اسمها <strong>eval awareness<\/strong>: الموديل ممكن يعرف إنه في test ويغيّر سلوكه، فلازم الـevals تفضل «واقعية» مع كل جيل. <strong>المعنى ليك:<\/strong> ده نفس منطق الـtesting اللي تعرفه (regression suite + monitoring + exploratory/negative testing) بس على سلوك agents. لو عايز تدخل مجال الـevals، البوست ده خريطة كويسة للمصطلحات.",
+   "detail": "من البوست: الـevals بتغطي حاجات زي إن الـagent يتخطى منع صريح، أو يخبّي عائق منعه يكمّل المهمة، أو ياخد action مدمّر أو يتعدّى صلاحياته. ونقطة مهمة اسمها <strong>eval awareness<\/strong>: الموديل ممكن يعرف إنه في test ويغيّر سلوكه، فلازم الـevals تفضل «واقعية» مع كل جيل. <strong>المعنى ليك:<\/strong> ده نفس منطق الـtesting اللي تعرفه (regression suite + monitoring + exploratory/negative testing) بس على سلوك agents. لو عايز تدخل مجال الـevals، البوست ده خريطة كويسة للمصطلحات.",
    "sources": [
     {
-     "type": "x",
-     "href": "https://x.com/OpenAI/status/2128275305320399293",
-     "url": "https://x.com/OpenAI/status/2128275305320399293",
-     "label": "المصدر: X"
+     "type": "official",
+     "href": "https://openai.com/index/how-we-measure-alignment/",
+     "url": "https://openai.com/index/how-we-measure-alignment/",
+     "label": "المصدر: الموقع الرسمي"
     },
     {
      "type": "x",
-     "href": "https://x.com/build/status/2128274521883054094",
-     "url": "https://x.com/build/status/2128274521883054094",
+     "href": "https://x.com/OpenAI/status/2128551052429635794",
+     "url": "https://x.com/OpenAI/status/2128551052429635794",
      "label": "المصدر: X"
     }
    ],
    "handle": "OpenAI",
-   "postUrl": "https://x.com/OpenAI/status/2128275305320399293",
+   "postUrl": "https://x.com/OpenAI/status/2128551052429635794",
    "engagement": {
-    "likes": 16915,
-    "reposts": 1084,
-    "replies": 933,
-    "bookmarks": 1688
+    "likes": 2133,
+    "reposts": 190,
+    "replies": 384,
+    "bookmarks": 599
    },
    "rank": 3
   }
@@ -759,78 +759,171 @@ code {
    "id": "official",
    "label": "إصدارات رسمية",
    "kind": "official",
-   "noteHtml": "من الأربعاء 2 ديسمبر الصبح لحد الخميس 3 ديسمبر الصبح (توقيت القاهرة). وكمان: <a href=\"https://x.com/claudeai/status/2128280613883162826\" target=\"_blank\" rel=\"noopener\">Claude on-premises<\/a> اللي اتكلمنا عنه امبارح بقى متاح رسمياً عن طريق <bdi dir=\"ltr\">AWS AI Factories<\/bdi>.",
+   "noteHtml": "من الخميس 3 ديسمبر الصبح لحد الجمعة 4 ديسمبر الصبح (توقيت القاهرة). قصة Momentic منشورة 2 ديسمبر بس انتشرت امبارح ومتغطّتش قبل كده.",
    "items": [
     {
-     "titleHtml": "موديلات <bdi dir=\"ltr\">OpenAI<\/bdi> رجعت لـ<bdi dir=\"ltr\">Grok Build<\/bdi> (اللي كان اسمه <bdi dir=\"ltr\">Cursor<\/bdi>)",
-     "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
-     "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
-     "detailHtml": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
-     "detail": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/OpenAI/status/2128275305320399293",
-       "url": "https://x.com/OpenAI/status/2128275305320399293",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "x",
-       "href": "https://x.com/build/status/2128274521883054094",
-       "url": "https://x.com/build/status/2128274521883054094",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "OpenAI",
-     "postUrl": "https://x.com/OpenAI/status/2128275305320399293",
-     "engagement": {
-      "likes": 16915,
-      "reposts": 1084,
-      "replies": 933,
-      "bookmarks": 1688
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">dots<\/bdi> من <bdi dir=\"ltr\">OpenAI<\/bdi> بقت في <bdi dir=\"ltr\">Plus<\/bdi> وفي أوروبا: agent بيعمل triage للـbugs ويكتب fixes ويفتح PRs",
-     "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
-     "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
-     "detailHtml": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
-     "detail": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
+     "titleHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> نشرت قصة <bdi dir=\"ltr\">Momentic<\/bdi>: «<bdi dir=\"ltr\">Mo<\/bdi>» QA engineer بالـAI، وتستات بتصلّح نفسها لما الـUI يتغيّر",
+     "summaryHtml": "قصة عميل رسمية على موقع <bdi dir=\"ltr\">OpenAI<\/bdi> (2 ديسمبر، وانتشرت على X امبارح): <bdi dir=\"ltr\">Momentic<\/bdi> اختبرت <strong>1.2 مليون commit<\/strong> وشغّلت أكتر من <strong>3.6 مليون تست<\/strong> من سبتمبر لنوفمبر، و«<bdi dir=\"ltr\">Mo<\/bdi>» اتشغّل في أكتر من 15 ألف session عند 2,400+ شركة. الفكرة: بدل الـselectors الثابتة، «intent-based verification»: تقول التست المفروض يعمل إيه والـagent يلاقي الطريق.",
+     "summary": "قصة عميل رسمية على موقع <bdi dir=\"ltr\">OpenAI<\/bdi> (2 ديسمبر، وانتشرت على X امبارح): <bdi dir=\"ltr\">Momentic<\/bdi> اختبرت <strong>1.2 مليون commit<\/strong> وشغّلت أكتر من <strong>3.6 مليون تست<\/strong> من سبتمبر لنوفمبر، و«<bdi dir=\"ltr\">Mo<\/bdi>» اتشغّل في أكتر من 15 ألف session عند 2,400+ شركة. الفكرة: بدل الـselectors الثابتة، «intent-based verification»: تقول التست المفروض يعمل إيه والـagent يلاقي الطريق.",
+     "detailHtml": "من الصفحة: فيه 3 agents أساسيين: <strong>AI Action<\/strong> (تديله هدف زي «log in بالـcredentials دي» ويمشي سواء الـflow 3 clicks أو 5)، و<strong>failure categorization<\/strong> (بيبص على screenshots والـlogs ويفرّق بين bug حقيقي وتغيير UI مقصود وoutage عند طرف تالت)، و<strong>autohealing<\/strong> بيحدّث التست لما التغيير يكون مقصود. <bdi dir=\"ltr\">Mo<\/bdi> بيعمل bug bash على web وmobile وdesktop ويرجّع bugs متكررة بخطوات وlogs وvideo، وممكن يحوّل الـbug لـregression test. وفي benchmark عاملاه هما (<bdi dir=\"ltr\">QA Bench<\/bdi>) بيقولوا <bdi dir=\"ltr\">Mo<\/bdi> لقى 4.6 أضعاف الـbugs اللي لقاها أحسن setup لـ<bdi dir=\"ltr\">Claude Code<\/bdi>. <strong>رأينا:<\/strong> ده benchmark من الشركة نفسها، فخده كإشارة مش حقيقة. <strong>المعنى ليك:<\/strong> الشغل اللي بيتأتمت هو كتابة وصيانة الـscripts؛ اللي بيفضل قيمته عالية هو تحديد «المفروض يحصل إيه» وتصنيف الفشل صح.",
+     "detail": "من الصفحة: فيه 3 agents أساسيين: <strong>AI Action<\/strong> (تديله هدف زي «log in بالـcredentials دي» ويمشي سواء الـflow 3 clicks أو 5)، و<strong>failure categorization<\/strong> (بيبص على screenshots والـlogs ويفرّق بين bug حقيقي وتغيير UI مقصود وoutage عند طرف تالت)، و<strong>autohealing<\/strong> بيحدّث التست لما التغيير يكون مقصود. <bdi dir=\"ltr\">Mo<\/bdi> بيعمل bug bash على web وmobile وdesktop ويرجّع bugs متكررة بخطوات وlogs وvideo، وممكن يحوّل الـbug لـregression test. وفي benchmark عاملاه هما (<bdi dir=\"ltr\">QA Bench<\/bdi>) بيقولوا <bdi dir=\"ltr\">Mo<\/bdi> لقى 4.6 أضعاف الـbugs اللي لقاها أحسن setup لـ<bdi dir=\"ltr\">Claude Code<\/bdi>. <strong>رأينا:<\/strong> ده benchmark من الشركة نفسها، فخده كإشارة مش حقيقة. <strong>المعنى ليك:<\/strong> الشغل اللي بيتأتمت هو كتابة وصيانة الـscripts؛ اللي بيفضل قيمته عالية هو تحديد «المفروض يحصل إيه» وتصنيف الفشل صح.",
      "sources": [
       {
        "type": "official",
-       "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+       "href": "https://openai.com/business/customer-stories/momentic",
+       "url": "https://openai.com/business/customer-stories/momentic",
        "label": "المصدر: الموقع الرسمي"
       },
       {
        "type": "x",
-       "href": "https://x.com/OpenAI/status/2128136924430991456",
-       "url": "https://x.com/OpenAI/status/2128136924430991456",
+       "href": "https://x.com/wuweiweiwu/status/2128581313892421974",
+       "url": "https://x.com/wuweiweiwu/status/2128581313892421974",
        "label": "المصدر: X"
+      }
+     ],
+     "handle": "wuweiweiwu",
+     "postUrl": "https://x.com/wuweiweiwu/status/2128581313892421974",
+     "engagement": {
+      "likes": 42,
+      "reposts": 3,
+      "replies": 9,
+      "bookmarks": 6
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">GitHub Copilot<\/bdi> بقى يتوصّل بـ<bdi dir=\"ltr\">Cypress Cloud<\/bdi> و<bdi dir=\"ltr\">BrowserStack<\/bdi> و15 خدمة تانية عن طريق MCP",
+     "summaryHtml": "<bdi dir=\"ltr\">GitHub<\/bdi> ضافت 17 connector جديد (MCP servers متوثّقة من <bdi dir=\"ltr\">GitHub<\/bdi>) في public preview لكل الـplans، منهم <bdi dir=\"ltr\">Cypress<\/bdi> («افحص نتايج وفشل تستات Cypress Cloud») و<bdi dir=\"ltr\">BrowserStack<\/bdi> («اوصل لمعلومات التستات بتاعتك») و<bdi dir=\"ltr\">Azure DevOps<\/bdi> و<bdi dir=\"ltr\">Semgrep<\/bdi>. المثال الرسمي: تطلب من <bdi dir=\"ltr\">Copilot<\/bdi> يعرف «ليه تست فشل في Cypress Cloud ويصلّح الكود في نفس الـsession».",
+     "summary": "<bdi dir=\"ltr\">GitHub<\/bdi> ضافت 17 connector جديد (MCP servers متوثّقة من <bdi dir=\"ltr\">GitHub<\/bdi>) في public preview لكل الـplans، منهم <bdi dir=\"ltr\">Cypress<\/bdi> («افحص نتايج وفشل تستات Cypress Cloud») و<bdi dir=\"ltr\">BrowserStack<\/bdi> («اوصل لمعلومات التستات بتاعتك») و<bdi dir=\"ltr\">Azure DevOps<\/bdi> و<bdi dir=\"ltr\">Semgrep<\/bdi>. المثال الرسمي: تطلب من <bdi dir=\"ltr\">Copilot<\/bdi> يعرف «ليه تست فشل في Cypress Cloud ويصلّح الكود في نفس الـsession».",
+     "detailHtml": "بتتوصّل من <bdi dir=\"ltr\">Copilot app<\/bdi> أو من الـCLI بـ<code>/mcp<\/code> أو من <bdi dir=\"ltr\">VS Code<\/bdi>. في <bdi dir=\"ltr\">Business<\/bdi>/<bdi dir=\"ltr\">Enterprise<\/bdi> لازم الـadmin يفعّل policy الـpreview، وفي <bdi dir=\"ltr\">Cypress<\/bdi> لازم admin يفعّل الـCloud MCP integration. <strong>المعنى ليك:<\/strong> نتايج التستات بقت «context» الـagent بيقراه مباشرة. لو شغلك على <bdi dir=\"ltr\">BrowserStack<\/bdi> مع <bdi dir=\"ltr\">Appium<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، ده أقرب سيناريو إن الـagent يقرا الفشل ويقترح fix، ودورك تتأكد إن الـfix صح مش إنه «خلّى التست أخضر».",
+     "detail": "بتتوصّل من <bdi dir=\"ltr\">Copilot app<\/bdi> أو من الـCLI بـ<code>/mcp<\/code> أو من <bdi dir=\"ltr\">VS Code<\/bdi>. في <bdi dir=\"ltr\">Business<\/bdi>/<bdi dir=\"ltr\">Enterprise<\/bdi> لازم الـadmin يفعّل policy الـpreview، وفي <bdi dir=\"ltr\">Cypress<\/bdi> لازم admin يفعّل الـCloud MCP integration. <strong>المعنى ليك:<\/strong> نتايج التستات بقت «context» الـagent بيقراه مباشرة. لو شغلك على <bdi dir=\"ltr\">BrowserStack<\/bdi> مع <bdi dir=\"ltr\">Appium<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، ده أقرب سيناريو إن الـagent يقرا الفشل ويقترح fix، ودورك تتأكد إن الـfix صح مش إنه «خلّى التست أخضر».",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+       "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+       "label": "المصدر: الموقع الرسمي"
       },
       {
        "type": "x",
-       "href": "https://x.com/OpenAIDevs/status/2128148538475552819",
-       "url": "https://x.com/OpenAIDevs/status/2128148538475552819",
+       "href": "https://x.com/github/status/2128591162822782983",
+       "url": "https://x.com/github/status/2128591162822782983",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "github",
+     "postUrl": "https://x.com/github/status/2128591162822782983",
+     "engagement": {
+      "likes": 208,
+      "reposts": 31,
+      "replies": 42,
+      "bookmarks": 67
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi>: «إزاي بنقيس الـalignment»: static evals + مراقبة في الـproduction + agents بتحاول تكسر الموديل",
+     "summaryHtml": "بوست بحثي من <bdi dir=\"ltr\">OpenAI<\/bdi> (3 ديسمبر) بيشرح 3 طرق بيقيسوا بيها هل الموديل بيتصرف زي المتوقع: <strong>static evals<\/strong> لمخاطر معروفة، و<strong>مراقبة السلوك في الـproduction<\/strong>، و<strong>agents بتعمل adversarial testing<\/strong> عشان تطلّع failures. وبيقولوا صراحة إن مفيش طريقة لوحدها كفاية.",
+     "summary": "بوست بحثي من <bdi dir=\"ltr\">OpenAI<\/bdi> (3 ديسمبر) بيشرح 3 طرق بيقيسوا بيها هل الموديل بيتصرف زي المتوقع: <strong>static evals<\/strong> لمخاطر معروفة، و<strong>مراقبة السلوك في الـproduction<\/strong>، و<strong>agents بتعمل adversarial testing<\/strong> عشان تطلّع failures. وبيقولوا صراحة إن مفيش طريقة لوحدها كفاية.",
+     "detailHtml": "من البوست: الـevals بتغطي حاجات زي إن الـagent يتخطى منع صريح، أو يخبّي عائق منعه يكمّل المهمة، أو ياخد action مدمّر أو يتعدّى صلاحياته. ونقطة مهمة اسمها <strong>eval awareness<\/strong>: الموديل ممكن يعرف إنه في test ويغيّر سلوكه، فلازم الـevals تفضل «واقعية» مع كل جيل. <strong>المعنى ليك:<\/strong> ده نفس منطق الـtesting اللي تعرفه (regression suite + monitoring + exploratory/negative testing) بس على سلوك agents. لو عايز تدخل مجال الـevals، البوست ده خريطة كويسة للمصطلحات.",
+     "detail": "من البوست: الـevals بتغطي حاجات زي إن الـagent يتخطى منع صريح، أو يخبّي عائق منعه يكمّل المهمة، أو ياخد action مدمّر أو يتعدّى صلاحياته. ونقطة مهمة اسمها <strong>eval awareness<\/strong>: الموديل ممكن يعرف إنه في test ويغيّر سلوكه، فلازم الـevals تفضل «واقعية» مع كل جيل. <strong>المعنى ليك:<\/strong> ده نفس منطق الـtesting اللي تعرفه (regression suite + monitoring + exploratory/negative testing) بس على سلوك agents. لو عايز تدخل مجال الـevals، البوست ده خريطة كويسة للمصطلحات.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://openai.com/index/how-we-measure-alignment/",
+       "url": "https://openai.com/index/how-we-measure-alignment/",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/OpenAI/status/2128551052429635794",
+       "url": "https://x.com/OpenAI/status/2128551052429635794",
        "label": "المصدر: X"
       }
      ],
      "handle": "OpenAI",
-     "postUrl": "https://x.com/OpenAI/status/2128136924430991456",
+     "postUrl": "https://x.com/OpenAI/status/2128551052429635794",
      "engagement": {
-      "likes": 14667,
-      "reposts": 1275,
-      "replies": 1129,
-      "bookmarks": 2207
+      "likes": 2133,
+      "reposts": 190,
+      "replies": 384,
+      "bookmarks": 599
      }
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">Claude Code<\/bdi> 2.1.335: <bdi dir=\"ltr\">harness-audit<\/bdi> وhook جديد للـInterrupt",
-     "summaryHtml": "نزل ليلة امبارح (حوالي 11:54 مساءً بتوقيت القاهرة). أهم حاجات: <code>/claude-api harness-audit<\/code> بيدوّر على كود agent harness مكتوب لموديلات أقدم (loop limits وsub-agents وcontext management) ويقترح fixes كـdiff، وhook جديد اسمه <code>Interrupt<\/code> بيقولك مين وقف الـturn، والـcloud sessions بقت بتحمّل الـskills اللي في <code>.claude/skills<\/code> جوه الـrepo.",
-     "summary": "نزل ليلة امبارح (حوالي 11:54 مساءً بتوقيت القاهرة). أهم حاجات: <code>/claude-api harness-audit<\/code> بيدوّر على كود agent harness مكتوب لموديلات أقدم (loop limits وsub-agents وcontext management) ويقترح fixes كـdiff، وhook جديد اسمه <code>Interrupt<\/code> بيقولك مين وقف الـturn، والـcloud sessions بقت بتحمّل الـskills اللي في <code>.claude/skills<\/code> جوه الـrepo.",
-     "detailHtml": "كمان: <code>claude mcp add --web<\/code> بيضيف MCP server بعيد كـconnector من الـterminal (للخطط المدفوعة)، و<code>/desktop<\/code> على Linux، وإصلاح لمشكلة إن <code>~/.claude.json<\/code> كان بيرجع للإعدادات الافتراضية بعد I/O error. <strong>المعنى ليك:<\/strong> لو عندك skills للتستات في الـrepo، دلوقتي هتشتغل في الـcloud sessions كمان من غير setup إضافي.",
-     "detail": "كمان: <code>claude mcp add --web<\/code> بيضيف MCP server بعيد كـconnector من الـterminal (للخطط المدفوعة)، و<code>/desktop<\/code> على Linux، وإصلاح لمشكلة إن <code>~/.claude.json<\/code> كان بيرجع للإعدادات الافتراضية بعد I/O error. <strong>المعنى ليك:<\/strong> لو عندك skills للتستات في الـrepo، دلوقتي هتشتغل في الـcloud sessions كمان من غير setup إضافي.",
+     "titleHtml": "<bdi dir=\"ltr\">Qwen4-35B-A3B<\/bdi>: موديل open-weights بـ<bdi dir=\"ltr\">Apache 2.0<\/bdi>، multimodal و1M context، وبيشتغل على GPU واحد",
+     "summaryHtml": "<bdi dir=\"ltr\">Alibaba Qwen<\/bdi> نزّلت أول موديل صغير من عيلة <bdi dir=\"ltr\">Qwen4<\/bdi>: MoE بـ35B parameters منهم 3B active، text وimage وvideo، و1M token context، و«بيشتغل على GPU واحد لما يتعمل له quantization». <bdi dir=\"ltr\">Artificial Analysis<\/bdi> قالت إنه أذكى موديل تحت 150B parameters على الـIntelligence Index. البوست الرسمي عليه أكتر من 12 ألف لايك.",
+     "summary": "<bdi dir=\"ltr\">Alibaba Qwen<\/bdi> نزّلت أول موديل صغير من عيلة <bdi dir=\"ltr\">Qwen4<\/bdi>: MoE بـ35B parameters منهم 3B active، text وimage وvideo، و1M token context، و«بيشتغل على GPU واحد لما يتعمل له quantization». <bdi dir=\"ltr\">Artificial Analysis<\/bdi> قالت إنه أذكى موديل تحت 150B parameters على الـIntelligence Index. البوست الرسمي عليه أكتر من 12 ألف لايك.",
+     "detailHtml": "<bdi dir=\"ltr\">Hugging Face<\/bdi> بيقولوا فيه دعم من أول يوم في <bdi dir=\"ltr\">transformers<\/bdi> و<bdi dir=\"ltr\">llama.cpp<\/bdi> و<bdi dir=\"ltr\">vLLM<\/bdi> و<bdi dir=\"ltr\">SGLang<\/bdi> و<bdi dir=\"ltr\">MLX<\/bdi>، ونسخ <bdi dir=\"ltr\">GGUF<\/bdi> وFP8، و<bdi dir=\"ltr\">Qwen<\/bdi> شكرت <bdi dir=\"ltr\">Ollama<\/bdi> و<bdi dir=\"ltr\">Unsloth<\/bdi>. <strong>المعنى ليك:<\/strong> لو عندك بيانات تست حساسة (أرقام عملاء، بيانات بنكية) ومش عايز تبعتها لـcloud، موديل local بالحجم ده بقى خيار واقعي لتوليد test data أو قراءة logs.",
+     "detail": "<bdi dir=\"ltr\">Hugging Face<\/bdi> بيقولوا فيه دعم من أول يوم في <bdi dir=\"ltr\">transformers<\/bdi> و<bdi dir=\"ltr\">llama.cpp<\/bdi> و<bdi dir=\"ltr\">vLLM<\/bdi> و<bdi dir=\"ltr\">SGLang<\/bdi> و<bdi dir=\"ltr\">MLX<\/bdi>، ونسخ <bdi dir=\"ltr\">GGUF<\/bdi> وFP8، و<bdi dir=\"ltr\">Qwen<\/bdi> شكرت <bdi dir=\"ltr\">Ollama<\/bdi> و<bdi dir=\"ltr\">Unsloth<\/bdi>. <strong>المعنى ليك:<\/strong> لو عندك بيانات تست حساسة (أرقام عملاء، بيانات بنكية) ومش عايز تبعتها لـcloud، موديل local بالحجم ده بقى خيار واقعي لتوليد test data أو قراءة logs.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "official",
+       "href": "https://huggingface.co/blog/qwen4",
+       "url": "https://huggingface.co/blog/qwen4",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+       "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+       "label": "المصدر: X"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/ArtificialAnlys/status/2128682939198374000",
+       "url": "https://x.com/ArtificialAnlys/status/2128682939198374000",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "Alibaba_Qwen",
+     "postUrl": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+     "engagement": {
+      "likes": 12199,
+      "reposts": 2066,
+      "replies": 768,
+      "bookmarks": 3353
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">Cognition<\/bdi> (صاحبة <bdi dir=\"ltr\">Devin<\/bdi>) جمعت أكتر من 3 مليار دولار، و«حوالي 20% من الـsessions بقت security»",
+     "summaryHtml": "البوست الرسمي: تقييم 78 مليار دولار، والـPRs اللي <bdi dir=\"ltr\">Devin<\/bdi> بيعملها merge يومياً زادت 95% من سبتمبر. الأولويتين الجايين: agents بتشتغل كـ«فريق زملاء» (<bdi dir=\"ltr\">Devin Bots<\/bdi>)، وتأمين الـsoftware: حوالي 20% من sessions <bdi dir=\"ltr\">Devin<\/bdi> فيها شغل security، وscans <bdi dir=\"ltr\">Devin Security<\/bdi> زادت 5 مرات في شهرين.",
+     "summary": "البوست الرسمي: تقييم 78 مليار دولار، والـPRs اللي <bdi dir=\"ltr\">Devin<\/bdi> بيعملها merge يومياً زادت 95% من سبتمبر. الأولويتين الجايين: agents بتشتغل كـ«فريق زملاء» (<bdi dir=\"ltr\">Devin Bots<\/bdi>)، وتأمين الـsoftware: حوالي 20% من sessions <bdi dir=\"ltr\">Devin<\/bdi> فيها شغل security، وscans <bdi dir=\"ltr\">Devin Security<\/bdi> زادت 5 مرات في شهرين.",
+     "detailHtml": "من البوست: الـBots «بتحوّل كل bug report لـfix متشحن» و«بتخلّي تطبيقات Android زي iOS». <strong>المعنى ليك:<\/strong> كل ما الـagents تشحن fixes لوحدها، الطلب على حد بيتحقق ويكتشف الثغرات بيزيد؛ الـsecurity testing بقى جزء كبير من شغل الـagents نفسها.",
+     "detail": "من البوست: الـBots «بتحوّل كل bug report لـfix متشحن» و«بتخلّي تطبيقات Android زي iOS». <strong>المعنى ليك:<\/strong> كل ما الـagents تشحن fixes لوحدها، الطلب على حد بيتحقق ويكتشف الثغرات بيزيد؛ الـsecurity testing بقى جزء كبير من شغل الـagents نفسها.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://cognition.ai/blog/cognition-at-78b",
+       "url": "https://cognition.ai/blog/cognition-at-78b",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "x",
+       "href": "https://x.com/cognition/status/2128555235354292489",
+       "url": "https://x.com/cognition/status/2128555235354292489",
+       "label": "المصدر: X"
+      }
+     ],
+     "handle": "cognition",
+     "postUrl": "https://x.com/cognition/status/2128555235354292489",
+     "engagement": {
+      "likes": 2074,
+      "reposts": 165,
+      "replies": 158,
+      "bookmarks": 401
+     }
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">Claude Code<\/bdi> 2.1.336: الـstatus line بيوري نسبة الـcontext، والـhooks بتاعة الـAdmin Console بقت تتطبّق",
+     "summaryHtml": "الإصدار نزل بالليل: الـstatus line بيوري نسبة استهلاك الـcontext وإمتى الـauto-compact هيحصل، والـhooks والـsettings اللي الـadmin حافظها في <bdi dir=\"ltr\">Enterprise Admin Console<\/bdi> بقت بتتطبّق جوه <bdi dir=\"ltr\">Claude Code<\/bdi>. وفيه سطر جديد بيقولك لما الـcompaction التلقائي يفشل.",
+     "summary": "الإصدار نزل بالليل: الـstatus line بيوري نسبة استهلاك الـcontext وإمتى الـauto-compact هيحصل، والـhooks والـsettings اللي الـadmin حافظها في <bdi dir=\"ltr\">Enterprise Admin Console<\/bdi> بقت بتتطبّق جوه <bdi dir=\"ltr\">Claude Code<\/bdi>. وفيه سطر جديد بيقولك لما الـcompaction التلقائي يفشل.",
+     "detailHtml": "إصلاحات كتير مهمة للاستخدام اليومي: freeze لما edit بيغيّر آلاف السطور اتصلّح، وتأخير لحد 25 ثانية قبل ما tools الـHTTP MCP servers تظهر اتصلّح، و<code>claude plugin update<\/code> بقى يرجع لـHTTPS لو SSH مش متظبط. <strong>المعنى ليك:<\/strong> لو شركتك بتفرض hooks (مثلاً «شغّل التستات قبل أي commit»)، دلوقتي بتتطبّق فعلاً على كل الفريق.",
+     "detail": "إصلاحات كتير مهمة للاستخدام اليومي: freeze لما edit بيغيّر آلاف السطور اتصلّح، وتأخير لحد 25 ثانية قبل ما tools الـHTTP MCP servers تظهر اتصلّح، و<code>claude plugin update<\/code> بقى يرجع لـHTTPS لو SSH مش متظبط. <strong>المعنى ليك:<\/strong> لو شركتك بتفرض hooks (مثلاً «شغّل التستات قبل أي commit»)، دلوقتي بتتطبّق فعلاً على كل الفريق.",
      "sources": [
       {
        "type": "official",
@@ -840,138 +933,70 @@ code {
       },
       {
        "type": "x",
-       "href": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
-       "url": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+       "href": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+       "url": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
        "label": "المصدر: X"
       }
      ],
      "handle": "ClaudeCodeLog",
-     "postUrl": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+     "postUrl": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
      "engagement": {
-      "likes": 117,
-      "reposts": 7,
-      "replies": 8,
-      "bookmarks": 29
+      "likes": 168,
+      "reposts": 10,
+      "replies": 13,
+      "bookmarks": 21
      }
     },
     {
-     "titleHtml": "Skill جديدة من <bdi dir=\"ltr\">OpenAI<\/bdi> لنقل تطبيقات الـLLM لـ<bdi dir=\"ltr\">Responses API<\/bdi>",
-     "summaryHtml": "الـ<bdi dir=\"ltr\">OpenAI Developers plugin<\/bdi> لـ<bdi dir=\"ltr\">ChatGPT<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بقى فيه skill مدمجة بتنقل تطبيقات LLM موجودة لـ<bdi dir=\"ltr\">Responses API<\/bdi>.",
-     "summary": "الـ<bdi dir=\"ltr\">OpenAI Developers plugin<\/bdi> لـ<bdi dir=\"ltr\">ChatGPT<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بقى فيه skill مدمجة بتنقل تطبيقات LLM موجودة لـ<bdi dir=\"ltr\">Responses API<\/bdi>.",
-     "detailHtml": "<strong>المعنى ليك:<\/strong> أي migration زي دي معناها regression testing. لو فريقك هيستخدمها، جهّز قبلها contract tests على الـresponses الحالية عشان تقارن قبل وبعد.",
-     "detail": "<strong>المعنى ليك:<\/strong> أي migration زي دي معناها regression testing. لو فريقك هيستخدمها، جهّز قبلها contract tests على الـresponses الحالية عشان تقارن قبل وبعد.",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/OpenAIDevs/status/2128203645791641664",
-       "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "OpenAIDevs",
-     "postUrl": "https://x.com/OpenAIDevs/status/2128203645791641664",
-     "engagement": {
-      "likes": 800,
-      "reposts": 41,
-      "replies": 83,
-      "bookmarks": 188
-     }
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">Gemini 4 Live<\/bdi> و<bdi dir=\"ltr\">Gemini 4 Live Translate<\/bdi>: صوت أسرع 3 مرات",
-     "summaryHtml": "<bdi dir=\"ltr\">Google<\/bdi> نزّلت موديلين صوت: <bdi dir=\"ltr\">Gemini 4 Live<\/bdi> بيقلل وقت أول رد صوتي لـ0.39 ثانية (أسرع من 3 مرات من <bdi dir=\"ltr\">Gemini 3.8 Live<\/bdi>) ومعاه thinking level اختياري، و<bdi dir=\"ltr\">Live Translate<\/bdi> لأكتر من 70 لغة. متاحين في <bdi dir=\"ltr\">AI Studio<\/bdi> و<bdi dir=\"ltr\">Gemini Live API<\/bdi>.",
-     "summary": "<bdi dir=\"ltr\">Google<\/bdi> نزّلت موديلين صوت: <bdi dir=\"ltr\">Gemini 4 Live<\/bdi> بيقلل وقت أول رد صوتي لـ0.39 ثانية (أسرع من 3 مرات من <bdi dir=\"ltr\">Gemini 3.8 Live<\/bdi>) ومعاه thinking level اختياري، و<bdi dir=\"ltr\">Live Translate<\/bdi> لأكتر من 70 لغة. متاحين في <bdi dir=\"ltr\">AI Studio<\/bdi> و<bdi dir=\"ltr\">Gemini Live API<\/bdi>.",
-     "detailHtml": "على الـhigh thinking وصل 79.6% على <bdi dir=\"ltr\">Tau Voice v2<\/bdi> (كان 65.1%). ملاحظة مهمة من الـdocs: وضع الـthinking محتاج function calls من نوع <code>NON_BLOCKING<\/code> بس، فأي تستات بتعتمد على <code>BLOCKING<\/code> calls هتتأثر.",
-     "detail": "على الـhigh thinking وصل 79.6% على <bdi dir=\"ltr\">Tau Voice v2<\/bdi> (كان 65.1%). ملاحظة مهمة من الـdocs: وضع الـthinking محتاج function calls من نوع <code>NON_BLOCKING<\/code> بس، فأي تستات بتعتمد على <code>BLOCKING<\/code> calls هتتأثر.",
+     "titleHtml": "<bdi dir=\"ltr\">Gemini API<\/bdi>: تقدر تغيّر الـsystem instructions والـtools في نص المحادثة من غير ما الـcache يضيع",
+     "summaryHtml": "<bdi dir=\"ltr\">Google<\/bdi> نزّلت step جديد اسمه <code>system_input<\/code> في <bdi dir=\"ltr\">Interactions API<\/bdi> (preview، على كل موديلات <bdi dir=\"ltr\">Gemini 4<\/bdi>): تضيف أو تقوّي rules، أو تضيف/تشيل function tools، في أي turn، وبنفس سلطة الـsystem instruction الأصلية، والـturns اللي فاتت تفضل cached.",
+     "summary": "<bdi dir=\"ltr\">Google<\/bdi> نزّلت step جديد اسمه <code>system_input<\/code> في <bdi dir=\"ltr\">Interactions API<\/bdi> (preview، على كل موديلات <bdi dir=\"ltr\">Gemini 4<\/bdi>): تضيف أو تقوّي rules، أو تضيف/تشيل function tools، في أي turn، وبنفس سلطة الـsystem instruction الأصلية، والـturns اللي فاتت تفضل cached.",
+     "detailHtml": "قبل كده الحل كان يا إما تبعت الـrules كـuser message (أضعف وسهل حد يقلّدها) يا إما تعيد كتابة الـsystem prompt وتدفع تمن الـcache كله تاني. <strong>المعنى ليك:<\/strong> لو بتختبر agent مبني على <bdi dir=\"ltr\">Gemini<\/bdi>، ده سيناريو تست جديد: هل القواعد اللي اتضافت في النص بتتطبّق فعلاً وبتغلب كلام الـuser؟",
+     "detail": "قبل كده الحل كان يا إما تبعت الـrules كـuser message (أضعف وسهل حد يقلّدها) يا إما تعيد كتابة الـsystem prompt وتدفع تمن الـcache كله تاني. <strong>المعنى ليك:<\/strong> لو بتختبر agent مبني على <bdi dir=\"ltr\">Gemini<\/bdi>، ده سيناريو تست جديد: هل القواعد اللي اتضافت في النص بتتطبّق فعلاً وبتغلب كلام الـuser؟",
      "sources": [
       {
        "type": "official",
-       "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-       "label": "المصدر: الموقع الرسمي"
-      },
-      {
-       "type": "official",
-       "href": "https://aistudio.google.com/docs/models/gemini-4-live",
-       "url": "https://aistudio.google.com/docs/models/gemini-4-live",
+       "href": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
        "label": "المصدر: الموقع الرسمي"
       },
       {
        "type": "x",
-       "href": "https://x.com/GoogleAIStudio/status/2128177324956721495",
-       "url": "https://x.com/GoogleAIStudio/status/2128177324956721495",
+       "href": "https://x.com/googledevs/status/2128581479903154540",
+       "url": "https://x.com/googledevs/status/2128581479903154540",
        "label": "المصدر: X"
       }
      ],
-     "handle": "GoogleAIStudio",
-     "postUrl": "https://x.com/GoogleAIStudio/status/2128177324956721495",
+     "handle": "googledevs",
+     "postUrl": "https://x.com/googledevs/status/2128581479903154540",
      "engagement": {
-      "likes": 1176,
-      "reposts": 74,
-      "replies": 46,
-      "bookmarks": 360
+      "likes": 169,
+      "reposts": 16,
+      "replies": 17,
+      "bookmarks": 40
      }
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">GLM-5.4<\/bdi> من <bdi dir=\"ltr\">Z.ai<\/bdi> نزل ومتاح من أول يوم على <bdi dir=\"ltr\">Mistral Cloud<\/bdi>",
-     "summaryHtml": "أول موديل مبني على معمارية <bdi dir=\"ltr\">Loop Transformer<\/bdi> اللي بتزوّد عمق الـreasoning من غير ما تزوّد الـparameters، وبياخد صور كمان فالـagents تقدر تشتغل من screenshots للـUI أو diagrams.",
-     "summary": "أول موديل مبني على معمارية <bdi dir=\"ltr\">Loop Transformer<\/bdi> اللي بتزوّد عمق الـreasoning من غير ما تزوّد الـparameters، وبياخد صور كمان فالـagents تقدر تشتغل من screenshots للـUI أو diagrams.",
+     "titleHtml": "<bdi dir=\"ltr\">MedGemma 2<\/bdi>: موديل مفتوح للـhealth AI مبني على <bdi dir=\"ltr\">Gemma 4<\/bdi>",
+     "summaryHtml": "<bdi dir=\"ltr\">Google DeepMind<\/bdi> نزّلت <bdi dir=\"ltr\">MedGemma 2<\/bdi>، multimodal مفتوح للمطوّرين في المجال الطبي، بيساعد يبنوا تطبيقات بـ«إشراف إكلينيكي» تقدر تسحب من سجلات مرضى مصرّح بيها وتستشهد بـguidelines تقدر تتأكد منها.",
+     "summary": "<bdi dir=\"ltr\">Google DeepMind<\/bdi> نزّلت <bdi dir=\"ltr\">MedGemma 2<\/bdi>، multimodal مفتوح للمطوّرين في المجال الطبي، بيساعد يبنوا تطبيقات بـ«إشراف إكلينيكي» تقدر تسحب من سجلات مرضى مصرّح بيها وتستشهد بـguidelines تقدر تتأكد منها.",
+     "detailHtml": "<strong>المعنى ليك:<\/strong> مش مباشر لشغلك، بس فكرة «الموديل لازم يستشهد بمصدر تقدر تتحقق منه» هي أساس testing أي تطبيق RAG.",
+     "detail": "<strong>المعنى ليك:<\/strong> مش مباشر لشغلك، بس فكرة «الموديل لازم يستشهد بمصدر تقدر تتحقق منه» هي أساس testing أي تطبيق RAG.",
      "sources": [
       {
        "type": "x",
-       "href": "https://x.com/Zai_org/status/2127978422441767192",
-       "url": "https://x.com/Zai_org/status/2127978422441767192",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "x",
-       "href": "https://x.com/MistralAI/status/2128172448981885077",
-       "url": "https://x.com/MistralAI/status/2128172448981885077",
+       "href": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+       "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
        "label": "المصدر: X"
       }
      ],
-     "handle": "Zai_org",
-     "postUrl": "https://x.com/Zai_org/status/2127978422441767192",
+     "handle": "GoogleDeepMind",
+     "postUrl": "https://x.com/GoogleDeepMind/status/2128536778009108496",
      "engagement": {
-      "likes": 2024,
-      "reposts": 137,
-      "replies": 151,
-      "bookmarks": 196
-     }
-    },
-    {
-     "titleHtml": "بيان مشترك من 8 شركات كبار: انقلوا للـpost-quantum cryptography بسرعة",
-     "summaryHtml": "<bdi dir=\"ltr\">Amazon<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Apple<\/bdi> و<bdi dir=\"ltr\">Cloudflare<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">Oracle<\/bdi> بيدعموا توجيه الحكومة الأمريكية إن المؤسسات تنقل لخوارزميات <bdi dir=\"ltr\">NIST PQC<\/bdi> في أسرع وقت. بوست <bdi dir=\"ltr\">Anthropic<\/bdi> عليه أكتر من 17 ألف لايك.",
-     "summary": "<bdi dir=\"ltr\">Amazon<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Apple<\/bdi> و<bdi dir=\"ltr\">Cloudflare<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">Oracle<\/bdi> بيدعموا توجيه الحكومة الأمريكية إن المؤسسات تنقل لخوارزميات <bdi dir=\"ltr\">NIST PQC<\/bdi> في أسرع وقت. بوست <bdi dir=\"ltr\">Anthropic<\/bdi> عليه أكتر من 17 ألف لايك.",
-     "detailHtml": "<strong>المعنى ليك:<\/strong> مش حاجة هتلمسها النهارده، بس لو بتختبر أنظمة فيها TLS أو تشفير، دي هتبقى test area جديدة السنة الجاية (compatibility والـperformance مع الخوارزميات الجديدة).",
-     "detail": "<strong>المعنى ليك:<\/strong> مش حاجة هتلمسها النهارده، بس لو بتختبر أنظمة فيها TLS أو تشفير، دي هتبقى test area جديدة السنة الجاية (compatibility والـperformance مع الخوارزميات الجديدة).",
-     "sources": [
-      {
-       "type": "official",
-       "href": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-       "label": "المصدر: الموقع الرسمي"
-      },
-      {
-       "type": "x",
-       "href": "https://x.com/AnthropicAI/status/2128328091781226844",
-       "url": "https://x.com/AnthropicAI/status/2128328091781226844",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "x",
-       "href": "https://x.com/OpenAI/status/2128337212819357795",
-       "url": "https://x.com/OpenAI/status/2128337212819357795",
-       "label": "المصدر: X"
-      }
-     ],
-     "handle": "AnthropicAI",
-     "postUrl": "https://x.com/AnthropicAI/status/2128328091781226844",
-     "engagement": {
-      "likes": 17512,
-      "reposts": 3012,
-      "replies": 1172,
-      "bookmarks": 6497
+      "likes": 2578,
+      "reposts": 300,
+      "replies": 177,
+      "bookmarks": 865
      }
     }
    ]
@@ -980,109 +1005,132 @@ code {
    "id": "x",
    "label": "من X",
    "kind": "x",
-   "noteHtml": "الأرقام من <bdi dir=\"ltr\">X API<\/bdi> الساعة 8:20 صباح الخميس 3 ديسمبر (توقيت القاهرة).",
+   "noteHtml": "الأرقام من <bdi dir=\"ltr\">X API<\/bdi> الساعة 8:20-8:35 صباح الجمعة 4 ديسمبر (توقيت القاهرة). X كان هادي في مواضيع الـtesting؛ أغلب البوستات اللي بتتكلم عن QA بالـAI كان تفاعلها ضعيف.",
    "subsections": [
     {
      "id": "x-trending",
      "label": "تريند الناس بتتكلم عنه",
      "items": [
       {
-       "titleHtml": "موديلات <bdi dir=\"ltr\">OpenAI<\/bdi> رجعت لـ<bdi dir=\"ltr\">Grok Build<\/bdi> (اللي كان اسمه <bdi dir=\"ltr\">Cursor<\/bdi>)",
-       "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
-       "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">SpaceX<\/bdi> وصلوا لاتفاق جديد: كل عيلة <bdi dir=\"ltr\">GPT 6<\/bdi> (منها <bdi dir=\"ltr\">Astra<\/bdi> و<bdi dir=\"ltr\">Sol 6.2<\/bdi>) هتبقى متاحة جوه <bdi dir=\"ltr\">Grok Build<\/bdi>. البوست الرسمي لـ<bdi dir=\"ltr\">OpenAI<\/bdi> عليه حوالي 17 ألف لايك.",
-       "detailHtml": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
-       "detail": "<bdi dir=\"ltr\">Grok Build<\/bdi> قالت إنها «ملتزمة تدعم موديلات third-party كتير عشان تختار اللي يناسبك». <strong>المعنى ليك:<\/strong> لو بتستخدم الـIDE ده، تقدر تقارن نفس مهمة كتابة التستات على أكتر من موديل في نفس الأداة وتشوف مين بيطلّع assertions أقوى.",
-       "sources": [
-        {
-         "type": "x",
-         "href": "https://x.com/OpenAI/status/2128275305320399293",
-         "url": "https://x.com/OpenAI/status/2128275305320399293",
-         "label": "المصدر: X"
-        },
-        {
-         "type": "x",
-         "href": "https://x.com/build/status/2128274521883054094",
-         "url": "https://x.com/build/status/2128274521883054094",
-         "label": "المصدر: X"
-        }
-       ],
-       "handle": "OpenAI",
-       "postUrl": "https://x.com/OpenAI/status/2128275305320399293",
-       "engagement": {
-        "likes": 16915,
-        "reposts": 1084,
-        "replies": 933,
-        "bookmarks": 1688
-       }
-      },
-      {
-       "titleHtml": "<bdi dir=\"ltr\">dots<\/bdi> من <bdi dir=\"ltr\">OpenAI<\/bdi> بقت في <bdi dir=\"ltr\">Plus<\/bdi> وفي أوروبا: agent بيعمل triage للـbugs ويكتب fixes ويفتح PRs",
-       "summaryHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
-       "summary": "<bdi dir=\"ltr\">OpenAI<\/bdi> نزّلت <bdi dir=\"ltr\">dots<\/bdi> (assistants استباقية بتشيل مسؤوليات مستمرة) لـ<bdi dir=\"ltr\">Plus<\/bdi> في كل العالم، ووسّعتها للـEEA وبريطانيا وسويسرا، ومتاحة على <bdi dir=\"ltr\">Pro<\/bdi> و<bdi dir=\"ltr\">Business<\/bdi> ومفعّلة افتراضياً في <bdi dir=\"ltr\">Enterprise<\/bdi>. حساب <bdi dir=\"ltr\">OpenAIDevs<\/bdi> بيقول تقدر تخلّي الـdot «يعمل triage لبلاغات الـbugs، ويكتب ويختبر الـfixes، ويفتح PRs للمراجعة».",
-       "detailHtml": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
-       "detail": "من الصفحة الرسمية: الـdot ممكن «يراجع آخر شغل ويمشي على الـflow ويعلّم على أكبر المخاطر» قبل الـlaunch. الشغل اللي بيبدأه في <bdi dir=\"ltr\">Codex<\/bdi> بيتحسب من استهلاك الـplan، والـEnterprise مجاني لحد 13 يناير 2027. <strong>المعنى ليك:<\/strong> الـagents بقت بتفتح PRs لوحدها؛ دورك بيتحرك ناحية إنك تبقى «البوابة» اللي بتقرر الـPR ده آمن ولا لأ.",
+       "titleHtml": "<bdi dir=\"ltr\">Qwen4-35B-A3B<\/bdi>: موديل open-weights بـ<bdi dir=\"ltr\">Apache 2.0<\/bdi>، multimodal و1M context، وبيشتغل على GPU واحد",
+       "summaryHtml": "<bdi dir=\"ltr\">Alibaba Qwen<\/bdi> نزّلت أول موديل صغير من عيلة <bdi dir=\"ltr\">Qwen4<\/bdi>: MoE بـ35B parameters منهم 3B active، text وimage وvideo، و1M token context، و«بيشتغل على GPU واحد لما يتعمل له quantization». <bdi dir=\"ltr\">Artificial Analysis<\/bdi> قالت إنه أذكى موديل تحت 150B parameters على الـIntelligence Index. البوست الرسمي عليه أكتر من 12 ألف لايك.",
+       "summary": "<bdi dir=\"ltr\">Alibaba Qwen<\/bdi> نزّلت أول موديل صغير من عيلة <bdi dir=\"ltr\">Qwen4<\/bdi>: MoE بـ35B parameters منهم 3B active، text وimage وvideo، و1M token context، و«بيشتغل على GPU واحد لما يتعمل له quantization». <bdi dir=\"ltr\">Artificial Analysis<\/bdi> قالت إنه أذكى موديل تحت 150B parameters على الـIntelligence Index. البوست الرسمي عليه أكتر من 12 ألف لايك.",
+       "detailHtml": "<bdi dir=\"ltr\">Hugging Face<\/bdi> بيقولوا فيه دعم من أول يوم في <bdi dir=\"ltr\">transformers<\/bdi> و<bdi dir=\"ltr\">llama.cpp<\/bdi> و<bdi dir=\"ltr\">vLLM<\/bdi> و<bdi dir=\"ltr\">SGLang<\/bdi> و<bdi dir=\"ltr\">MLX<\/bdi>، ونسخ <bdi dir=\"ltr\">GGUF<\/bdi> وFP8، و<bdi dir=\"ltr\">Qwen<\/bdi> شكرت <bdi dir=\"ltr\">Ollama<\/bdi> و<bdi dir=\"ltr\">Unsloth<\/bdi>. <strong>المعنى ليك:<\/strong> لو عندك بيانات تست حساسة (أرقام عملاء، بيانات بنكية) ومش عايز تبعتها لـcloud، موديل local بالحجم ده بقى خيار واقعي لتوليد test data أو قراءة logs.",
+       "detail": "<bdi dir=\"ltr\">Hugging Face<\/bdi> بيقولوا فيه دعم من أول يوم في <bdi dir=\"ltr\">transformers<\/bdi> و<bdi dir=\"ltr\">llama.cpp<\/bdi> و<bdi dir=\"ltr\">vLLM<\/bdi> و<bdi dir=\"ltr\">SGLang<\/bdi> و<bdi dir=\"ltr\">MLX<\/bdi>، ونسخ <bdi dir=\"ltr\">GGUF<\/bdi> وFP8، و<bdi dir=\"ltr\">Qwen<\/bdi> شكرت <bdi dir=\"ltr\">Ollama<\/bdi> و<bdi dir=\"ltr\">Unsloth<\/bdi>. <strong>المعنى ليك:<\/strong> لو عندك بيانات تست حساسة (أرقام عملاء، بيانات بنكية) ومش عايز تبعتها لـcloud، موديل local بالحجم ده بقى خيار واقعي لتوليد test data أو قراءة logs.",
        "sources": [
         {
          "type": "official",
-         "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-         "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+         "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+         "label": "المصدر: الموقع الرسمي"
+        },
+        {
+         "type": "official",
+         "href": "https://huggingface.co/blog/qwen4",
+         "url": "https://huggingface.co/blog/qwen4",
          "label": "المصدر: الموقع الرسمي"
         },
         {
          "type": "x",
-         "href": "https://x.com/OpenAI/status/2128136924430991456",
-         "url": "https://x.com/OpenAI/status/2128136924430991456",
+         "href": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+         "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
          "label": "المصدر: X"
         },
         {
          "type": "x",
-         "href": "https://x.com/OpenAIDevs/status/2128148538475552819",
-         "url": "https://x.com/OpenAIDevs/status/2128148538475552819",
+         "href": "https://x.com/ArtificialAnlys/status/2128682939198374000",
+         "url": "https://x.com/ArtificialAnlys/status/2128682939198374000",
          "label": "المصدر: X"
         }
        ],
-       "handle": "OpenAI",
-       "postUrl": "https://x.com/OpenAI/status/2128136924430991456",
+       "handle": "Alibaba_Qwen",
+       "postUrl": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
        "engagement": {
-        "likes": 14667,
-        "reposts": 1275,
-        "replies": 1129,
-        "bookmarks": 2207
+        "likes": 12199,
+        "reposts": 2066,
+        "replies": 768,
+        "bookmarks": 3353
        }
       },
       {
-       "titleHtml": "بيان مشترك من 8 شركات كبار: انقلوا للـpost-quantum cryptography بسرعة",
-       "summaryHtml": "<bdi dir=\"ltr\">Amazon<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Apple<\/bdi> و<bdi dir=\"ltr\">Cloudflare<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">Oracle<\/bdi> بيدعموا توجيه الحكومة الأمريكية إن المؤسسات تنقل لخوارزميات <bdi dir=\"ltr\">NIST PQC<\/bdi> في أسرع وقت. بوست <bdi dir=\"ltr\">Anthropic<\/bdi> عليه أكتر من 17 ألف لايك.",
-       "summary": "<bdi dir=\"ltr\">Amazon<\/bdi> و<bdi dir=\"ltr\">Anthropic<\/bdi> و<bdi dir=\"ltr\">Apple<\/bdi> و<bdi dir=\"ltr\">Cloudflare<\/bdi> و<bdi dir=\"ltr\">Google<\/bdi> و<bdi dir=\"ltr\">Microsoft<\/bdi> و<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">Oracle<\/bdi> بيدعموا توجيه الحكومة الأمريكية إن المؤسسات تنقل لخوارزميات <bdi dir=\"ltr\">NIST PQC<\/bdi> في أسرع وقت. بوست <bdi dir=\"ltr\">Anthropic<\/bdi> عليه أكتر من 17 ألف لايك.",
-       "detailHtml": "<strong>المعنى ليك:<\/strong> مش حاجة هتلمسها النهارده، بس لو بتختبر أنظمة فيها TLS أو تشفير، دي هتبقى test area جديدة السنة الجاية (compatibility والـperformance مع الخوارزميات الجديدة).",
-       "detail": "<strong>المعنى ليك:<\/strong> مش حاجة هتلمسها النهارده، بس لو بتختبر أنظمة فيها TLS أو تشفير، دي هتبقى test area جديدة السنة الجاية (compatibility والـperformance مع الخوارزميات الجديدة).",
+       "titleHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi>: «إزاي بنقيس الـalignment»: static evals + مراقبة في الـproduction + agents بتحاول تكسر الموديل",
+       "summaryHtml": "بوست بحثي من <bdi dir=\"ltr\">OpenAI<\/bdi> (3 ديسمبر) بيشرح 3 طرق بيقيسوا بيها هل الموديل بيتصرف زي المتوقع: <strong>static evals<\/strong> لمخاطر معروفة، و<strong>مراقبة السلوك في الـproduction<\/strong>، و<strong>agents بتعمل adversarial testing<\/strong> عشان تطلّع failures. وبيقولوا صراحة إن مفيش طريقة لوحدها كفاية.",
+       "summary": "بوست بحثي من <bdi dir=\"ltr\">OpenAI<\/bdi> (3 ديسمبر) بيشرح 3 طرق بيقيسوا بيها هل الموديل بيتصرف زي المتوقع: <strong>static evals<\/strong> لمخاطر معروفة، و<strong>مراقبة السلوك في الـproduction<\/strong>، و<strong>agents بتعمل adversarial testing<\/strong> عشان تطلّع failures. وبيقولوا صراحة إن مفيش طريقة لوحدها كفاية.",
+       "detailHtml": "من البوست: الـevals بتغطي حاجات زي إن الـagent يتخطى منع صريح، أو يخبّي عائق منعه يكمّل المهمة، أو ياخد action مدمّر أو يتعدّى صلاحياته. ونقطة مهمة اسمها <strong>eval awareness<\/strong>: الموديل ممكن يعرف إنه في test ويغيّر سلوكه، فلازم الـevals تفضل «واقعية» مع كل جيل. <strong>المعنى ليك:<\/strong> ده نفس منطق الـtesting اللي تعرفه (regression suite + monitoring + exploratory/negative testing) بس على سلوك agents. لو عايز تدخل مجال الـevals، البوست ده خريطة كويسة للمصطلحات.",
+       "detail": "من البوست: الـevals بتغطي حاجات زي إن الـagent يتخطى منع صريح، أو يخبّي عائق منعه يكمّل المهمة، أو ياخد action مدمّر أو يتعدّى صلاحياته. ونقطة مهمة اسمها <strong>eval awareness<\/strong>: الموديل ممكن يعرف إنه في test ويغيّر سلوكه، فلازم الـevals تفضل «واقعية» مع كل جيل. <strong>المعنى ليك:<\/strong> ده نفس منطق الـtesting اللي تعرفه (regression suite + monitoring + exploratory/negative testing) بس على سلوك agents. لو عايز تدخل مجال الـevals، البوست ده خريطة كويسة للمصطلحات.",
        "sources": [
         {
          "type": "official",
-         "href": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-         "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+         "href": "https://openai.com/index/how-we-measure-alignment/",
+         "url": "https://openai.com/index/how-we-measure-alignment/",
          "label": "المصدر: الموقع الرسمي"
         },
         {
          "type": "x",
-         "href": "https://x.com/AnthropicAI/status/2128328091781226844",
-         "url": "https://x.com/AnthropicAI/status/2128328091781226844",
-         "label": "المصدر: X"
-        },
-        {
-         "type": "x",
-         "href": "https://x.com/OpenAI/status/2128337212819357795",
-         "url": "https://x.com/OpenAI/status/2128337212819357795",
+         "href": "https://x.com/OpenAI/status/2128551052429635794",
+         "url": "https://x.com/OpenAI/status/2128551052429635794",
          "label": "المصدر: X"
         }
        ],
-       "handle": "AnthropicAI",
-       "postUrl": "https://x.com/AnthropicAI/status/2128328091781226844",
+       "handle": "OpenAI",
+       "postUrl": "https://x.com/OpenAI/status/2128551052429635794",
        "engagement": {
-        "likes": 17512,
-        "reposts": 3012,
-        "replies": 1172,
-        "bookmarks": 6497
+        "likes": 2133,
+        "reposts": 190,
+        "replies": 384,
+        "bookmarks": 599
+       }
+      },
+      {
+       "titleHtml": "<bdi dir=\"ltr\">Cognition<\/bdi> (صاحبة <bdi dir=\"ltr\">Devin<\/bdi>) جمعت أكتر من 3 مليار دولار، و«حوالي 20% من الـsessions بقت security»",
+       "summaryHtml": "البوست الرسمي: تقييم 78 مليار دولار، والـPRs اللي <bdi dir=\"ltr\">Devin<\/bdi> بيعملها merge يومياً زادت 95% من سبتمبر. الأولويتين الجايين: agents بتشتغل كـ«فريق زملاء» (<bdi dir=\"ltr\">Devin Bots<\/bdi>)، وتأمين الـsoftware: حوالي 20% من sessions <bdi dir=\"ltr\">Devin<\/bdi> فيها شغل security، وscans <bdi dir=\"ltr\">Devin Security<\/bdi> زادت 5 مرات في شهرين.",
+       "summary": "البوست الرسمي: تقييم 78 مليار دولار، والـPRs اللي <bdi dir=\"ltr\">Devin<\/bdi> بيعملها merge يومياً زادت 95% من سبتمبر. الأولويتين الجايين: agents بتشتغل كـ«فريق زملاء» (<bdi dir=\"ltr\">Devin Bots<\/bdi>)، وتأمين الـsoftware: حوالي 20% من sessions <bdi dir=\"ltr\">Devin<\/bdi> فيها شغل security، وscans <bdi dir=\"ltr\">Devin Security<\/bdi> زادت 5 مرات في شهرين.",
+       "detailHtml": "من البوست: الـBots «بتحوّل كل bug report لـfix متشحن» و«بتخلّي تطبيقات Android زي iOS». <strong>المعنى ليك:<\/strong> كل ما الـagents تشحن fixes لوحدها، الطلب على حد بيتحقق ويكتشف الثغرات بيزيد؛ الـsecurity testing بقى جزء كبير من شغل الـagents نفسها.",
+       "detail": "من البوست: الـBots «بتحوّل كل bug report لـfix متشحن» و«بتخلّي تطبيقات Android زي iOS». <strong>المعنى ليك:<\/strong> كل ما الـagents تشحن fixes لوحدها، الطلب على حد بيتحقق ويكتشف الثغرات بيزيد؛ الـsecurity testing بقى جزء كبير من شغل الـagents نفسها.",
+       "sources": [
+        {
+         "type": "official",
+         "href": "https://cognition.ai/blog/cognition-at-78b",
+         "url": "https://cognition.ai/blog/cognition-at-78b",
+         "label": "المصدر: الموقع الرسمي"
+        },
+        {
+         "type": "x",
+         "href": "https://x.com/cognition/status/2128555235354292489",
+         "url": "https://x.com/cognition/status/2128555235354292489",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "cognition",
+       "postUrl": "https://x.com/cognition/status/2128555235354292489",
+       "engagement": {
+        "likes": 2074,
+        "reposts": 165,
+        "replies": 158,
+        "bookmarks": 401
+       }
+      },
+      {
+       "titleHtml": "<bdi dir=\"ltr\">ShellBench<\/bdi>: حتى أحسن موديل بيحل 62.5% بس من مهام الـshell اليومية",
+       "summaryHtml": "<bdi dir=\"ltr\">OpenClaw<\/bdi> وسّعت الـbenchmark لـ19 موديل على 5 agent harnesses و84,600 محاولة. «المهام اليومية لسه صعبة»: <bdi dir=\"ltr\">GPT-6 Astra<\/bdi> في الأول بـ62.5%، و<bdi dir=\"ltr\">Claude Fable 5.2<\/bdi> و<bdi dir=\"ltr\">GPT-6.1 Sol<\/bdi> في حدود نقطة واحدة.",
+       "summary": "<bdi dir=\"ltr\">OpenClaw<\/bdi> وسّعت الـbenchmark لـ19 موديل على 5 agent harnesses و84,600 محاولة. «المهام اليومية لسه صعبة»: <bdi dir=\"ltr\">GPT-6 Astra<\/bdi> في الأول بـ62.5%، و<bdi dir=\"ltr\">Claude Fable 5.2<\/bdi> و<bdi dir=\"ltr\">GPT-6.1 Sol<\/bdi> في حدود نقطة واحدة.",
+       "detailHtml": "<strong>المعنى ليك:<\/strong> أكتر من ثلث المهام العادية بتفشل حتى مع أحسن موديل؛ لما الـagent يقولك «خلصت»، اتأكد بنفسك.",
+       "detail": "<strong>المعنى ليك:<\/strong> أكتر من ثلث المهام العادية بتفشل حتى مع أحسن موديل؛ لما الـagent يقولك «خلصت»، اتأكد بنفسك.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/openclaw/status/2128539116946276458",
+         "url": "https://x.com/openclaw/status/2128539116946276458",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "openclaw",
+       "postUrl": "https://x.com/openclaw/status/2128539116946276458",
+       "engagement": {
+        "likes": 502,
+        "reposts": 29,
+        "replies": 72,
+        "bookmarks": 64
        }
       }
      ]
@@ -1092,34 +1140,69 @@ code {
      "label": "Skills مهمة نزلت",
      "items": [
       {
-       "titleHtml": "Skill جديدة من <bdi dir=\"ltr\">OpenAI<\/bdi> لنقل تطبيقات الـLLM لـ<bdi dir=\"ltr\">Responses API<\/bdi>",
-       "summaryHtml": "الـ<bdi dir=\"ltr\">OpenAI Developers plugin<\/bdi> لـ<bdi dir=\"ltr\">ChatGPT<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بقى فيه skill مدمجة بتنقل تطبيقات LLM موجودة لـ<bdi dir=\"ltr\">Responses API<\/bdi>.",
-       "summary": "الـ<bdi dir=\"ltr\">OpenAI Developers plugin<\/bdi> لـ<bdi dir=\"ltr\">ChatGPT<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> بقى فيه skill مدمجة بتنقل تطبيقات LLM موجودة لـ<bdi dir=\"ltr\">Responses API<\/bdi>.",
-       "detailHtml": "<strong>المعنى ليك:<\/strong> أي migration زي دي معناها regression testing. لو فريقك هيستخدمها، جهّز قبلها contract tests على الـresponses الحالية عشان تقارن قبل وبعد.",
-       "detail": "<strong>المعنى ليك:<\/strong> أي migration زي دي معناها regression testing. لو فريقك هيستخدمها، جهّز قبلها contract tests على الـresponses الحالية عشان تقارن قبل وبعد.",
+       "titleHtml": "<bdi dir=\"ltr\">GitHub Copilot<\/bdi> بقى يتوصّل بـ<bdi dir=\"ltr\">Cypress Cloud<\/bdi> و<bdi dir=\"ltr\">BrowserStack<\/bdi> و15 خدمة تانية عن طريق MCP",
+       "summaryHtml": "<bdi dir=\"ltr\">GitHub<\/bdi> ضافت 17 connector جديد (MCP servers متوثّقة من <bdi dir=\"ltr\">GitHub<\/bdi>) في public preview لكل الـplans، منهم <bdi dir=\"ltr\">Cypress<\/bdi> («افحص نتايج وفشل تستات Cypress Cloud») و<bdi dir=\"ltr\">BrowserStack<\/bdi> («اوصل لمعلومات التستات بتاعتك») و<bdi dir=\"ltr\">Azure DevOps<\/bdi> و<bdi dir=\"ltr\">Semgrep<\/bdi>. المثال الرسمي: تطلب من <bdi dir=\"ltr\">Copilot<\/bdi> يعرف «ليه تست فشل في Cypress Cloud ويصلّح الكود في نفس الـsession».",
+       "summary": "<bdi dir=\"ltr\">GitHub<\/bdi> ضافت 17 connector جديد (MCP servers متوثّقة من <bdi dir=\"ltr\">GitHub<\/bdi>) في public preview لكل الـplans، منهم <bdi dir=\"ltr\">Cypress<\/bdi> («افحص نتايج وفشل تستات Cypress Cloud») و<bdi dir=\"ltr\">BrowserStack<\/bdi> («اوصل لمعلومات التستات بتاعتك») و<bdi dir=\"ltr\">Azure DevOps<\/bdi> و<bdi dir=\"ltr\">Semgrep<\/bdi>. المثال الرسمي: تطلب من <bdi dir=\"ltr\">Copilot<\/bdi> يعرف «ليه تست فشل في Cypress Cloud ويصلّح الكود في نفس الـsession».",
+       "detailHtml": "بتتوصّل من <bdi dir=\"ltr\">Copilot app<\/bdi> أو من الـCLI بـ<code>/mcp<\/code> أو من <bdi dir=\"ltr\">VS Code<\/bdi>. في <bdi dir=\"ltr\">Business<\/bdi>/<bdi dir=\"ltr\">Enterprise<\/bdi> لازم الـadmin يفعّل policy الـpreview، وفي <bdi dir=\"ltr\">Cypress<\/bdi> لازم admin يفعّل الـCloud MCP integration. <strong>المعنى ليك:<\/strong> نتايج التستات بقت «context» الـagent بيقراه مباشرة. لو شغلك على <bdi dir=\"ltr\">BrowserStack<\/bdi> مع <bdi dir=\"ltr\">Appium<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، ده أقرب سيناريو إن الـagent يقرا الفشل ويقترح fix، ودورك تتأكد إن الـfix صح مش إنه «خلّى التست أخضر».",
+       "detail": "بتتوصّل من <bdi dir=\"ltr\">Copilot app<\/bdi> أو من الـCLI بـ<code>/mcp<\/code> أو من <bdi dir=\"ltr\">VS Code<\/bdi>. في <bdi dir=\"ltr\">Business<\/bdi>/<bdi dir=\"ltr\">Enterprise<\/bdi> لازم الـadmin يفعّل policy الـpreview، وفي <bdi dir=\"ltr\">Cypress<\/bdi> لازم admin يفعّل الـCloud MCP integration. <strong>المعنى ليك:<\/strong> نتايج التستات بقت «context» الـagent بيقراه مباشرة. لو شغلك على <bdi dir=\"ltr\">BrowserStack<\/bdi> مع <bdi dir=\"ltr\">Appium<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، ده أقرب سيناريو إن الـagent يقرا الفشل ويقترح fix، ودورك تتأكد إن الـfix صح مش إنه «خلّى التست أخضر».",
        "sources": [
         {
+         "type": "official",
+         "href": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+         "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+         "label": "المصدر: الموقع الرسمي"
+        },
+        {
          "type": "x",
-         "href": "https://x.com/OpenAIDevs/status/2128203645791641664",
-         "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+         "href": "https://x.com/github/status/2128591162822782983",
+         "url": "https://x.com/github/status/2128591162822782983",
          "label": "المصدر: X"
         }
        ],
-       "handle": "OpenAIDevs",
-       "postUrl": "https://x.com/OpenAIDevs/status/2128203645791641664",
+       "handle": "github",
+       "postUrl": "https://x.com/github/status/2128591162822782983",
        "engagement": {
-        "likes": 800,
-        "reposts": 41,
-        "replies": 83,
-        "bookmarks": 188
+        "likes": 208,
+        "reposts": 31,
+        "replies": 42,
+        "bookmarks": 67
        }
       },
       {
-       "titleHtml": "<bdi dir=\"ltr\">Claude Code<\/bdi> 2.1.335: <bdi dir=\"ltr\">harness-audit<\/bdi> وhook جديد للـInterrupt",
-       "summaryHtml": "نزل ليلة امبارح (حوالي 11:54 مساءً بتوقيت القاهرة). أهم حاجات: <code>/claude-api harness-audit<\/code> بيدوّر على كود agent harness مكتوب لموديلات أقدم (loop limits وsub-agents وcontext management) ويقترح fixes كـdiff، وhook جديد اسمه <code>Interrupt<\/code> بيقولك مين وقف الـturn، والـcloud sessions بقت بتحمّل الـskills اللي في <code>.claude/skills<\/code> جوه الـrepo.",
-       "summary": "نزل ليلة امبارح (حوالي 11:54 مساءً بتوقيت القاهرة). أهم حاجات: <code>/claude-api harness-audit<\/code> بيدوّر على كود agent harness مكتوب لموديلات أقدم (loop limits وsub-agents وcontext management) ويقترح fixes كـdiff، وhook جديد اسمه <code>Interrupt<\/code> بيقولك مين وقف الـturn، والـcloud sessions بقت بتحمّل الـskills اللي في <code>.claude/skills<\/code> جوه الـrepo.",
-       "detailHtml": "كمان: <code>claude mcp add --web<\/code> بيضيف MCP server بعيد كـconnector من الـterminal (للخطط المدفوعة)، و<code>/desktop<\/code> على Linux، وإصلاح لمشكلة إن <code>~/.claude.json<\/code> كان بيرجع للإعدادات الافتراضية بعد I/O error. <strong>المعنى ليك:<\/strong> لو عندك skills للتستات في الـrepo، دلوقتي هتشتغل في الـcloud sessions كمان من غير setup إضافي.",
-       "detail": "كمان: <code>claude mcp add --web<\/code> بيضيف MCP server بعيد كـconnector من الـterminal (للخطط المدفوعة)، و<code>/desktop<\/code> على Linux، وإصلاح لمشكلة إن <code>~/.claude.json<\/code> كان بيرجع للإعدادات الافتراضية بعد I/O error. <strong>المعنى ليك:<\/strong> لو عندك skills للتستات في الـrepo، دلوقتي هتشتغل في الـcloud sessions كمان من غير setup إضافي.",
+       "titleHtml": "<bdi dir=\"ltr\">skill-creator<\/bdi> من <bdi dir=\"ltr\">Anthropic<\/bdi>: skill بتكتب skills وبتختبرها بـeval loop",
+       "summaryHtml": "بوست بيلفت النظر لـrepo الـskills الرسمي (<bdi dir=\"ltr\">anthropics/skills<\/bdi>، 204 ألف نجمة دلوقتي): فيه <bdi dir=\"ltr\">skill-creator<\/bdi> وجواه scripts زي <code>run_eval.py<\/code> و<code>run_loop.py<\/code> (eval ← fix ← eval) و<code>improve_description.py<\/code> اللي بيظبط إمتى الـskill تشتغل.",
+       "summary": "بوست بيلفت النظر لـrepo الـskills الرسمي (<bdi dir=\"ltr\">anthropics/skills<\/bdi>، 204 ألف نجمة دلوقتي): فيه <bdi dir=\"ltr\">skill-creator<\/bdi> وجواه scripts زي <code>run_eval.py<\/code> و<code>run_loop.py<\/code> (eval ← fix ← eval) و<code>improve_description.py<\/code> اللي بيظبط إمتى الـskill تشتغل.",
+       "detailHtml": "اتأكدنا من الـscripts دي في الـrepo نفسه. <strong>المعنى ليك:<\/strong> لو هتكتب skill لكتابة التستات، متعتمدش على «شكلها شغّالة»؛ اعمل لها test prompts وقيس، زي أي feature.",
+       "detail": "اتأكدنا من الـscripts دي في الـrepo نفسه. <strong>المعنى ليك:<\/strong> لو هتكتب skill لكتابة التستات، متعتمدش على «شكلها شغّالة»؛ اعمل لها test prompts وقيس، زي أي feature.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/martynov014/status/2128476369919299864",
+         "url": "https://x.com/martynov014/status/2128476369919299864",
+         "label": "المصدر: X"
+        },
+        {
+         "type": "github",
+         "href": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+         "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+         "label": "المصدر: GitHub"
+        }
+       ],
+       "handle": "martynov014",
+       "postUrl": "https://x.com/martynov014/status/2128476369919299864",
+       "engagement": {
+        "likes": 40,
+        "reposts": 1,
+        "replies": 12,
+        "bookmarks": 27
+       }
+      },
+      {
+       "titleHtml": "<bdi dir=\"ltr\">Claude Code<\/bdi> 2.1.336: الـstatus line بيوري نسبة الـcontext، والـhooks بتاعة الـAdmin Console بقت تتطبّق",
+       "summaryHtml": "الإصدار نزل بالليل: الـstatus line بيوري نسبة استهلاك الـcontext وإمتى الـauto-compact هيحصل، والـhooks والـsettings اللي الـadmin حافظها في <bdi dir=\"ltr\">Enterprise Admin Console<\/bdi> بقت بتتطبّق جوه <bdi dir=\"ltr\">Claude Code<\/bdi>. وفيه سطر جديد بيقولك لما الـcompaction التلقائي يفشل.",
+       "summary": "الإصدار نزل بالليل: الـstatus line بيوري نسبة استهلاك الـcontext وإمتى الـauto-compact هيحصل، والـhooks والـsettings اللي الـadmin حافظها في <bdi dir=\"ltr\">Enterprise Admin Console<\/bdi> بقت بتتطبّق جوه <bdi dir=\"ltr\">Claude Code<\/bdi>. وفيه سطر جديد بيقولك لما الـcompaction التلقائي يفشل.",
+       "detailHtml": "إصلاحات كتير مهمة للاستخدام اليومي: freeze لما edit بيغيّر آلاف السطور اتصلّح، وتأخير لحد 25 ثانية قبل ما tools الـHTTP MCP servers تظهر اتصلّح، و<code>claude plugin update<\/code> بقى يرجع لـHTTPS لو SSH مش متظبط. <strong>المعنى ليك:<\/strong> لو شركتك بتفرض hooks (مثلاً «شغّل التستات قبل أي commit»)، دلوقتي بتتطبّق فعلاً على كل الفريق.",
+       "detail": "إصلاحات كتير مهمة للاستخدام اليومي: freeze لما edit بيغيّر آلاف السطور اتصلّح، وتأخير لحد 25 ثانية قبل ما tools الـHTTP MCP servers تظهر اتصلّح، و<code>claude plugin update<\/code> بقى يرجع لـHTTPS لو SSH مش متظبط. <strong>المعنى ليك:<\/strong> لو شركتك بتفرض hooks (مثلاً «شغّل التستات قبل أي commit»)، دلوقتي بتتطبّق فعلاً على كل الفريق.",
        "sources": [
         {
          "type": "official",
@@ -1129,18 +1212,39 @@ code {
         },
         {
          "type": "x",
-         "href": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
-         "url": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+         "href": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+         "url": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
          "label": "المصدر: X"
         }
        ],
        "handle": "ClaudeCodeLog",
-       "postUrl": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+       "postUrl": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
        "engagement": {
-        "likes": 117,
-        "reposts": 7,
-        "replies": 8,
-        "bookmarks": 29
+        "likes": 168,
+        "reposts": 10,
+        "replies": 13,
+        "bookmarks": 21
+       }
+      },
+      {
+       "titleHtml": "<bdi dir=\"ltr\">Mistral Vibe CLI 3.2.0<\/bdi>: <code>/hooks<\/code> من جوه الـCLI و@-mention للـplugins",
+       "summaryHtml": "إصدار جديد من الـcoding agent بتاع <bdi dir=\"ltr\">Mistral<\/bdi>: تقدر تضيف وتعدّل hooks من غير ما تخرج، وتكتب @ عشان توجّه الـagent لـskills وtools بتاعة plugin معيّن، وتغيّر الموديل ومستوى التفكير لكل run.",
+       "summary": "إصدار جديد من الـcoding agent بتاع <bdi dir=\"ltr\">Mistral<\/bdi>: تقدر تضيف وتعدّل hooks من غير ما تخرج، وتكتب @ عشان توجّه الـagent لـskills وtools بتاعة plugin معيّن، وتغيّر الموديل ومستوى التفكير لكل run.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/IsidorN/status/2128462415473807837",
+         "url": "https://x.com/IsidorN/status/2128462415473807837",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "IsidorN",
+       "postUrl": "https://x.com/IsidorN/status/2128462415473807837",
+       "engagement": {
+        "likes": 171,
+        "reposts": 12,
+        "replies": 15,
+        "bookmarks": 12
        }
       }
      ]
@@ -1150,49 +1254,55 @@ code {
      "label": "Workflows",
      "items": [
       {
-       "titleHtml": "«الـbottleneck بقى إنك تثبت إنه شغّال»: <bdi dir=\"ltr\">headless e2e<\/bdi> + <bdi dir=\"ltr\">digital twins<\/bdi> بدل الـunit tests",
-       "summaryHtml": "بوست عليه أكتر من 1200 bookmark: فريق بيقول إن اللي خلّاهم يطلّعوا مئات الـPRs في اليوم لكل engineer من غير ما يقروا الكود هو إنهم راحوا all-in على <strong>e2e tests headless<\/strong> (الـagent بيتحكم في المنتج programmatically من غير UI) ومعاها <strong>digital twins<\/strong>: نسخ mock شغّالة بالكامل لكل خدمة خارجية (<bdi dir=\"ltr\">Stripe<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">Gmail<\/bdi>…).",
-       "summary": "بوست عليه أكتر من 1200 bookmark: فريق بيقول إن اللي خلّاهم يطلّعوا مئات الـPRs في اليوم لكل engineer من غير ما يقروا الكود هو إنهم راحوا all-in على <strong>e2e tests headless<\/strong> (الـagent بيتحكم في المنتج programmatically من غير UI) ومعاها <strong>digital twins<\/strong>: نسخ mock شغّالة بالكامل لكل خدمة خارجية (<bdi dir=\"ltr\">Stripe<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">Gmail<\/bdi>…).",
-       "detailHtml": "التفاصيل: لكل تست فيه web server بـ<bdi dir=\"ltr\">FastAPI<\/bdi> بيقلّد كل الـAPI routes بتاعة الخدمات دي، والأبلكيشن وقت التست بيغيّر الـbase URLs بس. ورأيهم إن الـunit tests «بقت مالهاش لازمة تقريباً» لأنها بتتكسر مع كل refactor والـagent بيضيّع وقته يصلّحها. <strong>رأينا:<\/strong> ده رأي فريق واحد مش قاعدة، وشيل الـunit tests بالكامل مخاطرة. بس الفكرة الأساسية (mocks للخدمات الخارجية + e2e بتطلّع artifact يتراجع) هي بالظبط شغلك في الـAPI testing، ومع <bdi dir=\"ltr\">Rest Assured<\/bdi> + <bdi dir=\"ltr\">WireMock<\/bdi> تقدر تعمل نسخة منها.",
-       "detail": "التفاصيل: لكل تست فيه web server بـ<bdi dir=\"ltr\">FastAPI<\/bdi> بيقلّد كل الـAPI routes بتاعة الخدمات دي، والأبلكيشن وقت التست بيغيّر الـbase URLs بس. ورأيهم إن الـunit tests «بقت مالهاش لازمة تقريباً» لأنها بتتكسر مع كل refactor والـagent بيضيّع وقته يصلّحها. <strong>رأينا:<\/strong> ده رأي فريق واحد مش قاعدة، وشيل الـunit tests بالكامل مخاطرة. بس الفكرة الأساسية (mocks للخدمات الخارجية + e2e بتطلّع artifact يتراجع) هي بالظبط شغلك في الـAPI testing، ومع <bdi dir=\"ltr\">Rest Assured<\/bdi> + <bdi dir=\"ltr\">WireMock<\/bdi> تقدر تعمل نسخة منها.",
+       "titleHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> نشرت قصة <bdi dir=\"ltr\">Momentic<\/bdi>: «<bdi dir=\"ltr\">Mo<\/bdi>» QA engineer بالـAI، وتستات بتصلّح نفسها لما الـUI يتغيّر",
+       "summaryHtml": "قصة عميل رسمية على موقع <bdi dir=\"ltr\">OpenAI<\/bdi> (2 ديسمبر، وانتشرت على X امبارح): <bdi dir=\"ltr\">Momentic<\/bdi> اختبرت <strong>1.2 مليون commit<\/strong> وشغّلت أكتر من <strong>3.6 مليون تست<\/strong> من سبتمبر لنوفمبر، و«<bdi dir=\"ltr\">Mo<\/bdi>» اتشغّل في أكتر من 15 ألف session عند 2,400+ شركة. الفكرة: بدل الـselectors الثابتة، «intent-based verification»: تقول التست المفروض يعمل إيه والـagent يلاقي الطريق.",
+       "summary": "قصة عميل رسمية على موقع <bdi dir=\"ltr\">OpenAI<\/bdi> (2 ديسمبر، وانتشرت على X امبارح): <bdi dir=\"ltr\">Momentic<\/bdi> اختبرت <strong>1.2 مليون commit<\/strong> وشغّلت أكتر من <strong>3.6 مليون تست<\/strong> من سبتمبر لنوفمبر، و«<bdi dir=\"ltr\">Mo<\/bdi>» اتشغّل في أكتر من 15 ألف session عند 2,400+ شركة. الفكرة: بدل الـselectors الثابتة، «intent-based verification»: تقول التست المفروض يعمل إيه والـagent يلاقي الطريق.",
+       "detailHtml": "من الصفحة: فيه 3 agents أساسيين: <strong>AI Action<\/strong> (تديله هدف زي «log in بالـcredentials دي» ويمشي سواء الـflow 3 clicks أو 5)، و<strong>failure categorization<\/strong> (بيبص على screenshots والـlogs ويفرّق بين bug حقيقي وتغيير UI مقصود وoutage عند طرف تالت)، و<strong>autohealing<\/strong> بيحدّث التست لما التغيير يكون مقصود. <bdi dir=\"ltr\">Mo<\/bdi> بيعمل bug bash على web وmobile وdesktop ويرجّع bugs متكررة بخطوات وlogs وvideo، وممكن يحوّل الـbug لـregression test. وفي benchmark عاملاه هما (<bdi dir=\"ltr\">QA Bench<\/bdi>) بيقولوا <bdi dir=\"ltr\">Mo<\/bdi> لقى 4.6 أضعاف الـbugs اللي لقاها أحسن setup لـ<bdi dir=\"ltr\">Claude Code<\/bdi>. <strong>رأينا:<\/strong> ده benchmark من الشركة نفسها، فخده كإشارة مش حقيقة. <strong>المعنى ليك:<\/strong> الشغل اللي بيتأتمت هو كتابة وصيانة الـscripts؛ اللي بيفضل قيمته عالية هو تحديد «المفروض يحصل إيه» وتصنيف الفشل صح.",
+       "detail": "من الصفحة: فيه 3 agents أساسيين: <strong>AI Action<\/strong> (تديله هدف زي «log in بالـcredentials دي» ويمشي سواء الـflow 3 clicks أو 5)، و<strong>failure categorization<\/strong> (بيبص على screenshots والـlogs ويفرّق بين bug حقيقي وتغيير UI مقصود وoutage عند طرف تالت)، و<strong>autohealing<\/strong> بيحدّث التست لما التغيير يكون مقصود. <bdi dir=\"ltr\">Mo<\/bdi> بيعمل bug bash على web وmobile وdesktop ويرجّع bugs متكررة بخطوات وlogs وvideo، وممكن يحوّل الـbug لـregression test. وفي benchmark عاملاه هما (<bdi dir=\"ltr\">QA Bench<\/bdi>) بيقولوا <bdi dir=\"ltr\">Mo<\/bdi> لقى 4.6 أضعاف الـbugs اللي لقاها أحسن setup لـ<bdi dir=\"ltr\">Claude Code<\/bdi>. <strong>رأينا:<\/strong> ده benchmark من الشركة نفسها، فخده كإشارة مش حقيقة. <strong>المعنى ليك:<\/strong> الشغل اللي بيتأتمت هو كتابة وصيانة الـscripts؛ اللي بيفضل قيمته عالية هو تحديد «المفروض يحصل إيه» وتصنيف الفشل صح.",
        "sources": [
         {
+         "type": "official",
+         "href": "https://openai.com/business/customer-stories/momentic",
+         "url": "https://openai.com/business/customer-stories/momentic",
+         "label": "المصدر: الموقع الرسمي"
+        },
+        {
          "type": "x",
-         "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
-         "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+         "href": "https://x.com/wuweiweiwu/status/2128581313892421974",
+         "url": "https://x.com/wuweiweiwu/status/2128581313892421974",
          "label": "المصدر: X"
         }
        ],
-       "handle": "Voxyz_ai",
-       "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "handle": "wuweiweiwu",
+       "postUrl": "https://x.com/wuweiweiwu/status/2128581313892421974",
        "engagement": {
-        "likes": 629,
-        "reposts": 29,
-        "replies": 66,
-        "bookmarks": 1214
+        "likes": 42,
+        "reposts": 3,
+        "replies": 9,
+        "bookmarks": 6
        }
       },
       {
-       "titleHtml": "Pipeline شبه أوتوماتيك بالكامل: 6-10 agents ليل ونهار، والـbugs من الـproduction بتتحوّل PRs لوحدها",
-       "summaryHtml": "فريق صغير بيوصف الـsetup بتاعه: mac mini عليه 6-10 agents بيقروا tickets بـmilestones واضحة، وسيرفرين لـCI والـe2e، والـcrashes في الـproduction بتتبعت لقناة <bdi dir=\"ltr\">Slack<\/bdi> وagent بيلقطها ويفتح PR.",
-       "summary": "فريق صغير بيوصف الـsetup بتاعه: mac mini عليه 6-10 agents بيقروا tickets بـmilestones واضحة، وسيرفرين لـCI والـe2e، والـcrashes في الـproduction بتتبعت لقناة <bdi dir=\"ltr\">Slack<\/bdi> وagent بيلقطها ويفتح PR.",
-       "detailHtml": "التفاعل صغير (37 لايك) بس الوصف عملي. لاحظ إن الـe2e على سيرفرات منفصلة هي اللي ماسكة الجودة في الـpipeline ده كله.",
-       "detail": "التفاعل صغير (37 لايك) بس الوصف عملي. لاحظ إن الـe2e على سيرفرات منفصلة هي اللي ماسكة الجودة في الـpipeline ده كله.",
+       "titleHtml": "تنقل شغلك من <bdi dir=\"ltr\">Claude Code<\/bdi> لموديل تاني؟ الـsessions والـrules موجودة على الـdisk",
+       "summaryHtml": "بوست بيشرح إن <bdi dir=\"ltr\">Claude Code<\/bdi> بيحفظ الـsessions في <code>~/.claude/projects<\/code>، فتقدر تجمع الـrules والـskills والـMCP config وتنقلها لأداة تانية، ونصيحته ترفع <code>cleanupPeriodDays<\/code> عشان الـsessions القديمة متتمسحش.",
+       "summary": "بوست بيشرح إن <bdi dir=\"ltr\">Claude Code<\/bdi> بيحفظ الـsessions في <code>~/.claude/projects<\/code>، فتقدر تجمع الـrules والـskills والـMCP config وتنقلها لأداة تانية، ونصيحته ترفع <code>cleanupPeriodDays<\/code> عشان الـsessions القديمة متتمسحش.",
+       "detailHtml": "<strong>رأينا:<\/strong> العنوان فيه مبالغة، بس الفكرة العملية سليمة: خلّي الـrules والـskills بتاعتك ملفات portable مش مربوطة بأداة واحدة.",
+       "detail": "<strong>رأينا:<\/strong> العنوان فيه مبالغة، بس الفكرة العملية سليمة: خلّي الـrules والـskills بتاعتك ملفات portable مش مربوطة بأداة واحدة.",
        "sources": [
         {
          "type": "x",
-         "href": "https://x.com/jesse_vermeulen/status/2128313444139172087",
-         "url": "https://x.com/jesse_vermeulen/status/2128313444139172087",
+         "href": "https://x.com/Mr_Buzzoni/status/2128379456062693695",
+         "url": "https://x.com/Mr_Buzzoni/status/2128379456062693695",
          "label": "المصدر: X"
         }
        ],
-       "handle": "jesse_vermeulen",
-       "postUrl": "https://x.com/jesse_vermeulen/status/2128313444139172087",
+       "handle": "Mr_Buzzoni",
+       "postUrl": "https://x.com/Mr_Buzzoni/status/2128379456062693695",
        "engagement": {
-        "likes": 37,
-        "reposts": 0,
-        "replies": 7,
-        "bookmarks": 33
+        "likes": 45,
+        "reposts": 4,
+        "replies": 11,
+        "bookmarks": 47
        }
       }
      ]
@@ -1202,26 +1312,47 @@ code {
      "label": "Rules وprompts",
      "items": [
       {
-       "titleHtml": "قاعدتين في <bdi dir=\"ltr\">AGENTS.md<\/bdi>: «ماتكتبش unit tests بعد الكود» و«e2e تطلّع artifact يتراجع»",
-       "summaryHtml": "نفس البوست بتاع الـdigital twins بيقترح تضيف للـ<bdi dir=\"ltr\">AGENTS.md<\/bdi>: ماتكتبش unit tests بعد ما تكتب الكود، وفضّل الـE2E كوسيلة التحقق الأساسية، وفي آخر كل E2E طلّع artifact «قابل للتحقق ويتكرر».",
-       "summary": "نفس البوست بتاع الـdigital twins بيقترح تضيف للـ<bdi dir=\"ltr\">AGENTS.md<\/bdi>: ماتكتبش unit tests بعد ما تكتب الكود، وفضّل الـE2E كوسيلة التحقق الأساسية، وفي آخر كل E2E طلّع artifact «قابل للتحقق ويتكرر».",
-       "detailHtml": "<strong>خد منها الجزء التاني بس:<\/strong> «كل تست يطلّع artifact» (screenshot، response محفوظ، log) فكرة ممتازة لتقارير <bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">Appium<\/bdi>. أما منع الـunit tests فده قرار فريق مش best practice عام.",
-       "detail": "<strong>خد منها الجزء التاني بس:<\/strong> «كل تست يطلّع artifact» (screenshot، response محفوظ، log) فكرة ممتازة لتقارير <bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">Appium<\/bdi>. أما منع الـunit tests فده قرار فريق مش best practice عام.",
+       "titleHtml": "5 طبقات: <bdi dir=\"ltr\">CLAUDE.md<\/bdi> ← Skills ← Hooks ← Subagents ← Plugins",
+       "summaryHtml": "شرح بيقسّم إعداد <bdi dir=\"ltr\">Claude Code<\/bdi>: <bdi dir=\"ltr\">CLAUDE.md<\/bdi> هو الطبقة الوحيدة اللي «دايماً محمّلة» (قواعد المعمارية، التسمية، توقعات التستات)، وكل اللي بعدها بيتحمّل عند الحاجة: skills بالـdescription، وhooks على events، وsubagents لمهام منفصلة.",
+       "summary": "شرح بيقسّم إعداد <bdi dir=\"ltr\">Claude Code<\/bdi>: <bdi dir=\"ltr\">CLAUDE.md<\/bdi> هو الطبقة الوحيدة اللي «دايماً محمّلة» (قواعد المعمارية، التسمية، توقعات التستات)، وكل اللي بعدها بيتحمّل عند الحاجة: skills بالـdescription، وhooks على events، وsubagents لمهام منفصلة.",
+       "detailHtml": "<strong>المعنى ليك:<\/strong> حط «توقعات التستات» (مثلاً: كل endpoint جديد لازم له تست <bdi dir=\"ltr\">Rest Assured<\/bdi> للـ4xx) في <bdi dir=\"ltr\">CLAUDE.md<\/bdi>، والتفاصيل الطويلة في skill.",
+       "detail": "<strong>المعنى ليك:<\/strong> حط «توقعات التستات» (مثلاً: كل endpoint جديد لازم له تست <bdi dir=\"ltr\">Rest Assured<\/bdi> للـ4xx) في <bdi dir=\"ltr\">CLAUDE.md<\/bdi>، والتفاصيل الطويلة في skill.",
        "sources": [
         {
          "type": "x",
-         "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
-         "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+         "href": "https://x.com/free_ai_guides/status/2128519646207004852",
+         "url": "https://x.com/free_ai_guides/status/2128519646207004852",
          "label": "المصدر: X"
         }
        ],
-       "handle": "Voxyz_ai",
-       "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "handle": "free_ai_guides",
+       "postUrl": "https://x.com/free_ai_guides/status/2128519646207004852",
        "engagement": {
-        "likes": 629,
-        "reposts": 29,
-        "replies": 66,
-        "bookmarks": 1214
+        "likes": 17,
+        "reposts": 4,
+        "replies": 3,
+        "bookmarks": 35
+       }
+      },
+      {
+       "titleHtml": "خريطة لـ40 feature في <bdi dir=\"ltr\">Claude Code<\/bdi>، كل واحدة بلينك للـdocs الرسمية",
+       "summaryHtml": "من أول <bdi dir=\"ltr\">CLAUDE.md<\/bdi> و<bdi dir=\"ltr\">Plan mode<\/bdi> و<code>/rewind<\/code> لحد agents بتراجع وتشحن الـPRs، في 8 فصول، وكل لينك بيروح لـdocs <bdi dir=\"ltr\">Anthropic<\/bdi>.",
+       "summary": "من أول <bdi dir=\"ltr\">CLAUDE.md<\/bdi> و<bdi dir=\"ltr\">Plan mode<\/bdi> و<code>/rewind<\/code> لحد agents بتراجع وتشحن الـPRs، في 8 فصول، وكل لينك بيروح لـdocs <bdi dir=\"ltr\">Anthropic<\/bdi>.",
+       "sources": [
+        {
+         "type": "x",
+         "href": "https://x.com/EdgeFillAI/status/2128559564861878391",
+         "url": "https://x.com/EdgeFillAI/status/2128559564861878391",
+         "label": "المصدر: X"
+        }
+       ],
+       "handle": "EdgeFillAI",
+       "postUrl": "https://x.com/EdgeFillAI/status/2128559564861878391",
+       "engagement": {
+        "likes": 94,
+        "reposts": 3,
+        "replies": 5,
+        "bookmarks": 99
        }
       }
      ]
@@ -1232,79 +1363,83 @@ code {
    "id": "github",
    "label": "تريند GitHub",
    "kind": "github",
-   "noteHtml": "من <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending<\/bdi><\/a> (daily وweekly) والـGitHub search الساعة 8:20 صباح الخميس 3 ديسمبر (توقيت القاهرة)، والنجوم من <bdi dir=\"ltr\">GitHub API<\/bdi> في نفس الوقت. يوم هادي: أغلب الـtrending اتغطّى قبل كده (<bdi dir=\"ltr\">Claude-BugHunter<\/bdi> لسه الأول بـ1,595 نجمة النهارده، و<bdi dir=\"ltr\">superpowers<\/bdi> و<bdi dir=\"ltr\">CLI-Anything<\/bdi>…).",
+   "noteHtml": "من <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending<\/bdi><\/a> (daily وweekly) والـGitHub search الساعة 8:20 صباح الجمعة 4 ديسمبر (توقيت القاهرة)، والنجوم من <bdi dir=\"ltr\">GitHub API<\/bdi> في نفس الوقت. يوم هادي: الـdaily trending معظمه اتغطّى قبل كده (<bdi dir=\"ltr\">Claude-BugHunter<\/bdi> لسه الأول بـ1,422 نجمة النهارده، و<bdi dir=\"ltr\">superpowers<\/bdi> و<bdi dir=\"ltr\">CLI-Anything<\/bdi>…)، فركّزنا على repos جديدة صغيرة بس مفيدة للـtesting.",
    "items": [
     {
-     "titleHtml": "<bdi dir=\"ltr\">wrong-nebula/forma<\/bdi>",
-     "summaryHtml": "اتعمل امبارح وعدّى 1,700 نجمة: إعادة كتابة لـheadless <bdi dir=\"ltr\">Blender<\/bdi> بـ<bdi dir=\"ltr\">Rust<\/bdi> في حوالي 1.7MB، معمولة للـagents (CLI وMCP server وSKILL.md). مش testing، بس مثال واضح لاتجاه «أدوات مصممة للـagent من الأول».",
-     "summary": "اتعمل امبارح وعدّى 1,700 نجمة: إعادة كتابة لـheadless <bdi dir=\"ltr\">Blender<\/bdi> بـ<bdi dir=\"ltr\">Rust<\/bdi> في حوالي 1.7MB، معمولة للـagents (CLI وMCP server وSKILL.md). مش testing، بس مثال واضح لاتجاه «أدوات مصممة للـagent من الأول».",
+     "titleHtml": "<bdi dir=\"ltr\">kasonye/browser-pilot<\/bdi>",
+     "summaryHtml": "محرك QA للمتصفح وMCP server للـcoding agents، مبني على <bdi dir=\"ltr\">CDP<\/bdi> و<bdi dir=\"ltr\">WebDriver BiDi<\/bdi> من غير <bdi dir=\"ltr\">Playwright<\/bdi>. بيتحقق إن الـclick «عمل أثر» فعلاً، وبيلقط الـsoft errors زي HTTP 200 والـbody فيه <code>success: false<\/code>.",
+     "summary": "محرك QA للمتصفح وMCP server للـcoding agents، مبني على <bdi dir=\"ltr\">CDP<\/bdi> و<bdi dir=\"ltr\">WebDriver BiDi<\/bdi> من غير <bdi dir=\"ltr\">Playwright<\/bdi>. بيتحقق إن الـclick «عمل أثر» فعلاً، وبيلقط الـsoft errors زي HTTP 200 والـbody فيه <code>success: false<\/code>.",
+     "detailHtml": "اتعمل 2 ديسمبر. <strong>المعنى ليك:<\/strong> النقطة اللي بيحلها (الـdriver يقول Success والـclick ما عملش حاجة) هي false positives بتشوفها في Selenium كل يوم.",
+     "detail": "اتعمل 2 ديسمبر. <strong>المعنى ليك:<\/strong> النقطة اللي بيحلها (الـdriver يقول Success والـclick ما عملش حاجة) هي false positives بتشوفها في Selenium كل يوم.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/wrong-nebula/forma",
-       "url": "https://github.com/wrong-nebula/forma",
+       "href": "https://github.com/kasonye/browser-pilot",
+       "url": "https://github.com/kasonye/browser-pilot",
        "label": "المصدر: GitHub"
       }
      ],
-     "stars": 1773
+     "stars": 160
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">alibaba/open-code-review<\/bdi>",
-     "summaryHtml": "أداة code review هجين: pipelines ثابتة (deterministic) + LLM agent وتعليقات على مستوى السطر. في الـweekly trending (+1,678 نجمة الأسبوع ده). الفكرة اللي تهمك: الـchecks الثابتة بتمسك المضمون، والـLLM للباقي.",
-     "summary": "أداة code review هجين: pipelines ثابتة (deterministic) + LLM agent وتعليقات على مستوى السطر. في الـweekly trending (+1,678 نجمة الأسبوع ده). الفكرة اللي تهمك: الـchecks الثابتة بتمسك المضمون، والـLLM للباقي.",
+     "titleHtml": "<bdi dir=\"ltr\">pierridotite/explore-compile-replay<\/bdi>",
+     "summaryHtml": "الـagent يستكشف الأبلكيشن مرة واحدة، واللي عمله يتحوّل لتست عادي (<bdi dir=\"ltr\">Maestro<\/bdi> flow للموبايل حالياً) بيتشغّل في الـCI من غير موديل ولا tokens.",
+     "summary": "الـagent يستكشف الأبلكيشن مرة واحدة، واللي عمله يتحوّل لتست عادي (<bdi dir=\"ltr\">Maestro<\/bdi> flow للموبايل حالياً) بيتشغّل في الـCI من غير موديل ولا tokens.",
+     "detailHtml": "لما step يتكسر، الـagent يقترح action جديد والـ«repair» مسموحله يغيّر طريقة إيجاد العنصر بس، عمره ما يغيّر الـcheck نفسه. مشروع صغير ولسه early draft، بس الـpattern مهم.",
+     "detail": "لما step يتكسر، الـagent يقترح action جديد والـ«repair» مسموحله يغيّر طريقة إيجاد العنصر بس، عمره ما يغيّر الـcheck نفسه. مشروع صغير ولسه early draft، بس الـpattern مهم.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/alibaba/open-code-review",
-       "url": "https://github.com/alibaba/open-code-review",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 57940
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">p-e-w/heretic<\/bdi>",
-     "summaryHtml": "أداة بتعدّل سلوك language models من غير training (تقليل الـsycophancy والـslop وغيره). من أعلى الـrepos صعوداً في trending Python النهارده.",
-     "summary": "أداة بتعدّل سلوك language models من غير training (تقليل الـsycophancy والـslop وغيره). من أعلى الـrepos صعوداً في trending Python النهارده.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/p-e-w/heretic",
-       "url": "https://github.com/p-e-w/heretic",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 45139,
-     "starsToday": 497
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">agentscope-ai/agentscope<\/bdi>",
-     "summaryHtml": "<bdi dir=\"ltr\">AgentScope 2.0<\/bdi>: framework للـagents شعاره «agents تقدر تشوفها وتفهمها وتثق فيها»، فيه <bdi dir=\"ltr\">TeamPipeline<\/bdi> وSOPs. ظهر في trending Python.",
-     "summary": "<bdi dir=\"ltr\">AgentScope 2.0<\/bdi>: framework للـagents شعاره «agents تقدر تشوفها وتفهمها وتثق فيها»، فيه <bdi dir=\"ltr\">TeamPipeline<\/bdi> وSOPs. ظهر في trending Python.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/agentscope-ai/agentscope",
-       "url": "https://github.com/agentscope-ai/agentscope",
-       "label": "المصدر: GitHub"
-      }
-     ],
-     "stars": 37090,
-     "starsToday": 65
-    },
-    {
-     "titleHtml": "<bdi dir=\"ltr\">test-zeus-ai/testzeus-hearth<\/bdi>",
-     "summaryHtml": "جديد (اتعمل 1 ديسمبر) ولسه صغير: device/browser farm مفتوح المصدر على Kubernetes، URL واحد لـ<bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> Grid و<bdi dir=\"ltr\">Appium<\/bdi>. لقيناه من GitHub search مش من trending.",
-     "summary": "جديد (اتعمل 1 ديسمبر) ولسه صغير: device/browser farm مفتوح المصدر على Kubernetes، URL واحد لـ<bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> Grid و<bdi dir=\"ltr\">Appium<\/bdi>. لقيناه من GitHub search مش من trending.",
-     "sources": [
-      {
-       "type": "github",
-       "href": "https://github.com/test-zeus-ai/testzeus-hearth",
-       "url": "https://github.com/test-zeus-ai/testzeus-hearth",
+       "href": "https://github.com/pierridotite/explore-compile-replay",
+       "url": "https://github.com/pierridotite/explore-compile-replay",
        "label": "المصدر: GitHub"
       }
      ],
      "stars": 10
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">plune-ai/cairn<\/bdi>",
+     "summaryHtml": "QA agent مفتوح بيدخل الأبلكيشن ويصمّم test cases بتقنيات <bdi dir=\"ltr\">ISO/IEC/IEEE 29119-4<\/bdi> (EP وBVA وdecision table وstate transition)، ويكتب تستات <bdi dir=\"ltr\">Playwright<\/bdi> ويصلّحها، ويسيب الحالات الخطر (security، actions مش reversible) لإنسان.",
+     "summary": "QA agent مفتوح بيدخل الأبلكيشن ويصمّم test cases بتقنيات <bdi dir=\"ltr\">ISO/IEC/IEEE 29119-4<\/bdi> (EP وBVA وdecision table وstate transition)، ويكتب تستات <bdi dir=\"ltr\">Playwright<\/bdi> ويصلّحها، ويسيب الحالات الخطر (security، actions مش reversible) لإنسان.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/plune-ai/cairn",
+       "url": "https://github.com/plune-ai/cairn",
+       "label": "المصدر: GitHub"
+      }
+     ],
+     "stars": 37
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">jiwoochris/artex-global<\/bdi>",
+     "summaryHtml": "framework لـpenetration testing أوتوماتيك بـLLM multi-agent، النسخة الإنجليزية من ARTEX، وفي الـweekly trending.",
+     "summary": "framework لـpenetration testing أوتوماتيك بـLLM multi-agent، النسخة الإنجليزية من ARTEX، وفي الـweekly trending.",
+     "detailHtml": "استخدمه على أنظمة مصرّح لك تختبرها بس (الـREADME نفسه بيأكد على كده).",
+     "detail": "استخدمه على أنظمة مصرّح لك تختبرها بس (الـREADME نفسه بيأكد على كده).",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/jiwoochris/artex-global",
+       "url": "https://github.com/jiwoochris/artex-global",
+       "label": "المصدر: GitHub"
+      }
+     ],
+     "stars": 5869
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">anthropics/skills<\/bdi> · <bdi dir=\"ltr\">skill-creator<\/bdi>",
+     "summaryHtml": "الـrepo الرسمي للـAgent Skills، وجواه skill بتكتب skills وتختبرها بـeval loop.",
+     "summary": "الـrepo الرسمي للـAgent Skills، وجواه skill بتكتب skills وتختبرها بـeval loop.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+       "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+       "label": "المصدر: GitHub"
+      }
+     ],
+     "stars": 204135
     }
    ]
   },
@@ -1314,210 +1449,173 @@ code {
    "kind": "tool",
    "items": [
     {
-     "titleHtml": "<bdi dir=\"ltr\">Digital twins<\/bdi> للخدمات الخارجية في تستات الـe2e",
-     "summaryHtml": "بدل ما الـe2e تكلّم <bdi dir=\"ltr\">Stripe<\/bdi> أو <bdi dir=\"ltr\">Gmail<\/bdi> الحقيقيين، server صغير بيقلّد الـroutes بتاعتهم والأبلكيشن بيغيّر الـbase URL وقت التست. ده نفس مبدأ الـservice virtualization، بس متطبّق عشان الـagents تقدر تثبت إن شغلها سليم.",
-     "summary": "بدل ما الـe2e تكلّم <bdi dir=\"ltr\">Stripe<\/bdi> أو <bdi dir=\"ltr\">Gmail<\/bdi> الحقيقيين، server صغير بيقلّد الـroutes بتاعتهم والأبلكيشن بيغيّر الـbase URL وقت التست. ده نفس مبدأ الـservice virtualization، بس متطبّق عشان الـagents تقدر تثبت إن شغلها سليم.",
+     "titleHtml": "من selectors لـ«intent»: تستات بتصلّح نفسها وQA agent بيعمل bug bash",
+     "summaryHtml": "<bdi dir=\"ltr\">Momentic<\/bdi>: agent يفرّق بين bug حقيقي وتغيير UI مقصود وoutage، وagent يحدّث التست لما التغيير مقصود. ده الاتجاه اللي الأدوات رايحاله.",
+     "summary": "<bdi dir=\"ltr\">Momentic<\/bdi>: agent يفرّق بين bug حقيقي وتغيير UI مقصود وoutage، وagent يحدّث التست لما التغيير مقصود. ده الاتجاه اللي الأدوات رايحاله.",
      "sources": [
       {
-       "type": "x",
-       "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
-       "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
-       "label": "المصدر: X"
+       "type": "official",
+       "href": "https://openai.com/business/customer-stories/momentic",
+       "url": "https://openai.com/business/customer-stories/momentic",
+       "label": "المصدر: الموقع الرسمي"
       }
-     ],
-     "handle": "Voxyz_ai",
-     "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
-     "engagement": {
-      "likes": 629,
-      "reposts": 29,
-      "replies": 66,
-      "bookmarks": 1214
-     }
+     ]
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">TestZeus Hearth<\/bdi>: grid واحد لـ<bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Appium<\/bdi>",
-     "summaryHtml": "Helm chart واحد وبعدها كل تستات <bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Appium<\/bdi> (iOS simulators وAndroid emulators) بتشاور على URL واحد، مع video لكل session وUI تشوف فيه الـsession live. بيقدّم نفسه كبديل مجاني لـ<bdi dir=\"ltr\">BrowserStack<\/bdi> و<bdi dir=\"ltr\">Sauce Labs<\/bdi>، ومن نفس الناس اللي عاملين <bdi dir=\"ltr\">Hercules<\/bdi> QA agent.",
-     "summary": "Helm chart واحد وبعدها كل تستات <bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Appium<\/bdi> (iOS simulators وAndroid emulators) بتشاور على URL واحد، مع video لكل session وUI تشوف فيه الـsession live. بيقدّم نفسه كبديل مجاني لـ<bdi dir=\"ltr\">BrowserStack<\/bdi> و<bdi dir=\"ltr\">Sauce Labs<\/bdi>، ومن نفس الناس اللي عاملين <bdi dir=\"ltr\">Hercules<\/bdi> QA agent.",
-     "detailHtml": "تنبيه: بيبعت telemetry افتراضياً (ممكن تقفلها بـ<code>--no-telemetry<\/code>)، والمشروع عمره يومين و10 نجوم بس، فجرّبه local مش في الـproduction CI.",
-     "detail": "تنبيه: بيبعت telemetry افتراضياً (ممكن تقفلها بـ<code>--no-telemetry<\/code>)، والمشروع عمره يومين و10 نجوم بس، فجرّبه local مش في الـproduction CI.",
+     "titleHtml": "بحث: «صح محلياً، غلط على مستوى النظام»: 95 defect الناس اضطرت تمسكها في نظام كتبته agents",
+     "summaryHtml": "ورقة على arXiv (2 ديسمبر، poster في APSEC 2026): تتبّعوا 95 defect في 57 commit كتبتها coding agents في نظام شغّال فعلاً، و<strong>أقلية بس منهم التستات الأوتوماتيك مسكتها<\/strong>. نوعين بارزين: أجزاء النظام مختلفة على مين «مصدر الحقيقة» للداتا، وتغييرات ما اتنقلتش لكل الأماكن اللي محتاجاها.",
+     "summary": "ورقة على arXiv (2 ديسمبر، poster في APSEC 2026): تتبّعوا 95 defect في 57 commit كتبتها coding agents في نظام شغّال فعلاً، و<strong>أقلية بس منهم التستات الأوتوماتيك مسكتها<\/strong>. نوعين بارزين: أجزاء النظام مختلفة على مين «مصدر الحقيقة» للداتا، وتغييرات ما اتنقلتش لكل الأماكن اللي محتاجاها.",
+     "detailHtml": "<strong>تحفّظ:<\/strong> 3 صفحات على نظام واحد. <strong>المعنى ليك:<\/strong> كل جزء لوحده بيعدّي تستاته، والغلط بيظهر في التكامل؛ وده بالظبط مكان الـtester اللي بيفكر في الـsystem كله (UI vs API vs DB).",
+     "detail": "<strong>تحفّظ:<\/strong> 3 صفحات على نظام واحد. <strong>المعنى ليك:<\/strong> كل جزء لوحده بيعدّي تستاته، والغلط بيظهر في التكامل؛ وده بالظبط مكان الـtester اللي بيفكر في الـsystem كله (UI vs API vs DB).",
+     "sources": [
+      {
+       "type": "news",
+       "href": "https://arxiv.org/abs/2612.04234",
+       "url": "https://arxiv.org/abs/2612.04234",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "نتايج <bdi dir=\"ltr\">Cypress Cloud<\/bdi> و<bdi dir=\"ltr\">BrowserStack<\/bdi> جوه <bdi dir=\"ltr\">GitHub Copilot<\/bdi>",
+     "summaryHtml": "الـagent يقرا فشل التست من المصدر ويصلّح في نفس الـsession.",
+     "summary": "الـagent يقرا فشل التست من المصدر ويصلّح في نفس الـsession.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+       "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+       "label": "المصدر: الموقع الرسمي"
+      }
+     ]
+    },
+    {
+     "titleHtml": "<bdi dir=\"ltr\">Cairn<\/bdi>: test design بتقنيات الـISTQB قبل الكود",
+     "summaryHtml": "وضع <code>design<\/code> بيطلّع test cases كـMarkdown (ATC للأوتوماتيك وMTC للـmanual) قبل ما يكتب أي كود، وبعدين <code>automate<\/code> بيكتب <bdi dir=\"ltr\">Playwright<\/bdi> للمعتمد بس.",
+     "summary": "وضع <code>design<\/code> بيطلّع test cases كـMarkdown (ATC للأوتوماتيك وMTC للـmanual) قبل ما يكتب أي كود، وبعدين <code>automate<\/code> بيكتب <bdi dir=\"ltr\">Playwright<\/bdi> للمعتمد بس.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/test-zeus-ai/testzeus-hearth",
-       "url": "https://github.com/test-zeus-ai/testzeus-hearth",
+       "href": "https://github.com/plune-ai/cairn",
+       "url": "https://github.com/plune-ai/cairn",
        "label": "المصدر: GitHub"
       }
      ]
     },
     {
-     "titleHtml": "<bdi dir=\"ltr\">QyrusAI Assure Plugin<\/bdi>: تستات تتعمل مرة وتتعاد من غير ما الـagent يحرق tokens",
-     "summaryHtml": "Plugin للـcoding agents بيخلّي التست (web وmobile وAPI) يتحفظ ويتشغّل تاني بدل ما الـagent يعيد بناه كل مرة. الأرقام المنشورة مقارنة بـ<bdi dir=\"ltr\">Playwright MCP<\/bdi>: 75% tokens أقل لكل خطوة browser، و97% أقل على 10 مرات تشغيل لنفس التست.",
-     "summary": "Plugin للـcoding agents بيخلّي التست (web وmobile وAPI) يتحفظ ويتشغّل تاني بدل ما الـagent يعيد بناه كل مرة. الأرقام المنشورة مقارنة بـ<bdi dir=\"ltr\">Playwright MCP<\/bdi>: 75% tokens أقل لكل خطوة browser، و97% أقل على 10 مرات تشغيل لنفس التست.",
-     "detailHtml": "دي أرقام الشركة نفسها ومعاها مسابقة بجوايز، فخدها كإشارة مش benchmark مستقل. الفكرة نفسها صح: «agent يكتشف، وscript ثابت يعيد».",
-     "detail": "دي أرقام الشركة نفسها ومعاها مسابقة بجوايز، فخدها كإشارة مش benchmark مستقل. الفكرة نفسها صح: «agent يكتشف، وscript ثابت يعيد».",
+     "titleHtml": "«استكشف مرة، شغّل للأبد من غير موديل»",
+     "summaryHtml": "pattern بيحل مشكلة إن الـagents بطيئة وغالية ومش deterministic في الـCI: الـagent يستكشف، والنتيجة تبقى تست <bdi dir=\"ltr\">Maestro<\/bdi> ثابت.",
+     "summary": "pattern بيحل مشكلة إن الـagents بطيئة وغالية ومش deterministic في الـCI: الـagent يستكشف، والنتيجة تبقى تست <bdi dir=\"ltr\">Maestro<\/bdi> ثابت.",
      "sources": [
       {
-       "type": "x",
-       "href": "https://x.com/QyrusAI/status/2128104528243311042",
-       "url": "https://x.com/QyrusAI/status/2128104528243311042",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "x",
-       "href": "https://x.com/nrqa__/status/2128216582887489622",
-       "url": "https://x.com/nrqa__/status/2128216582887489622",
-       "label": "المصدر: X"
+       "type": "github",
+       "href": "https://github.com/pierridotite/explore-compile-replay",
+       "url": "https://github.com/pierridotite/explore-compile-replay",
+       "label": "المصدر: GitHub"
       }
-     ],
-     "handle": "QyrusAI",
-     "postUrl": "https://x.com/QyrusAI/status/2128104528243311042",
-     "engagement": {
-      "likes": 19,
-      "reposts": 4,
-      "replies": 12,
-      "bookmarks": 12
-     }
+     ]
     },
     {
-     "titleHtml": "الـagents بتفتح PRs بنفسها: الـreview والـverification بقوا شغلانة",
-     "summaryHtml": "<bdi dir=\"ltr\">dots<\/bdi> بقت بتعمل triage للـbugs وتكتب وتختبر fixes وتفتح PRs، و<bdi dir=\"ltr\">Claude Code<\/bdi> بقى بيحمّل skills الـrepo في الـcloud sessions. كل ده بيزوّد عدد الـPRs اللي محتاجة حد يتأكد منها.",
-     "summary": "<bdi dir=\"ltr\">dots<\/bdi> بقت بتعمل triage للـbugs وتكتب وتختبر fixes وتفتح PRs، و<bdi dir=\"ltr\">Claude Code<\/bdi> بقى بيحمّل skills الـrepo في الـcloud sessions. كل ده بيزوّد عدد الـPRs اللي محتاجة حد يتأكد منها.",
+     "titleHtml": "<bdi dir=\"ltr\">browser-pilot<\/bdi>: «NO_EFFECT click verifier»",
+     "summaryHtml": "بيمسك الـclick اللي اتبعت بس ما عملش أثر، والـHTTP 200 اللي جواه error.",
+     "summary": "بيمسك الـclick اللي اتبعت بس ما عملش أثر، والـHTTP 200 اللي جواه error.",
      "sources": [
       {
-       "type": "official",
-       "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-       "label": "المصدر: الموقع الرسمي"
-      },
-      {
-       "type": "x",
-       "href": "https://x.com/OpenAIDevs/status/2128148538475552819",
-       "url": "https://x.com/OpenAIDevs/status/2128148538475552819",
-       "label": "المصدر: X"
-      },
-      {
-       "type": "official",
-       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-       "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-       "label": "المصدر: الموقع الرسمي"
+       "type": "github",
+       "href": "https://github.com/kasonye/browser-pilot",
+       "url": "https://github.com/kasonye/browser-pilot",
+       "label": "المصدر: GitHub"
       }
-     ],
-     "handle": "OpenAIDevs",
-     "postUrl": "https://x.com/OpenAIDevs/status/2128148538475552819",
-     "engagement": {
-      "likes": 875,
-      "reposts": 30,
-      "replies": 101,
-      "bookmarks": 58
-     }
+     ]
     }
    ]
   },
   {
    "id": "market",
    "label": "اتجاه سوق الشغل",
-   "noteHtml": "الخلاصة: الأرقام الجديدة متفقة إن الـAI لسه مش بيمسح وظائف بالجملة، بس الضغط على الـentry level، والطلب بيروح لـ<strong>evals وagents وAPI + AI<\/strong>، وفي مصر فيه إعلانات «QA للـAI» حتى للـjunior. <strong>ركّز على حاجة واحدة:<\/strong> اعمل eval صغير لـfeature فيها LLM (golden dataset + assertions) وحطه في الـCV جنب الـAPI testing.",
+   "noteHtml": "الخلاصة: الأرقام الجديدة بتقول إن «استخدام الـAI» لوحده مش ميزة (30% بس من أصحاب الشغل شايفينه مهم جداً)، الميزة إنك <strong>توجّهه وتتحقق من نتيجته<\/strong>، ووظايف QA اللي بتذكر AI (12.9%) أعلى seniority وبتطلب <bdi dir=\"ltr\">Playwright<\/bdi> و<bdi dir=\"ltr\">Python<\/bdi>، وحتى في القاهرة الإعلانات بتطلب <bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">Appium<\/bdi>/<bdi dir=\"ltr\">Rest Assured<\/bdi> + «اختبار AI». <strong>ركّز على حاجة واحدة:<\/strong> اعمل مشروع صغير يوري إنك بتمسك أخطاء الـAI (eval لـchatbot أو تستات تكامل على كود كتبه agent) وحطه في الـCV.",
    "items": [
     {
-     "titleHtml": "OECD + Goldman: الـAI لسه مش بيقلل الوظائف كتير… بس لما بيقلل، الـjunior هو اللي بيدفع التمن",
-     "summaryHtml": "تقرير <bdi dir=\"ltr\">OECD<\/bdi> (1 ديسمبر، 8000+ employer و22000+ عامل في 13 دولة): 11% بس من الشركات اللي بتستخدم AI قللت عدد الموظفين، و39% زوّدت. بس لما الـAI يكون له دور في التخفيض، 47% بيقولوا إن الـearly-career اتأثروا أكتر (قصاد 9% العكس). و<bdi dir=\"ltr\">Goldman Sachs<\/bdi> (2 ديسمبر) بتعد 208 ألف layoff منسوبين للـAI من مايو 2023، والبطالة عند شباب التك أعلى من متوسط التك.",
-     "summary": "تقرير <bdi dir=\"ltr\">OECD<\/bdi> (1 ديسمبر، 8000+ employer و22000+ عامل في 13 دولة): 11% بس من الشركات اللي بتستخدم AI قللت عدد الموظفين، و39% زوّدت. بس لما الـAI يكون له دور في التخفيض، 47% بيقولوا إن الـearly-career اتأثروا أكتر (قصاد 9% العكس). و<bdi dir=\"ltr\">Goldman Sachs<\/bdi> (2 ديسمبر) بتعد 208 ألف layoff منسوبين للـAI من مايو 2023، والبطالة عند شباب التك أعلى من متوسط التك.",
-     "detailHtml": "كمان في OECD: اللي مش بيستخدموا الـAI بقوا أكتر قلقاً على شغلهم من اللي بيستخدموه. <strong>المعنى ليك:<\/strong> وانت مش junior، الخطر عليك أقل، بس الميزة الحقيقية إنك تبقى «مستخدم ثقيل» للـAI في الـtesting وبتوري ده بأمثلة.",
-     "detail": "كمان في OECD: اللي مش بيستخدموا الـAI بقوا أكتر قلقاً على شغلهم من اللي بيستخدموه. <strong>المعنى ليك:<\/strong> وانت مش junior، الخطر عليك أقل، بس الميزة الحقيقية إنك تبقى «مستخدم ثقيل» للـAI في الـtesting وبتوري ده بأمثلة.",
+     "titleHtml": "Gallup: «استخدام أدوات الـAI» آخر مهارة في ترتيب أصحاب الشغل للـentry level… والـcritical thinking أصعب حاجة يلاقوها",
+     "summaryHtml": "استطلاع <bdi dir=\"ltr\">Lumina Foundation<\/bdi> و<bdi dir=\"ltr\">Gallup<\/bdi> (نُشر 1 ديسمبر، 2,500 صاحب قرار توظيف في أمريكا): 30% بس قالوا استخدام أدوات الـAI «مهم جداً»، مقابل 83% للتواصل و68% للـcritical thinking. و48% قالوا صعب يلاقوا entry level شاطر في الـcritical thinking. واللي قالوا الـAI غيّر طلباتهم وصفوا اللي عايزينه: حد «يوجّه الـAI ويتأكد من دقة النتيجة».",
+     "summary": "استطلاع <bdi dir=\"ltr\">Lumina Foundation<\/bdi> و<bdi dir=\"ltr\">Gallup<\/bdi> (نُشر 1 ديسمبر، 2,500 صاحب قرار توظيف في أمريكا): 30% بس قالوا استخدام أدوات الـAI «مهم جداً»، مقابل 83% للتواصل و68% للـcritical thinking. و48% قالوا صعب يلاقوا entry level شاطر في الـcritical thinking. واللي قالوا الـAI غيّر طلباتهم وصفوا اللي عايزينه: حد «يوجّه الـAI ويتأكد من دقة النتيجة».",
+     "detailHtml": "في قطاع الـinformation النسبة 46% مقابل 23% في التعليم والصحة. وأصحاب الشغل اللي قالوا الـAI زوّد توظيف الـentry level (34%) أكتر من اللي قالوا قلّله (23%). <strong>المعنى ليك:<\/strong> «بستخدم ChatGPT» مش ميزة في الـCV؛ الميزة إنك تثبت إنك بتتحقق من مخرجات الـAI وتمسك أخطاءه، وده شغل الـtester أصلاً.",
+     "detail": "في قطاع الـinformation النسبة 46% مقابل 23% في التعليم والصحة. وأصحاب الشغل اللي قالوا الـAI زوّد توظيف الـentry level (34%) أكتر من اللي قالوا قلّله (23%). <strong>المعنى ليك:<\/strong> «بستخدم ChatGPT» مش ميزة في الـCV؛ الميزة إنك تثبت إنك بتتحقق من مخرجات الـAI وتمسك أخطاءه، وده شغل الـtester أصلاً.",
+     "sources": [
+      {
+       "type": "news",
+       "href": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx",
+       "url": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "QA Job Board: 12.9% من وظايف الـQA بتذكر AI/LLM، والوظايف دي أعلى seniority وبتطلب Playwright أكتر",
+     "summaryHtml": "تحليل 2 ديسمبر: 150 من 1,166 وظيفة QA بتذكر LLM أو GenAI أو منتج AI. ونوعين: «تختبر features فيها AI» (prompts، eval sets، hallucinations) و«تستخدم AI عشان تختبر أسرع» (agents بتعمل triage للفشل، <bdi dir=\"ltr\">Playwright<\/bdi> بمساعد). <bdi dir=\"ltr\">Playwright<\/bdi> موجود في 52.2% من وظايف الـAI testing مقابل 19.6% في الباقي، و<bdi dir=\"ltr\">Python<\/bdi> 42.4% مقابل 21.2%.",
+     "summary": "تحليل 2 ديسمبر: 150 من 1,166 وظيفة QA بتذكر LLM أو GenAI أو منتج AI. ونوعين: «تختبر features فيها AI» (prompts، eval sets، hallucinations) و«تستخدم AI عشان تختبر أسرع» (agents بتعمل triage للفشل، <bdi dir=\"ltr\">Playwright<\/bdi> بمساعد). <bdi dir=\"ltr\">Playwright<\/bdi> موجود في 52.2% من وظايف الـAI testing مقابل 19.6% في الباقي، و<bdi dir=\"ltr\">Python<\/bdi> 42.4% مقابل 21.2%.",
+     "detailHtml": "لسه <bdi dir=\"ltr\">Selenium<\/bdi> (332 وظيفة) و<bdi dir=\"ltr\">Playwright<\/bdi> (293) أكتر بكتير من الـAI كمهارة. <strong>المعنى ليك:<\/strong> خبرتك في الـautomation هي الأساس؛ الإضافة اللي بتفتح الوظايف الأعلى هي «إزاي تختبر output مش ثابت» + <bdi dir=\"ltr\">Playwright<\/bdi>/<bdi dir=\"ltr\">Python<\/bdi>.",
+     "detail": "لسه <bdi dir=\"ltr\">Selenium<\/bdi> (332 وظيفة) و<bdi dir=\"ltr\">Playwright<\/bdi> (293) أكتر بكتير من الـAI كمهارة. <strong>المعنى ليك:<\/strong> خبرتك في الـautomation هي الأساس؛ الإضافة اللي بتفتح الوظايف الأعلى هي «إزاي تختبر output مش ثابت» + <bdi dir=\"ltr\">Playwright<\/bdi>/<bdi dir=\"ltr\">Python<\/bdi>.",
+     "sources": [
+      {
+       "type": "news",
+       "href": "https://www.qajobboard.com/blog/ai-testing-jobs-2026",
+       "url": "https://www.qajobboard.com/blog/ai-testing-jobs-2026",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "القاهرة: <bdi dir=\"ltr\">Capgemini<\/bdi> بتدوّر على «AI Automation Test Engineer» بنفس الـstack بتاعك",
+     "summaryHtml": "إعلان منشور 2 ديسمبر: 2-6 سنين خبرة، <bdi dir=\"ltr\">Selenium<\/bdi> أو <bdi dir=\"ltr\">Playwright<\/bdi> أو <bdi dir=\"ltr\">Appium<\/bdi>، و<bdi dir=\"ltr\">Rest Assured<\/bdi> أو Postman للـAPI، وتختبر «تطبيقات وAPIs بتعتمد على الـAI»، والخبرة في GenAI «ميزة».",
+     "summary": "إعلان منشور 2 ديسمبر: 2-6 سنين خبرة، <bdi dir=\"ltr\">Selenium<\/bdi> أو <bdi dir=\"ltr\">Playwright<\/bdi> أو <bdi dir=\"ltr\">Appium<\/bdi>، و<bdi dir=\"ltr\">Rest Assured<\/bdi> أو Postman للـAPI، وتختبر «تطبيقات وAPIs بتعتمد على الـAI»، والخبرة في GenAI «ميزة».",
+     "detailHtml": "<strong>المعنى ليك:<\/strong> ده إثبات محلي إن السوق في مصر بيطلب خبرتك الحالية (<bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">Appium<\/bdi>/<bdi dir=\"ltr\">Rest Assured<\/bdi>) بالظبط، والفرق الوحيد هو «اختبار حاجة فيها AI».",
+     "detail": "<strong>المعنى ليك:<\/strong> ده إثبات محلي إن السوق في مصر بيطلب خبرتك الحالية (<bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">Appium<\/bdi>/<bdi dir=\"ltr\">Rest Assured<\/bdi>) بالظبط، والفرق الوحيد هو «اختبار حاجة فيها AI».",
+     "sources": [
+      {
+       "type": "news",
+       "href": "https://careers.capgemini.com/job/Cairo-AI-Automation-Test-Engineer/1444249833/",
+       "url": "https://careers.capgemini.com/job/Cairo-AI-Automation-Test-Engineer/1444249833/",
+       "label": "المصدر: خبر"
+      }
+     ]
+    },
+    {
+     "titleHtml": "رئيس <bdi dir=\"ltr\">Antigravity<\/bdi> في Google: «الـagent موثوق بقد الـfeedback loops اللي بتديهاله»",
+     "summaryHtml": "حوار على مدونة <bdi dir=\"ltr\">Google<\/bdi> (30 نوفمبر) مع <bdi dir=\"ltr\">Varun Mohan<\/bdi>: الفرق اللي بتكسب أكتر من الـagents هي اللي بتستثمر في إن الكود «قابل للتحقق»: تستات سريعة وdeterministic، وبيئات تست معزولة، وsignals واضحة. «لو الـtest suite بياخد 45 دقيقة أو البيئات هشة، الـagents مش هتقدر تصحّح نفسها».",
+     "summary": "حوار على مدونة <bdi dir=\"ltr\">Google<\/bdi> (30 نوفمبر) مع <bdi dir=\"ltr\">Varun Mohan<\/bdi>: الفرق اللي بتكسب أكتر من الـagents هي اللي بتستثمر في إن الكود «قابل للتحقق»: تستات سريعة وdeterministic، وبيئات تست معزولة، وsignals واضحة. «لو الـtest suite بياخد 45 دقيقة أو البيئات هشة، الـagents مش هتقدر تصحّح نفسها».",
+     "detailHtml": "وكمان بيوصف verifier agents «بتشغّل التستات وبتتحدّى الـdiffs». <strong>المعنى ليك:<\/strong> ده وصف شغل SDET بالظبط: suite سريع ومستقر يبقى هو اللي الـagents بتعتمد عليه. الـflaky tests بقت مشكلة بتعطّل الـagents مش البشر بس.",
+     "detail": "وكمان بيوصف verifier agents «بتشغّل التستات وبتتحدّى الـdiffs». <strong>المعنى ليك:<\/strong> ده وصف شغل SDET بالظبط: suite سريع ومستقر يبقى هو اللي الـagents بتعتمد عليه. الـflaky tests بقت مشكلة بتعطّل الـagents مش البشر بس.",
      "sources": [
       {
        "type": "official",
-       "href": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
-       "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
-       "label": "المصدر: الموقع الرسمي"
-      },
-      {
-       "type": "news",
-       "href": "https://ca.finance.yahoo.com/news/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-       "url": "https://ca.finance.yahoo.com/news/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-       "label": "المصدر: خبر"
-      }
-     ]
-    },
-    {
-     "titleHtml": "في شركات الـAI: «Evals» في 21% من الوظائف التقنية و«Agents» في 20%",
-     "summaryHtml": "<bdi dir=\"ltr\">AI Career Atlas<\/bdi> (1 ديسمبر، 9,202 وظيفة في 80 شركة AI): أكتر المهارات طلباً <bdi dir=\"ltr\">Python<\/bdi> 48%، وبعدها LLMs 26% (+2)، و<strong>Evals 21% (+2)<\/strong>، وAgents 20% (+1)، وMCP 2%. وفيه 141 وظيفة في عيلة «Evals / Data» لوحدها.",
-     "summary": "<bdi dir=\"ltr\">AI Career Atlas<\/bdi> (1 ديسمبر، 9,202 وظيفة في 80 شركة AI): أكتر المهارات طلباً <bdi dir=\"ltr\">Python<\/bdi> 48%، وبعدها LLMs 26% (+2)، و<strong>Evals 21% (+2)<\/strong>، وAgents 20% (+1)، وMCP 2%. وفيه 141 وظيفة في عيلة «Evals / Data» لوحدها.",
-     "detailHtml": "<strong>المعنى ليك:<\/strong> الـevals هي أقرب حاجة للـtesting جوه شركات الـAI، وطلبها بيزيد شهر ورا شهر. ابدأ بـeval صغير: golden dataset + assertions على output موديل.",
-     "detail": "<strong>المعنى ليك:<\/strong> الـevals هي أقرب حاجة للـtesting جوه شركات الـAI، وطلبها بيزيد شهر ورا شهر. ابدأ بـeval صغير: golden dataset + assertions على output موديل.",
-     "sources": [
-      {
-       "type": "news",
-       "href": "https://aicareeratlas.com/index/2026-12/",
-       "url": "https://aicareeratlas.com/index/2026-12/",
-       "label": "المصدر: خبر"
-      }
-     ]
-    },
-    {
-     "titleHtml": "مهارات الـQA (آخر 30 يوم): الـAPI والـAI طالعين، و<bdi dir=\"ltr\">Playwright<\/bdi> بيعدّي <bdi dir=\"ltr\">Selenium<\/bdi>",
-     "summaryHtml": "<bdi dir=\"ltr\">Findyet<\/bdi> (تحديث 3 ديسمبر، 26,329 إعلان QA): api تاني أكتر مهارة (1,626، +227)، وai (1,307، +206)، و<bdi dir=\"ltr\">Playwright<\/bdi> (1,012، +149) قصاد <bdi dir=\"ltr\">Selenium<\/bdi> (862، −47) و<bdi dir=\"ltr\">Postman<\/bdi> (806، −100)، وllm (+62).",
-     "summary": "<bdi dir=\"ltr\">Findyet<\/bdi> (تحديث 3 ديسمبر، 26,329 إعلان QA): api تاني أكتر مهارة (1,626، +227)، وai (1,307، +206)، و<bdi dir=\"ltr\">Playwright<\/bdi> (1,012، +149) قصاد <bdi dir=\"ltr\">Selenium<\/bdi> (862، −47) و<bdi dir=\"ltr\">Postman<\/bdi> (806، −100)، وllm (+62).",
-     "detailHtml": "ده موقع تجميع واحد ومنهجيته مش منشورة بالتفصيل، فخد الاتجاه مش الرقم. بس الاتجاه نفسه اتكرر في تقرير <bdi dir=\"ltr\">Thunders.ai<\/bdi> اللي غطيناه امبارح. <strong>المعنى ليك:<\/strong> خبرتك في الـAPI testing بـ<bdi dir=\"ltr\">Rest Assured<\/bdi> في المكان الصح، والإضافة الأهم: <bdi dir=\"ltr\">Playwright<\/bdi> + AI.",
-     "detail": "ده موقع تجميع واحد ومنهجيته مش منشورة بالتفصيل، فخد الاتجاه مش الرقم. بس الاتجاه نفسه اتكرر في تقرير <bdi dir=\"ltr\">Thunders.ai<\/bdi> اللي غطيناه امبارح. <strong>المعنى ليك:<\/strong> خبرتك في الـAPI testing بـ<bdi dir=\"ltr\">Rest Assured<\/bdi> في المكان الصح، والإضافة الأهم: <bdi dir=\"ltr\">Playwright<\/bdi> + AI.",
-     "sources": [
-      {
-       "type": "news",
-       "href": "https://findyet.devjoys.com/insights/skills/qa",
-       "url": "https://findyet.devjoys.com/insights/skills/qa",
-       "label": "المصدر: خبر"
-      }
-     ]
-    },
-    {
-     "titleHtml": "OpenAI: الأدوار التقنية بتستخدم الموديلات الأقوى أكتر، والطلب اتضاعف 3.5 مرة",
-     "summaryHtml": "دراسة <bdi dir=\"ltr\">OpenAI Economic Research<\/bdi> (2 ديسمبر): الطلبات الأسبوعية لكل مستخدم business على الـreasoning models الكبيرة زادت 3.5x بين 20 أبريل و22 نوفمبر (قصاد 1.4x للطلبات كلها)، والـengineering والـIT بيستخدموها أكتر من باقي الأقسام.",
-     "summary": "دراسة <bdi dir=\"ltr\">OpenAI Economic Research<\/bdi> (2 ديسمبر): الطلبات الأسبوعية لكل مستخدم business على الـreasoning models الكبيرة زادت 3.5x بين 20 أبريل و22 نوفمبر (قصاد 1.4x للطلبات كلها)، والـengineering والـIT بيستخدموها أكتر من باقي الأقسام.",
-     "detailHtml": "<strong>المعنى ليك:<\/strong> المهام الصعبة (تحليل bugs معقدة، تصميم test strategy) هي اللي الناس بتدفع فيها لموديلات أقوى. اتعلم إمتى تستخدم الموديل الكبير وإمتى الصغير يكفي، ده جزء من الشغل دلوقتي.",
-     "detail": "<strong>المعنى ليك:<\/strong> المهام الصعبة (تحليل bugs معقدة، تصميم test strategy) هي اللي الناس بتدفع فيها لموديلات أقوى. اتعلم إمتى تستخدم الموديل الكبير وإمتى الصغير يكفي، ده جزء من الشغل دلوقتي.",
-     "sources": [
-      {
-       "type": "official",
-       "href": "https://openai.com/index/the-demand-for-frontier-intelligence/",
-       "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+       "href": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
        "label": "المصدر: الموقع الرسمي"
       }
      ]
     },
     {
-     "titleHtml": "مصر: Siemens بتدوّر على QA للـAI في القاهرة، من 0 لـ3 سنين خبرة",
-     "summaryHtml": "إعلان <bdi dir=\"ltr\">EDAi QA Engineer<\/bdi> من <bdi dir=\"ltr\">Siemens<\/bdi> (منشور 1 ديسمبر، hybrid): تصميم test plans لـconversational flows وAPIs، manual وautomation بـ<bdi dir=\"ltr\">Python<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi> أو <bdi dir=\"ltr\">Postman<\/bdi>، ومعرفة بمفاهيم AI/ML. المرتب المنشور 17,700–35,400 دولار في السنة.",
-     "summary": "إعلان <bdi dir=\"ltr\">EDAi QA Engineer<\/bdi> من <bdi dir=\"ltr\">Siemens<\/bdi> (منشور 1 ديسمبر، hybrid): تصميم test plans لـconversational flows وAPIs، manual وautomation بـ<bdi dir=\"ltr\">Python<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi> أو <bdi dir=\"ltr\">Postman<\/bdi>، ومعرفة بمفاهيم AI/ML. المرتب المنشور 17,700–35,400 دولار في السنة.",
-     "detailHtml": "<strong>المعنى ليك:<\/strong> المطلوب هنا قريب جداً من خبرتك (API + <bdi dir=\"ltr\">Selenium<\/bdi>)، والفرق الوحيد هو «اختبار AI». ده دليل إن الطلب المحلي على «QA للـAI» موجود حتى في الـentry level.",
-     "detail": "<strong>المعنى ليك:<\/strong> المطلوب هنا قريب جداً من خبرتك (API + <bdi dir=\"ltr\">Selenium<\/bdi>)، والفرق الوحيد هو «اختبار AI». ده دليل إن الطلب المحلي على «QA للـAI» موجود حتى في الـentry level.",
-     "sources": [
-      {
-       "type": "news",
-       "href": "https://bosla-jobs.com/job/edai-qa-engineer-c61c9284-20fc-40fd-b4b5-4f6c7d700c26",
-       "url": "https://bosla-jobs.com/job/edai-qa-engineer-c61c9284-20fc-40fd-b4b5-4f6c7d700c26",
-       "label": "المصدر: خبر"
-      }
-     ]
-    },
-    {
-     "titleHtml": "من الممارسين: «لما الكود بيتولد أسرع ما تقدر تراجعه، الـbottleneck بيبقى إثبات إنه شغّال»",
-     "summaryHtml": "البوست بتاع الـdigital twins (1200+ bookmark) بيلخّص الاتجاه: الفرق اللي بتسيب الـagents تكتب الكود بتستثمر في بنية التحقق (e2e + mocks للخدمات + artifacts). ده شغل testing بالأساس.",
-     "summary": "البوست بتاع الـdigital twins (1200+ bookmark) بيلخّص الاتجاه: الفرق اللي بتسيب الـagents تكتب الكود بتستثمر في بنية التحقق (e2e + mocks للخدمات + artifacts). ده شغل testing بالأساس.",
+     "titleHtml": "من الممارسين: «كل شركة متوسطة أو كبيرة بتبني software factory»",
+     "summaryHtml": "<bdi dir=\"ltr\">Gergely Orosz<\/bdi> (2 ديسمبر): كل شركة tech متوسطة وأكبر بيكلمها بتبني (أو بتفكر تبني) «software factory» من الـagents، ومحدش عارف شكلها النهائي بس الكل رايح نفس الاتجاه.",
+     "summary": "<bdi dir=\"ltr\">Gergely Orosz<\/bdi> (2 ديسمبر): كل شركة tech متوسطة وأكبر بيكلمها بتبني (أو بتفكر تبني) «software factory» من الـagents، ومحدش عارف شكلها النهائي بس الكل رايح نفس الاتجاه.",
+     "detailHtml": "ومع الكلام ده <bdi dir=\"ltr\">Momentic<\/bdi> بتسمي نفسها «الـverification layer اللي أي software factory محتاجاه». <strong>المعنى ليك:<\/strong> المصنع محتاج «مراقبة جودة» على خط الإنتاج؛ ده مكانك لو عرفت تبني checks تشتغل أوتوماتيك على شغل الـagents.",
+     "detail": "ومع الكلام ده <bdi dir=\"ltr\">Momentic<\/bdi> بتسمي نفسها «الـverification layer اللي أي software factory محتاجاه». <strong>المعنى ليك:<\/strong> المصنع محتاج «مراقبة جودة» على خط الإنتاج؛ ده مكانك لو عرفت تبني checks تشتغل أوتوماتيك على شغل الـagents.",
      "sources": [
       {
        "type": "x",
-       "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
-       "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
+       "href": "https://x.com/GergelyOrosz/status/2128114887070998743",
+       "url": "https://x.com/GergelyOrosz/status/2128114887070998743",
        "label": "المصدر: X"
       }
      ],
-     "handle": "Voxyz_ai",
-     "postUrl": "https://x.com/Voxyz_ai/status/2128111953633566855",
+     "handle": "GergelyOrosz",
+     "postUrl": "https://x.com/GergelyOrosz/status/2128114887070998743",
      "engagement": {
-      "likes": 629,
-      "reposts": 29,
-      "replies": 66,
-      "bookmarks": 1214
+      "likes": 1205,
+      "reposts": 42,
+      "replies": 242,
+      "bookmarks": 583
      }
     }
    ]
@@ -1528,72 +1626,72 @@ code {
    "kind": "official",
    "items": [
     {
-     "titleHtml": "اعمل «digital twin» لخدمة خارجية واحدة في suite الـ<bdi dir=\"ltr\">Rest Assured<\/bdi>",
-     "summaryHtml": "اختار API خارجي الأبلكيشن بيكلّمه (payment أو email)، واعمله mock بـ<bdi dir=\"ltr\">WireMock<\/bdi> أو server صغير، وخلّي الـbase URL يتغيّر بالـconfig وقت التست. بعدها اطلب من الـagent يكتب e2e يعدّي على السيناريوهات الحلوة والوحشة (timeout، 500، body ناقص).",
-     "summary": "اختار API خارجي الأبلكيشن بيكلّمه (payment أو email)، واعمله mock بـ<bdi dir=\"ltr\">WireMock<\/bdi> أو server صغير، وخلّي الـbase URL يتغيّر بالـconfig وقت التست. بعدها اطلب من الـagent يكتب e2e يعدّي على السيناريوهات الحلوة والوحشة (timeout، 500، body ناقص).",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
-       "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
-       "label": "المصدر: X"
-      }
-     ]
-    },
-    {
-     "titleHtml": "خلّي كل تست <bdi dir=\"ltr\">Selenium<\/bdi>/<bdi dir=\"ltr\">Appium<\/bdi> يطلّع artifact",
-     "summaryHtml": "في آخر كل e2e احفظ screenshot وآخر response وlog في فولدر باسم التست. لما الـagent (أو زميلك) يراجع الفشل، بيبقى قدامه دليل بدل «التست وقع».",
-     "summary": "في آخر كل e2e احفظ screenshot وآخر response وlog في فولدر باسم التست. لما الـagent (أو زميلك) يراجع الفشل، بيبقى قدامه دليل بدل «التست وقع».",
-     "sources": [
-      {
-       "type": "x",
-       "href": "https://x.com/Voxyz_ai/status/2128111953633566855",
-       "url": "https://x.com/Voxyz_ai/status/2128111953633566855",
-       "label": "المصدر: X"
-      }
-     ]
-    },
-    {
-     "titleHtml": "اعمل أول eval صغير ليك: 10 أسئلة + assertions",
-     "summaryHtml": "خد feature فيها LLM (chatbot أو summarization) واكتب 10 inputs بالـoutputs المقبولة، وassertions على حاجات واضحة (فيه رقم معيّن؟ مفيش PII؟ الرد بالعربي؟). ده نفس اللي إعلانات زي Siemens بتطلبه، ونفس الـ«Evals» اللي طلبها بيزيد.",
-     "summary": "خد feature فيها LLM (chatbot أو summarization) واكتب 10 inputs بالـoutputs المقبولة، وassertions على حاجات واضحة (فيه رقم معيّن؟ مفيش PII؟ الرد بالعربي؟). ده نفس اللي إعلانات زي Siemens بتطلبه، ونفس الـ«Evals» اللي طلبها بيزيد.",
+     "titleHtml": "ضيف تستات «مصدر الحقيقة»: نفس الداتا في الـUI والـAPI والـDB",
+     "summaryHtml": "من بحث الـ95 defect: اختار entity واحد (order مثلاً)، غيّره من الـUI، واتأكد بـ<bdi dir=\"ltr\">Rest Assured<\/bdi> إن الـAPI بيرجّع نفس القيمة، وبـSQL إن الـDB اتحدّث. الأخطاء دي التستات الأوتوماتيك العادية بتفوّتها.",
+     "summary": "من بحث الـ95 defect: اختار entity واحد (order مثلاً)، غيّره من الـUI، واتأكد بـ<bdi dir=\"ltr\">Rest Assured<\/bdi> إن الـAPI بيرجّع نفس القيمة، وبـSQL إن الـDB اتحدّث. الأخطاء دي التستات الأوتوماتيك العادية بتفوّتها.",
      "sources": [
       {
        "type": "news",
-       "href": "https://aicareeratlas.com/index/2026-12/",
-       "url": "https://aicareeratlas.com/index/2026-12/",
-       "label": "المصدر: خبر"
-      },
-      {
-       "type": "news",
-       "href": "https://bosla-jobs.com/job/edai-qa-engineer-c61c9284-20fc-40fd-b4b5-4f6c7d700c26",
-       "url": "https://bosla-jobs.com/job/edai-qa-engineer-c61c9284-20fc-40fd-b4b5-4f6c7d700c26",
+       "href": "https://arxiv.org/abs/2612.04234",
+       "url": "https://arxiv.org/abs/2612.04234",
        "label": "المصدر: خبر"
       }
      ]
     },
     {
-     "titleHtml": "جرّب <bdi dir=\"ltr\">Hearth<\/bdi> local عشان تشغّل <bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Appium<\/bdi> من URL واحد",
-     "summaryHtml": "لو عندك <bdi dir=\"ltr\">Docker<\/bdi>: <code>hearth up local<\/code> بيعمل kind cluster ويطلعلك URL وAPI key. وجّه تست <bdi dir=\"ltr\">Selenium<\/bdi> واحد وتست <bdi dir=\"ltr\">Appium<\/bdi> واحد عليه وشوف الـvideo بتاع الـsession. اقفل الـtelemetry بـ<code>--no-telemetry<\/code>.",
-     "summary": "لو عندك <bdi dir=\"ltr\">Docker<\/bdi>: <code>hearth up local<\/code> بيعمل kind cluster ويطلعلك URL وAPI key. وجّه تست <bdi dir=\"ltr\">Selenium<\/bdi> واحد وتست <bdi dir=\"ltr\">Appium<\/bdi> واحد عليه وشوف الـvideo بتاع الـsession. اقفل الـtelemetry بـ<code>--no-telemetry<\/code>.",
+     "titleHtml": "جرّب «استكشف بالـagent، ثبّت بتست عادي» على flow واحد في <bdi dir=\"ltr\">Appium<\/bdi>",
+     "summaryHtml": "خلّي الـagent (أو <bdi dir=\"ltr\">Claude Code<\/bdi> مع browser/device MCP) يمشي على flow الـlogin مرة ويسجّل الخطوات، وبعدين حوّلها بنفسك لتست <bdi dir=\"ltr\">Appium<\/bdi> أو <bdi dir=\"ltr\">SHAFT<\/bdi> ثابت يتشغّل في الـCI من غير AI. القاعدة من <bdi dir=\"ltr\">ECR<\/bdi>: الـagent مسموحله يصلّح الـlocator، ممنوع يغيّر الـassertion.",
+     "summary": "خلّي الـagent (أو <bdi dir=\"ltr\">Claude Code<\/bdi> مع browser/device MCP) يمشي على flow الـlogin مرة ويسجّل الخطوات، وبعدين حوّلها بنفسك لتست <bdi dir=\"ltr\">Appium<\/bdi> أو <bdi dir=\"ltr\">SHAFT<\/bdi> ثابت يتشغّل في الـCI من غير AI. القاعدة من <bdi dir=\"ltr\">ECR<\/bdi>: الـagent مسموحله يصلّح الـlocator، ممنوع يغيّر الـassertion.",
      "sources": [
       {
        "type": "github",
-       "href": "https://github.com/test-zeus-ai/testzeus-hearth",
-       "url": "https://github.com/test-zeus-ai/testzeus-hearth",
+       "href": "https://github.com/pierridotite/explore-compile-replay",
+       "url": "https://github.com/pierridotite/explore-compile-replay",
        "label": "المصدر: GitHub"
       }
      ]
     },
     {
-     "titleHtml": "حدّث <bdi dir=\"ltr\">Claude Code<\/bdi> وحط skills التستات في <code>.claude/skills<\/code>",
-     "summaryHtml": "من 2.1.335 الـcloud sessions بقت بتحمّل الـskills اللي في الـrepo. لو عندك قواعد كتابة تستات <bdi dir=\"ltr\">Rest Assured<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، حطها هناك كـskill وكده هتشتغل محلياً وفي الـcloud بنفس الطريقة.",
-     "summary": "من 2.1.335 الـcloud sessions بقت بتحمّل الـskills اللي في الـrepo. لو عندك قواعد كتابة تستات <bdi dir=\"ltr\">Rest Assured<\/bdi> أو <bdi dir=\"ltr\">Selenium<\/bdi>، حطها هناك كـskill وكده هتشتغل محلياً وفي الـcloud بنفس الطريقة.",
+     "titleHtml": "قارن test design بتاعك بـ<bdi dir=\"ltr\">Cairn<\/bdi> على صفحة واحدة",
+     "summaryHtml": "شغّل وضع <code>design<\/code> بس (من غير كود) على form عندك، وقارن الـcases اللي طلّعها (EP وBVA) باللي كنت هتكتبه. اللي فاتك انت = تعلّم، واللي فاته هو = قيمتك.",
+     "summary": "شغّل وضع <code>design<\/code> بس (من غير كود) على form عندك، وقارن الـcases اللي طلّعها (EP وBVA) باللي كنت هتكتبه. اللي فاتك انت = تعلّم، واللي فاته هو = قيمتك.",
+     "sources": [
+      {
+       "type": "github",
+       "href": "https://github.com/plune-ai/cairn",
+       "url": "https://github.com/plune-ai/cairn",
+       "label": "المصدر: GitHub"
+      }
+     ]
+    },
+    {
+     "titleHtml": "ابني eval صغير بـ3 طبقات زي OpenAI",
+     "summaryHtml": "لو بتختبر chatbot: (1) 15 سؤال ثابت بإجابات مقبولة (static eval)، (2) شوف logs حقيقية لأسبوع (monitoring)، (3) جرّب تكسره بـprompts خبيثة (adversarial). اكتبهم في صفحة واحدة وحطها في الـportfolio.",
+     "summary": "لو بتختبر chatbot: (1) 15 سؤال ثابت بإجابات مقبولة (static eval)، (2) شوف logs حقيقية لأسبوع (monitoring)، (3) جرّب تكسره بـprompts خبيثة (adversarial). اكتبهم في صفحة واحدة وحطها في الـportfolio.",
      "sources": [
       {
        "type": "official",
-       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-       "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+       "href": "https://openai.com/index/how-we-measure-alignment/",
+       "url": "https://openai.com/index/how-we-measure-alignment/",
+       "label": "المصدر: الموقع الرسمي"
+      }
+     ]
+    },
+    {
+     "titleHtml": "جرّب <bdi dir=\"ltr\">Qwen4-35B-A3B<\/bdi> local لتوليد test data",
+     "summaryHtml": "لو عندك GPU كويس، شغّل نسخة quantized عن طريق <bdi dir=\"ltr\">Ollama<\/bdi> أو <bdi dir=\"ltr\">llama.cpp<\/bdi>، واطلب منه يولّد بيانات edge cases لـAPI بتختبره من غير ما تبعت حاجة برّه جهازك.",
+     "summary": "لو عندك GPU كويس، شغّل نسخة quantized عن طريق <bdi dir=\"ltr\">Ollama<\/bdi> أو <bdi dir=\"ltr\">llama.cpp<\/bdi>، واطلب منه يولّد بيانات edge cases لـAPI بتختبره من غير ما تبعت حاجة برّه جهازك.",
+     "sources": [
+      {
+       "type": "official",
+       "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+       "label": "المصدر: الموقع الرسمي"
+      },
+      {
+       "type": "official",
+       "href": "https://huggingface.co/blog/qwen4",
+       "url": "https://huggingface.co/blog/qwen4",
        "label": "المصدر: الموقع الرسمي"
       }
      ]
