@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>تقرير أخبار الـAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --paper: #f1f3f8;
+  --surface: #ffffff;
+  --ink: #14182a;
+  --muted: #5a6280;
+  --line: #d5dae8;
+  --accent: #2a46d6;
+  --accent-soft: #e8ecff;
+  --rose: #c43c6a;
+  --rose-soft: #fdeef3;
+  --x-ink: #1c1917;
+  --gh: #157a45;
+  --gh-soft: #e8f8ee;
+  --tool: #b45309;
+  --tool-soft: #fff4e6;
+  --official: #0f6b66;
+  --official-soft: #e6f7f5;
+  --news: #6b21a8;
+  --news-soft: #f4e8ff;
+  --shadow: 0 10px 28px rgba(20, 24, 42, 0.07);
+  --radius: 18px;
+  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+  --font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+  --shell: 1440px;
+  --pad: 1.15rem;
+  --nav: 16.5rem;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0c1020;
+  --surface: #161b2e;
+  --ink: #e8ebf6;
+  --muted: #9aa3bb;
+  --line: #2b3150;
+  --accent: #8aa2ff;
+  --accent-soft: #1c2450;
+  --rose: #f081a3;
+  --rose-soft: #3a1b2a;
+  --x-ink: #e7e5e4;
+  --gh: #6ee7a8;
+  --gh-soft: #123226;
+  --tool: #fdba74;
+  --tool-soft: #3a2710;
+  --official: #5eead4;
+  --official-soft: #133734;
+  --news: #e9d5ff;
+  --news-soft: #2e1a4a;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+}
+
+html[data-theme="light"] { color-scheme: light; }
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0c1020;
+    --surface: #161b2e;
+    --ink: #e8ebf6;
+    --muted: #9aa3bb;
+    --line: #2b3150;
+    --accent: #8aa2ff;
+    --accent-soft: #1c2450;
+    --rose: #f081a3;
+    --rose-soft: #3a1b2a;
+    --x-ink: #e7e5e4;
+    --gh: #6ee7a8;
+    --gh-soft: #123226;
+    --tool: #fdba74;
+    --tool-soft: #3a2710;
+    --official: #5eead4;
+    --official-soft: #133734;
+    --news: #e9d5ff;
+    --news-soft: #2e1a4a;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(1400px 520px at 100% -12%, rgba(42, 70, 214, 0.10), transparent 58%),
+    radial-gradient(900px 380px at 0% 8%, rgba(196, 60, 106, 0.05), transparent 50%),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 17.5px;
+  line-height: 1.85;
+  touch-action: manipulation;
+}
+@media (pointer: fine) {
+  html { overscroll-behavior: none; }
+}
+
+.skip {
+  position: absolute;
+  right: 1rem;
+  top: -3.5rem;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  z-index: 100;
+}
+.skip:focus { top: 0.6rem; }
+
+.shell {
+  width: 100%;
+  max-width: var(--shell);
+  margin: 0 auto;
+  padding: 1.15rem var(--pad) 4rem;
+  padding-inline: max(var(--pad), env(safe-area-inset-right, 0px), env(safe-area-inset-left, 0px));
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    "stamp copy theme"
+    "intro intro intro";
+  gap: 0.85rem 1.1rem;
+  align-items: start;
+  margin-bottom: 1.75rem;
+}
+.hero-copy { grid-area: copy; min-width: 0; }
+.hero-meta { display: contents; }
+.stamp { grid-area: stamp; }
+.icon-btn { grid-area: theme; justify-self: end; }
+.intro { grid-area: intro; }
+
+.stamp {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 16px;
+  min-width: 4.7rem;
+  padding: 0.65rem 0.7rem 0.55rem;
+  text-align: center;
+  line-height: 1.15;
+}
+.stamp .day {
+  font-size: 1.9rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: block;
+}
+.stamp .mon {
+  font-size: 0.8rem;
+  opacity: 0.86;
+  display: block;
+  margin-top: 0.15rem;
+}
+.hero-copy h1 {
+  margin: 0;
+  font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+  line-height: 1.3;
+  font-weight: 700;
+  text-wrap: balance;
+}
+.hero-copy .date {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.intro {
+  margin: 0;
+  max-width: 46rem;
+  color: var(--ink);
+}
+
+.icon-btn {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.icon-btn:hover { border-color: var(--accent); }
+.icon-btn:focus-visible,
+.tab:focus-visible,
+.more:focus-visible,
+a:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.icon-btn svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.kicker {
+  margin: 0 0 0.85rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  margin-bottom: 1.8rem;
+  align-items: stretch;
+}
+.hl {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem 0.95rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.hl::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: 5px;
+  background: var(--rose);
+}
+.hl h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  font-weight: 700;
+  text-wrap: pretty;
+  hyphens: none;
+}
+.hl h3 bdi, .item-title bdi, .hero-copy h1 bdi { white-space: nowrap; }
+.rank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 8px;
+  background: var(--rose-soft);
+  color: var(--rose);
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.55rem;
+}
+.summary { margin: 0; color: var(--ink); }
+.muted { color: var(--muted); }
+
+.detail {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s ease;
+}
+.detail > .detail-inner { overflow: hidden; min-height: 0; }
+.is-open > .detail,
+.hl.is-open .detail { grid-template-rows: 1fr; }
+.detail-inner { padding-top: 0; }
+.is-open .detail-inner { padding-top: 0.7rem; }
+.detail-inner p { margin: 0 0 0.7rem; }
+.detail-inner p:last-child { margin-bottom: 0; }
+.detail-inner ul { margin: 0.3rem 0 0.7rem; padding: 0 1.1rem 0 0; }
+.detail-inner li { margin: 0 0 0.45rem; }
+
+.more {
+  appearance: none;
+  margin-top: auto;
+  padding-top: 0.8rem;
+  align-self: start;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding-inline: 0;
+  padding-bottom: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.more::after { content: " ⌄"; }
+.is-open > .more::after,
+.hl.is-open .more::after { content: " ⌃"; }
+
+.badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0 0; }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.45;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  text-decoration: none;
+  color: inherit;
+}
+.badge:hover { filter: brightness(0.96); color: inherit; }
+.badge-official { background: var(--official-soft); color: var(--official); }
+.badge-x { background: #ececec; color: var(--x-ink); }
+html[data-theme="dark"] .badge-x,
+html:not([data-theme="light"]) .badge-x { background: #2a2725; color: var(--x-ink); }
+@media (prefers-color-scheme: light) {
+  html:not([data-theme="dark"]) .badge-x { background: #ececec; color: #1c1917; }
+}
+.badge-news { background: var(--news-soft); color: var(--news); }
+.badge-tool { background: var(--tool-soft); color: var(--tool); }
+.badge-github { background: var(--gh-soft); color: var(--gh); }
+
+.panel, .hl, .item { scroll-margin-top: 4.75rem; }
+
+.board { display: block; }
+.panels { min-width: 0; }
+
+.tabs-wrap {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 20;
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 0.45rem 0 0.55rem;
+  margin: 0 -0.15rem 1rem;
+  scroll-margin-top: 0.5rem;
+}
+.tabs {
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  padding: 0.15rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.tab[aria-selected="true"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.count {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.75rem;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  padding: 0 0.38rem;
+  border-radius: 999px;
+  line-height: 1.5;
+}
+
+.panel[hidden] { display: none; }
+.panel-note { color: var(--muted); margin: 0 0 0.9rem; font-size: 0.98rem; }
+.subhead {
+  margin: 1.35rem 0 0.7rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding-inline-start: 0.65rem;
+  border-inline-start: 3px solid var(--accent);
+}
+.subhead:first-child { margin-top: 0.2rem; }
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+.item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.95rem 1.05rem;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.item.kind-x { border-inline-start: 4px solid var(--x-ink); }
+.item.kind-github { border-inline-start: 4px solid var(--gh); }
+.item.kind-tool { border-inline-start: 4px solid var(--tool); }
+.item.kind-official { border-inline-start: 4px solid var(--official); }
+.item-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.item-title:empty { display: none; }
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.8rem;
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.handle { font-weight: 700; unicode-bidi: isolate; direction: ltr; }
+bdi, [dir="ltr"] { unicode-bidi: isolate; }
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.16em; }
+a:hover { color: var(--ink); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--accent-soft);
+  border-radius: 6px;
+  padding: 0.05em 0.35em;
+  direction: ltr;
+  unicode-bidi: isolate;
+  white-space: nowrap;
+}
+
+.hl, .item, .intro, .hero-copy { overflow-wrap: break-word; }
+
+@media (hover: hover) and (pointer: fine) {
+  .hl, .item {
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .hl:hover, .item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px rgba(20, 24, 42, 0.11);
+    border-color: color-mix(in srgb, var(--accent) 38%, var(--line));
+  }
+}
+
+.panel.is-entering {
+  animation: panel-in 0.34s ease both;
+}
+@keyframes panel-in {
+  from { opacity: 0; transform: translateX(-14px); }
+  to { opacity: 1; transform: none; }
+}
+.hl.is-entering {
+  animation: hl-in 0.45s ease both;
+}
+.hl.is-entering:nth-child(2) { animation-delay: 0.07s; }
+.hl.is-entering:nth-child(3) { animation-delay: 0.14s; }
+@keyframes hl-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hl, .panel, .detail, .item { animation: none !important; transition: none !important; }
+  .hl:hover, .item:hover { transform: none; }
+}
+
+/* Tablet: 768–1023 */
+@media (min-width: 768px) {
+  :root { --pad: 1.6rem; }
+  body { font-size: 17.5px; }
+  .shell { padding-top: 1.5rem; }
+  .stamp { min-width: 5.2rem; padding: 0.7rem 0.75rem 0.6rem; }
+  .stamp .day { font-size: 2.15rem; }
+  .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 21.25rem), 1fr)); gap: 0.9rem; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .highlights .hl:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+/* Desktop: 1024+ split hero, 3-col highlights, item card grid */
+@media (min-width: 1024px) {
+  :root { --pad: 2rem; }
+  .shell { padding-top: 2rem; padding-bottom: 4.5rem; }
+  .hero {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "copy meta"
+      "intro meta";
+    column-gap: 2.5rem;
+    row-gap: 0.8rem;
+    align-items: start;
+    margin-bottom: 2.1rem;
+  }
+  .hero-copy { grid-area: copy; }
+  .intro { grid-area: intro; margin: 0; max-width: 46rem; }
+  .hero-meta {
+    display: flex;
+    grid-area: meta;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+    min-width: 7.2rem;
+  }
+  .stamp, .icon-btn { grid-area: auto; justify-self: auto; }
+  .stamp { min-width: 6.4rem; padding: 0.95rem 0.9rem 0.8rem; border-radius: 20px; }
+  .stamp .day { font-size: 2.7rem; }
+  .stamp .mon { font-size: 0.9rem; }
+  .hero-copy h1 {
+    font-size: clamp(2rem, 2.4vw, 2.65rem);
+  }
+  .hero-copy .date { font-size: 1.02rem; }
+  .highlights { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.05rem; }
+  .hl { padding: 1.15rem 1.2rem 1.05rem; }
+  .list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 21.25rem), 1fr)); }
+  .panel, .hl, .item { scroll-margin-top: 5.25rem; }
+}
+
+/* Wide desktop: vertical sticky section nav on the RTL start (right) */
+@media (min-width: 1280px) {
+  .board {
+    display: grid;
+    grid-template-columns: var(--nav) minmax(0, 1fr);
+    gap: 1.6rem 1.75rem;
+    align-items: start;
+  }
+  .tabs-wrap {
+    position: sticky;
+    top: max(1rem, env(safe-area-inset-top, 0px));
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .tabs {
+    flex-direction: column;
+    overflow: visible;
+    padding: 0.45rem;
+    gap: 0.28rem;
+    border-radius: 18px;
+  }
+  .tab {
+    width: 100%;
+    justify-content: space-between;
+    white-space: normal;
+    text-align: start;
+    padding: 0.72rem 0.85rem;
+    line-height: 1.45;
+  }
+  .panel, .hl, .item { scroll-margin-top: 1.25rem; }
+}
+
+@media (max-width: 767px) {
+  body { font-size: 16.5px; }
+  .shell { padding-top: 1rem; padding-bottom: 3.4rem; }
+  .hero {
+    grid-template-areas:
+      "stamp copy theme"
+      "date date date"
+      "intro intro intro";
+  }
+  .hero-copy { display: contents; }
+  .hero-copy h1 { grid-area: copy; }
+  .hero-copy .date { grid-area: date; margin: 0; }
+}
+
+@media print {
+  body { background: #fff; }
+  .board { display: block; }
+  .tabs-wrap, .icon-btn, .more, .skip { display: none !important; }
+  .panel[hidden] { display: block !important; }
+  .detail { grid-template-rows: 1fr !important; }
+  .hl, .item { box-shadow: none; break-inside: avoid; transform: none; }
+  .highlights, .list { grid-template-columns: 1fr 1fr; }
+}
+
+.err { padding: 2rem; color: #b91c1c; }
+
+  </style>
+</head>
+<body>
+  <a class="skip" href="#app">تخطي إلى المحتوى</a>
+  <div id="app"></div>
+  <noscript><p class="err">افتح الملف في متصفح فيه JavaScript عشان التبويبات والبطاقات تشتغل.</p></noscript>
+  <!--
+  بيانات التقرير موجودة في عنصر script type=application/json بالمعرّف report-data.
+  الصفحة بترسم الواجهة كلها من الـJSON ده. لتقرير جديد: انسخ template.html واملأ الـJSON فقط.
+
+  المخطط (schema):
+  {
+    title, titleHtml, pageTitle, date, day, monthShort, introHtml, highlightsTitle,
+    highlights: [ Highlight, ... ],
+    tabs: [ Tab, ... ]
+  }
+
+  Highlight: { title او titleHtml, summary, detail, sources: [Source] }
+  Source: { type: official | x | news | tool | github, label, url }
+  Tab: { id, label, kind, noteHtml?, items: [Item], subsections?: [{label, items}] }
+  Item: { title او titleHtml, summary, detail?, sources,
+          handle?, postUrl?, engagement?: {likes, reposts, replies, bookmarks},
+          stars?, starsToday?, repoUrl? }
+
+  قواعد: لا تخترع أخبار أو حسابات أو أرقام. احذف أي تبويب فرعي في X فاضي.
+  المصطلحات الإنجليزية داخل bdi. كل رابط: target=_blank و rel=noopener noreferrer.
+-->
+
+  <script type="application/json" id="report-data">{"title": "تقرير أخبار الـAI الصباحي", "pageTitle": "تقرير أخبار الـAI · الخميس 10 ديسمبر 2026", "date": "الخميس 10 ديسمبر 2026 (توقيت القاهرة)", "day": "10", "monthShort": "ديسمبر", "introHtml": "صباح الخير يا حسام ☕ النهارده <bdi dir=\"ltr\">Claude<\/bdi> بقى يكمّل شغل وهو مستني الـtest suite، و<bdi dir=\"ltr\">Google<\/bdi> نزّلت <bdi dir=\"ltr\">Gemini agent<\/bdi> و«minis» للشركات. وفيه رقم يخصك: 9.6% بس من التستات اللي الـagents كتبتها كانت تستاهل تفضل. ولو بتستخدم <bdi dir=\"ltr\">Appium<\/bdi> شوف تحديث الـXPath في تبويب QA.", "highlightsTitle": "لازم تبص عليها", "highlights": [{"rank": 1, "titleHtml": "<bdi dir=\"ltr\">Claude<\/bdi> بقى يكمّل شغل وهو مستني الـtest suite: async tools بقت GA في الـAPI", "summaryHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi> أطلقت امبارح (9 ديسمبر) async tools: الـapp بتاعك يرد على الـtool call بـ<bdi dir=\"ltr\">status: \"running\"<\/bdi> ويبعت النتيجة بعدين، و<bdi dir=\"ltr\">Claude<\/bdi> يشتغل في حاجة تانية في الوقت ده. المثال اللي هما نفسهم حاطينه: test suite بياخد 20 دقيقة، و<bdi dir=\"ltr\">Claude<\/bdi> يكتب الـrelease notes لحد ما التستات تخلص وبعدين يحلل الـfailures.", "detailHtml": "متاحة GA على <bdi dir=\"ltr\">Messages API<\/bdi> وpublic beta على <bdi dir=\"ltr\">Claude Managed Agents<\/bdi>، مع <bdi dir=\"ltr\">Claude Opus 4.8<\/bdi> والموديلات الأحدث. لازم تضيف tool اسمها <bdi dir=\"ltr\">wait_20261101<\/bdi> عشان <bdi dir=\"ltr\">Claude<\/bdi> يقدر يستنى لما مايبقاش عنده شغل تاني. مش متاحة في الـbatch requests. وفي نفس الليلة نزل <bdi dir=\"ltr\">Claude Code 2.1.341<\/bdi> وفيه fix إن test runs بتاعة <bdi dir=\"ltr\">Xcode<\/bdi> و<bdi dir=\"ltr\">Swift<\/bdi> و<bdi dir=\"ltr\">Android Gradle<\/bdi> اللي فشلت ماكانتش بتتعلّم «failed» لو الـoutput معمول له pipe لأمر تاني. <strong>المعنى ليك:<\/strong> لو بتبني agent بيشغّل suite <bdi dir=\"ltr\">Rest Assured<\/bdi> أو <bdi dir=\"ltr\">Appium<\/bdi> طويلة، ده يخليك تفصل «شغّل التستات» عن «حلّل النتيجة» من غير ما الـagent يقف. وخلي بالك: test فاشل وبيظهر أخضر بسبب pipe ده بالظبط نوع الـbug اللي الـtester لازم يمسكه.", "sources": [{"type": "official", "href": "https://claude.com/resources/articles/async-tools", "url": "https://claude.com/resources/articles/async-tools", "label": "الموقع الرسمي"}, {"type": "official", "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md", "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md", "label": "الموقع الرسمي"}], "summary": "<bdi dir=\"ltr\">Anthropic<\/bdi> أطلقت امبارح (9 ديسمبر) async tools: الـapp بتاعك يرد على الـtool call بـ<bdi dir=\"ltr\">status: \"running\"<\/bdi> ويبعت النتيجة بعدين، و<bdi dir=\"ltr\">Claude<\/bdi> يشتغل في حاجة تانية في الوقت ده. المثال اللي هما نفسهم حاطينه: test suite بياخد 20 دقيقة، و<bdi dir=\"ltr\">Claude<\/bdi> يكتب الـrelease notes لحد ما التستات تخلص وبعدين يحلل الـfailures.", "detail": "متاحة GA على <bdi dir=\"ltr\">Messages API<\/bdi> وpublic beta على <bdi dir=\"ltr\">Claude Managed Agents<\/bdi>، مع <bdi dir=\"ltr\">Claude Opus 4.8<\/bdi> والموديلات الأحدث. لازم تضيف tool اسمها <bdi dir=\"ltr\">wait_20261101<\/bdi> عشان <bdi dir=\"ltr\">Claude<\/bdi> يقدر يستنى لما مايبقاش عنده شغل تاني. مش متاحة في الـbatch requests. وفي نفس الليلة نزل <bdi dir=\"ltr\">Claude Code 2.1.341<\/bdi> وفيه fix إن test runs بتاعة <bdi dir=\"ltr\">Xcode<\/bdi> و<bdi dir=\"ltr\">Swift<\/bdi> و<bdi dir=\"ltr\">Android Gradle<\/bdi> اللي فشلت ماكانتش بتتعلّم «failed» لو الـoutput معمول له pipe لأمر تاني. <strong>المعنى ليك:<\/strong> لو بتبني agent بيشغّل suite <bdi dir=\"ltr\">Rest Assured<\/bdi> أو <bdi dir=\"ltr\">Appium<\/bdi> طويلة، ده يخليك تفصل «شغّل التستات» عن «حلّل النتيجة» من غير ما الـagent يقف. وخلي بالك: test فاشل وبيظهر أخضر بسبب pipe ده بالظبط نوع الـbug اللي الـtester لازم يمسكه."}, {"rank": 2, "titleHtml": "الـagent اللي كتب الكود مايحكمش على نفسه: 9.6% بس من الـunit tests اللي كتبتها الـagents كانت تستاهل تفضل", "summaryHtml": "<bdi dir=\"ltr\">@wuweiweiwu<\/bdi> من <bdi dir=\"ltr\">Momentic<\/bdi> قال إنهم راجعوا بإيدهم 1,000 unit test كتبتها coding agents في الـmonorepo بتاعهم: 9.6% بس تستاهل تفضل، و22.4% معمول لها mock لدرجة إنها هتعدّي حتى لو الـfeature بايظة. ونفس الفكرة من بحث تاني: الـagent اللي حل أكتر تاسكات (67%) طلّع كود ينفع يتعمله merge في 19% بس من الـruns.", "detailHtml": "الأصعب في الاكتشاف: لما نفس الـagent يكتب الكود والتست، التست بيأكد اللي الـagent فهمه، حتى لو فهمه غلط، فالاتنين فيهم نفس الغلطة والتست بيعدّي. وقال إن التحويل لـe2e مش هيحل المشكلة لو نفس الـagent كاتب الـe2e للـdiff بتاعه. القاعدة عندهم دلوقتي: «الـagent اللي كتب الكود عمره ما يوقّع عليه»، والتستات اللي بيحتفظوا بيها بتراجع الـlogic على spec كاتبها إنسان. الرقم التاني من <bdi dir=\"ltr\">@FeiziSoheil<\/bdi> عن <bdi dir=\"ltr\">MergeReady-Bench<\/bdi>، في talk يوم 12 ديسمبر في workshop «Can We Trust AI Evaluation?» في <bdi dir=\"ltr\">NeurIPS 2026<\/bdi>. <strong>المعنى ليك:<\/strong> ده شغلك بالظبط: الشركات محتاجة حد يكتب الـspec ويراجع التستات اللي الـAI كتبها ويقول «التست ده بيختبر حاجة فعلاً ولا لأ». (البوست الأول تفاعله صغير لحد دلوقتي، 17 لايك، بس الأرقام فيه من مراجعة فعلية.)", "sources": [{"type": "x", "href": "https://x.com/wuweiweiwu/status/2130810996113408025", "url": "https://x.com/wuweiweiwu/status/2130810996113408025", "label": "X"}, {"type": "x", "href": "https://x.com/FeiziSoheil/status/2130702240281239634", "url": "https://x.com/FeiziSoheil/status/2130702240281239634", "label": "X"}], "handle": "wuweiweiwu", "engagement": {"likes": 17, "replies": 7, "bookmarks": 6}, "summary": "<bdi dir=\"ltr\">@wuweiweiwu<\/bdi> من <bdi dir=\"ltr\">Momentic<\/bdi> قال إنهم راجعوا بإيدهم 1,000 unit test كتبتها coding agents في الـmonorepo بتاعهم: 9.6% بس تستاهل تفضل، و22.4% معمول لها mock لدرجة إنها هتعدّي حتى لو الـfeature بايظة. ونفس الفكرة من بحث تاني: الـagent اللي حل أكتر تاسكات (67%) طلّع كود ينفع يتعمله merge في 19% بس من الـruns.", "detail": "الأصعب في الاكتشاف: لما نفس الـagent يكتب الكود والتست، التست بيأكد اللي الـagent فهمه، حتى لو فهمه غلط، فالاتنين فيهم نفس الغلطة والتست بيعدّي. وقال إن التحويل لـe2e مش هيحل المشكلة لو نفس الـagent كاتب الـe2e للـdiff بتاعه. القاعدة عندهم دلوقتي: «الـagent اللي كتب الكود عمره ما يوقّع عليه»، والتستات اللي بيحتفظوا بيها بتراجع الـlogic على spec كاتبها إنسان. الرقم التاني من <bdi dir=\"ltr\">@FeiziSoheil<\/bdi> عن <bdi dir=\"ltr\">MergeReady-Bench<\/bdi>، في talk يوم 12 ديسمبر في workshop «Can We Trust AI Evaluation?» في <bdi dir=\"ltr\">NeurIPS 2026<\/bdi>. <strong>المعنى ليك:<\/strong> ده شغلك بالظبط: الشركات محتاجة حد يكتب الـspec ويراجع التستات اللي الـAI كتبها ويقول «التست ده بيختبر حاجة فعلاً ولا لأ». (البوست الأول تفاعله صغير لحد دلوقتي، 17 لايك، بس الأرقام فيه من مراجعة فعلية.)", "postUrl": "https://x.com/wuweiweiwu/status/2130810996113408025"}, {"rank": 3, "titleHtml": "<bdi dir=\"ltr\">Google<\/bdi> نزّلت <bdi dir=\"ltr\">Gemini agent<\/bdi> لكل الشركات ومعاه «minis»، و<bdi dir=\"ltr\">Agent Sandbox<\/bdi> بقى GA مع agent evals جوه sandboxes", "summaryHtml": "امبارح (9 ديسمبر) بدأ rollout عالمي لـ<bdi dir=\"ltr\">Gemini agent<\/bdi> جوه <bdi dir=\"ltr\">Google Workspace<\/bdi>، ومعاه «minis»: agents متخصصة، منها team minis ليها email وحساب <bdi dir=\"ltr\">Workspace<\/bdi> خاص بيها وبتبدأ من غير أي صلاحيات لحد ما الفريق يديها. والـadmin يقدر يضيف <bdi dir=\"ltr\">Claude Opus 5.5<\/bdi> و<bdi dir=\"ltr\">Claude Sonnet 5.5<\/bdi>، وموديلات <bdi dir=\"ltr\">OpenAI<\/bdi> هتدخل preview الأسبوع الجاي.", "detailHtml": "وفي نفس اليوم <bdi dir=\"ltr\">Google Cloud<\/bdi> أعلنت للمطورين: <bdi dir=\"ltr\">Agent Sandbox<\/bdi> بقى GA (تقدر تجيب الـcontainer بتاعك، وفيه computer use للـbrowser، و<bdi dir=\"ltr\">Snapshot API<\/bdi> تحفظ حالة الـsandbox وترجعلها)، و«environment-based agent evaluation» بيقيّم الـagent جوه sandboxes مبنية على <bdi dir=\"ltr\">Harbor<\/bdi> وبيدي score على الحالة النهائية للبيئة وعلى الـactions اللي الـagent عملها. والـminis في preview وهتوصل خلال 10 أيام. <strong>المعنى ليك:<\/strong> الـagents بقت «زمايل» ليها صلاحيات حقيقية، فاختبارها مابقاش «هل الرد صح؟» بس، بقى «هل عملت الـactions الصح في البيئة؟». ده نفس تفكير الـe2e اللي انت عارفه.", "sources": [{"type": "official", "href": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/", "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/", "label": "الموقع الرسمي"}, {"type": "official", "href": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month", "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month", "label": "الموقع الرسمي"}], "summary": "امبارح (9 ديسمبر) بدأ rollout عالمي لـ<bdi dir=\"ltr\">Gemini agent<\/bdi> جوه <bdi dir=\"ltr\">Google Workspace<\/bdi>، ومعاه «minis»: agents متخصصة، منها team minis ليها email وحساب <bdi dir=\"ltr\">Workspace<\/bdi> خاص بيها وبتبدأ من غير أي صلاحيات لحد ما الفريق يديها. والـadmin يقدر يضيف <bdi dir=\"ltr\">Claude Opus 5.5<\/bdi> و<bdi dir=\"ltr\">Claude Sonnet 5.5<\/bdi>، وموديلات <bdi dir=\"ltr\">OpenAI<\/bdi> هتدخل preview الأسبوع الجاي.", "detail": "وفي نفس اليوم <bdi dir=\"ltr\">Google Cloud<\/bdi> أعلنت للمطورين: <bdi dir=\"ltr\">Agent Sandbox<\/bdi> بقى GA (تقدر تجيب الـcontainer بتاعك، وفيه computer use للـbrowser، و<bdi dir=\"ltr\">Snapshot API<\/bdi> تحفظ حالة الـsandbox وترجعلها)، و«environment-based agent evaluation» بيقيّم الـagent جوه sandboxes مبنية على <bdi dir=\"ltr\">Harbor<\/bdi> وبيدي score على الحالة النهائية للبيئة وعلى الـactions اللي الـagent عملها. والـminis في preview وهتوصل خلال 10 أيام. <strong>المعنى ليك:<\/strong> الـagents بقت «زمايل» ليها صلاحيات حقيقية، فاختبارها مابقاش «هل الرد صح؟» بس، بقى «هل عملت الـactions الصح في البيئة؟». ده نفس تفكير الـe2e اللي انت عارفه."}], "tabs": [{"id": "official", "label": "إصدارات رسمية", "noteHtml": "مفيش موديل frontier جديد من امبارح. الجديد كان agents وأدوات: async tools في <bdi dir=\"ltr\">Claude<\/bdi>، و<bdi dir=\"ltr\">Gemini agent<\/bdi>، واشتراك <bdi dir=\"ltr\">Ultra<\/bdi> في harnesses تانية.", "items": [{"titleHtml": "<bdi dir=\"ltr\">Claude<\/bdi> async tools: الـagent مايقفش وهو مستني tool طويلة", "summaryHtml": "من 9 ديسمبر الـapp تقدر ترد على الـtool call بـ<bdi dir=\"ltr\">\"status\": \"running\"<\/bdi> وتبعت النتيجة بعدين. GA على <bdi dir=\"ltr\">Messages API<\/bdi>، وpublic beta على <bdi dir=\"ltr\">Claude Managed Agents<\/bdi>، مع <bdi dir=\"ltr\">Opus 4.8<\/bdi> والأحدث.", "detailHtml": "محتاج تضيف <bdi dir=\"ltr\">wait_20261101<\/bdi> للـtools. على <bdi dir=\"ltr\">Bedrock<\/bdi> و<bdi dir=\"ltr\">Microsoft Foundry<\/bdi> متاحة في الـMessages API بس. <strong>المعنى ليك:<\/strong> أنسب استخدام ليك: tool بتشغّل suite طويلة وترجع النتيجة لما تخلص.", "sources": [{"type": "official", "href": "https://claude.com/changelog/async-tools-keep-claude-working", "url": "https://claude.com/changelog/async-tools-keep-claude-working", "label": "الموقع الرسمي"}, {"type": "official", "href": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools", "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools", "label": "الموقع الرسمي"}], "summary": "من 9 ديسمبر الـapp تقدر ترد على الـtool call بـ<bdi dir=\"ltr\">\"status\": \"running\"<\/bdi> وتبعت النتيجة بعدين. GA على <bdi dir=\"ltr\">Messages API<\/bdi>، وpublic beta على <bdi dir=\"ltr\">Claude Managed Agents<\/bdi>، مع <bdi dir=\"ltr\">Opus 4.8<\/bdi> والأحدث.", "detail": "محتاج تضيف <bdi dir=\"ltr\">wait_20261101<\/bdi> للـtools. على <bdi dir=\"ltr\">Bedrock<\/bdi> و<bdi dir=\"ltr\">Microsoft Foundry<\/bdi> متاحة في الـMessages API بس. <strong>المعنى ليك:<\/strong> أنسب استخدام ليك: tool بتشغّل suite طويلة وترجع النتيجة لما تخلص."}, {"titleHtml": "<bdi dir=\"ltr\">Claude Code 2.1.341<\/bdi>: الـtests اللي بتفشل بقت تبان فاشلة، والـsandbox مابقاش يقرا الـlogins المحفوظة", "summaryHtml": "نزل على npm مساء 9 ديسمبر (حوالي 8:20 بالليل بتوقيت القاهرة). فيه fix إن test runs بتاعة <bdi dir=\"ltr\">Xcode<\/bdi> و<bdi dir=\"ltr\">Swift<\/bdi> و<bdi dir=\"ltr\">Android Gradle<\/bdi> اللي فشلت ماكانتش بتتعلّم failed لو الـoutput معمول له pipe، و<bdi dir=\"ltr\">/code-review<\/bdi> بقى بيتبع <bdi dir=\"ltr\">REVIEW.md<\/bdi> بتاع الـrepo في الـcloud sessions.", "detailHtml": "وكمان: الأوامر اللي بتشتغل جوه الـsandbox مابقتش تقرا SSH وcloud logins المحفوظة by default (تسمح بيها بـ<bdi dir=\"ltr\">sandbox.filesystem.allowRead<\/bdi>)، و<bdi dir=\"ltr\">customHeadersHelper<\/bdi> للـgateways اللي محتاجة token قصير العمر، وfix لـauto mode اللي كان بيرفض actions على <bdi dir=\"ltr\">Sonnet 5.5<\/bdi> و<bdi dir=\"ltr\">Haiku 5.5<\/bdi>. <strong>المعنى ليك:<\/strong> لو الـagent بيشغّل <bdi dir=\"ltr\">Gradle<\/bdi> tests لـ<bdi dir=\"ltr\">Appium<\/bdi> أو Android، حدّث، ولو عندك scripts بتحتاج credentials جوه الـsandbox هتلاقيها وقفت لحد ما تسمح بيها.", "sources": [{"type": "official", "href": "https://code.claude.com/docs/en/changelog", "url": "https://code.claude.com/docs/en/changelog", "label": "الموقع الرسمي"}, {"type": "github", "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md", "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md", "label": "GitHub"}], "summary": "نزل على npm مساء 9 ديسمبر (حوالي 8:20 بالليل بتوقيت القاهرة). فيه fix إن test runs بتاعة <bdi dir=\"ltr\">Xcode<\/bdi> و<bdi dir=\"ltr\">Swift<\/bdi> و<bdi dir=\"ltr\">Android Gradle<\/bdi> اللي فشلت ماكانتش بتتعلّم failed لو الـoutput معمول له pipe، و<bdi dir=\"ltr\">/code-review<\/bdi> بقى بيتبع <bdi dir=\"ltr\">REVIEW.md<\/bdi> بتاع الـrepo في الـcloud sessions.", "detail": "وكمان: الأوامر اللي بتشتغل جوه الـsandbox مابقتش تقرا SSH وcloud logins المحفوظة by default (تسمح بيها بـ<bdi dir=\"ltr\">sandbox.filesystem.allowRead<\/bdi>)، و<bdi dir=\"ltr\">customHeadersHelper<\/bdi> للـgateways اللي محتاجة token قصير العمر، وfix لـauto mode اللي كان بيرفض actions على <bdi dir=\"ltr\">Sonnet 5.5<\/bdi> و<bdi dir=\"ltr\">Haiku 5.5<\/bdi>. <strong>المعنى ليك:<\/strong> لو الـagent بيشغّل <bdi dir=\"ltr\">Gradle<\/bdi> tests لـ<bdi dir=\"ltr\">Appium<\/bdi> أو Android، حدّث، ولو عندك scripts بتحتاج credentials جوه الـsandbox هتلاقيها وقفت لحد ما تسمح بيها."}, {"titleHtml": "<bdi dir=\"ltr\">Gemini agent<\/bdi> لكل الشركات + «minis» كزمايل شغل ليهم identity", "summaryHtml": "<bdi dir=\"ltr\">Sundar Pichai<\/bdi> أعلن التوسع العالمي (9 ديسمبر): الـagent جوه <bdi dir=\"ltr\">Gmail<\/bdi> و<bdi dir=\"ltr\">Docs<\/bdi> و<bdi dir=\"ltr\">Sheets<\/bdi>، وبيتوصّل بـ<bdi dir=\"ltr\">Jira<\/bdi> و<bdi dir=\"ltr\">Microsoft 365<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">ServiceNow<\/bdi>. الـteam minis ليها حساب <bdi dir=\"ltr\">Workspace<\/bdi> وemail خاص بيها.", "detailHtml": "الـadmin يقدر يختار <bdi dir=\"ltr\">Claude Opus 5.5<\/bdi> و<bdi dir=\"ltr\">Sonnet 5.5<\/bdi> من النهارده، و<bdi dir=\"ltr\">OpenAI<\/bdi> في preview الأسبوع الجاي. كل mini ليها owner بشري، وصلاحيات محدودة، ولازم موافقة بشرية قبل الـactions الحساسة. <strong>المعنى ليك:<\/strong> لو شركتك على <bdi dir=\"ltr\">Workspace<\/bdi>، أول test cases تفكر فيها للـagent ده هي الصلاحيات: يقدر يوصل لإيه وممنوع من إيه.", "sources": [{"type": "official", "href": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/", "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/", "label": "الموقع الرسمي"}, {"type": "official", "href": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace", "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace", "label": "الموقع الرسمي"}, {"type": "official", "href": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent", "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent", "label": "الموقع الرسمي"}], "summary": "<bdi dir=\"ltr\">Sundar Pichai<\/bdi> أعلن التوسع العالمي (9 ديسمبر): الـagent جوه <bdi dir=\"ltr\">Gmail<\/bdi> و<bdi dir=\"ltr\">Docs<\/bdi> و<bdi dir=\"ltr\">Sheets<\/bdi>، وبيتوصّل بـ<bdi dir=\"ltr\">Jira<\/bdi> و<bdi dir=\"ltr\">Microsoft 365<\/bdi> و<bdi dir=\"ltr\">Slack<\/bdi> و<bdi dir=\"ltr\">ServiceNow<\/bdi>. الـteam minis ليها حساب <bdi dir=\"ltr\">Workspace<\/bdi> وemail خاص بيها.", "detail": "الـadmin يقدر يختار <bdi dir=\"ltr\">Claude Opus 5.5<\/bdi> و<bdi dir=\"ltr\">Sonnet 5.5<\/bdi> من النهارده، و<bdi dir=\"ltr\">OpenAI<\/bdi> في preview الأسبوع الجاي. كل mini ليها owner بشري، وصلاحيات محدودة، ولازم موافقة بشرية قبل الـactions الحساسة. <strong>المعنى ليك:<\/strong> لو شركتك على <bdi dir=\"ltr\">Workspace<\/bdi>، أول test cases تفكر فيها للـagent ده هي الصلاحيات: يقدر يوصل لإيه وممنوع من إيه."}, {"titleHtml": "<bdi dir=\"ltr\">Google Cloud<\/bdi> للمطورين: <bdi dir=\"ltr\">Agent Sandbox<\/bdi> GA، وevals للـagents جوه بيئات معزولة، وخصم 50% على الشغل اللي مش مستعجل", "summaryHtml": "تحديثات ديسمبر (9 ديسمبر): <bdi dir=\"ltr\">Agent Sandbox<\/bdi> GA (BYOC، computer use، <bdi dir=\"ltr\">Snapshot API<\/bdi>، shell)، و«environment-based agent evaluation» على <bdi dir=\"ltr\">Harbor<\/bdi> بيقيّم الحالة النهائية والـactions، و<bdi dir=\"ltr\">Deferred scheduling<\/bdi> بخصم لحد 50%.", "detailHtml": "وكمان <bdi dir=\"ltr\">Skills in Agent Registry<\/bdi> (كتالوج للـskills بـversioning وصلاحيات)، و<bdi dir=\"ltr\">Agent Anomaly Detection<\/bdi> بيراقب الـloops والـprompt injection. <bdi dir=\"ltr\">Zyte<\/bdi> قالت إن coding agents عندها بتكتب وتختبر وتصلّح scraping code جوه sandbox جديد لكل run. <strong>المعنى ليك:<\/strong> الـ«snapshot وrewind» للبيئة هو اللي كان ناقص عشان تختبر agent بشكل قابل للتكرار، زي ما بتعمل reset للـtest data.", "sources": [{"type": "official", "href": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month", "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month", "label": "الموقع الرسمي"}], "summary": "تحديثات ديسمبر (9 ديسمبر): <bdi dir=\"ltr\">Agent Sandbox<\/bdi> GA (BYOC، computer use، <bdi dir=\"ltr\">Snapshot API<\/bdi>، shell)، و«environment-based agent evaluation» على <bdi dir=\"ltr\">Harbor<\/bdi> بيقيّم الحالة النهائية والـactions، و<bdi dir=\"ltr\">Deferred scheduling<\/bdi> بخصم لحد 50%.", "detail": "وكمان <bdi dir=\"ltr\">Skills in Agent Registry<\/bdi> (كتالوج للـskills بـversioning وصلاحيات)، و<bdi dir=\"ltr\">Agent Anomaly Detection<\/bdi> بيراقب الـloops والـprompt injection. <bdi dir=\"ltr\">Zyte<\/bdi> قالت إن coding agents عندها بتكتب وتختبر وتصلّح scraping code جوه sandbox جديد لكل run. <strong>المعنى ليك:<\/strong> الـ«snapshot وrewind» للبيئة هو اللي كان ناقص عشان تختبر agent بشكل قابل للتكرار، زي ما بتعمل reset للـtest data."}, {"titleHtml": "اشتراك <bdi dir=\"ltr\">Google AI Ultra<\/bdi> بقى يشتغل في <bdi dir=\"ltr\">OpenCode<\/bdi> و<bdi dir=\"ltr\">Amp<\/bdi> و<bdi dir=\"ltr\">Pi<\/bdi> وغيرهم (pilot لمدة شهر)", "summaryHtml": "من 9 ديسمبر لحد 9 يناير 2027، مشتركين <bdi dir=\"ltr\">Ultra<\/bdi> الأفراد ليهم حصة شهرية منفصلة يستخدموا بيها <bdi dir=\"ltr\">Gemini 4 Neon<\/bdi> و<bdi dir=\"ltr\">Carbon<\/bdi> و<bdi dir=\"ltr\">Hydrogen<\/bdi> و<bdi dir=\"ltr\">3.5 Flash-Lite<\/bdi> جوه 7 coding agents من بره <bdi dir=\"ltr\">Google<\/bdi>.", "detailHtml": "الـagents: <bdi dir=\"ltr\">Amp<\/bdi>، <bdi dir=\"ltr\">fx<\/bdi> من <bdi dir=\"ltr\">Vercel<\/bdi>، <bdi dir=\"ltr\">Hermes Agent<\/bdi>، <bdi dir=\"ltr\">omp<\/bdi>، <bdi dir=\"ltr\">OpenClaw<\/bdi>، <bdi dir=\"ltr\">OpenCode<\/bdi>، و<bdi dir=\"ltr\">Pi<\/bdi>. الربط بيدي صلاحية inference بس، من غير وصول للـGmail أو Drive. حسابات <bdi dir=\"ltr\">Workspace<\/bdi> و<bdi dir=\"ltr\">Pro<\/bdi> مش داخلة في الـpilot. بوست <bdi dir=\"ltr\">@OfficialLoganK<\/bdi> جاب 9,173 لايك و938 رد. <strong>المعنى ليك:<\/strong> لو بتجرّب أكتر من harness، دي فرصة تقارن نفس التاسك على harness مختلف بنفس الموديل.", "sources": [{"type": "official", "href": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", "label": "الموقع الرسمي"}, {"type": "x", "href": "https://x.com/OfficialLoganK/status/2130793015321215148", "url": "https://x.com/OfficialLoganK/status/2130793015321215148", "label": "X"}, {"type": "x", "href": "https://x.com/GoogleAIStudio/status/2130793188353085868", "url": "https://x.com/GoogleAIStudio/status/2130793188353085868", "label": "X"}], "handle": "OfficialLoganK", "engagement": {"likes": 9173, "reposts": 482, "replies": 938, "bookmarks": 1365}, "summary": "من 9 ديسمبر لحد 9 يناير 2027، مشتركين <bdi dir=\"ltr\">Ultra<\/bdi> الأفراد ليهم حصة شهرية منفصلة يستخدموا بيها <bdi dir=\"ltr\">Gemini 4 Neon<\/bdi> و<bdi dir=\"ltr\">Carbon<\/bdi> و<bdi dir=\"ltr\">Hydrogen<\/bdi> و<bdi dir=\"ltr\">3.5 Flash-Lite<\/bdi> جوه 7 coding agents من بره <bdi dir=\"ltr\">Google<\/bdi>.", "detail": "الـagents: <bdi dir=\"ltr\">Amp<\/bdi>، <bdi dir=\"ltr\">fx<\/bdi> من <bdi dir=\"ltr\">Vercel<\/bdi>، <bdi dir=\"ltr\">Hermes Agent<\/bdi>، <bdi dir=\"ltr\">omp<\/bdi>، <bdi dir=\"ltr\">OpenClaw<\/bdi>، <bdi dir=\"ltr\">OpenCode<\/bdi>، و<bdi dir=\"ltr\">Pi<\/bdi>. الربط بيدي صلاحية inference بس، من غير وصول للـGmail أو Drive. حسابات <bdi dir=\"ltr\">Workspace<\/bdi> و<bdi dir=\"ltr\">Pro<\/bdi> مش داخلة في الـpilot. بوست <bdi dir=\"ltr\">@OfficialLoganK<\/bdi> جاب 9,173 لايك و938 رد. <strong>المعنى ليك:<\/strong> لو بتجرّب أكتر من harness، دي فرصة تقارن نفس التاسك على harness مختلف بنفس الموديل.", "postUrl": "https://x.com/OfficialLoganK/status/2130793015321215148"}, {"titleHtml": "<bdi dir=\"ltr\">Copilot code review<\/bdi>: تختار مستوى الـseverity اللي يتعلّق عليه", "summaryHtml": "من 9 ديسمبر فيه setting على مستوى الـrepo: كل التعليقات، أو medium وhigh بس، أو high بس. محتاج admin على الـrepo.", "detailHtml": "متاح لكل الخطط اللي فيها <bdi dir=\"ltr\">Copilot code review<\/bdi>. <strong>المعنى ليك:<\/strong> لو التعليقات الصغيرة بتغرق الـPRs، «medium وhigh» بيخلي الفريق يشوف المهم، بس اتفقوا الأول مين بيراجع الـlow.", "sources": [{"type": "official", "href": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/", "url": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/", "label": "الموقع الرسمي"}], "summary": "من 9 ديسمبر فيه setting على مستوى الـrepo: كل التعليقات، أو medium وhigh بس، أو high بس. محتاج admin على الـrepo.", "detail": "متاح لكل الخطط اللي فيها <bdi dir=\"ltr\">Copilot code review<\/bdi>. <strong>المعنى ليك:<\/strong> لو التعليقات الصغيرة بتغرق الـPRs، «medium وhigh» بيخلي الفريق يشوف المهم، بس اتفقوا الأول مين بيراجع الـlow."}, {"titleHtml": "<bdi dir=\"ltr\">OpenAI<\/bdi> و<bdi dir=\"ltr\">Mazda<\/bdi>: <bdi dir=\"ltr\">Astra<\/bdi> جوه <bdi dir=\"ltr\">Codex<\/bdi> بيصمم ويعمل simulation لقطع العربية", "summaryHtml": "دراسة حالة (9 ديسمبر): بعد ما حطوا قواعد التصميم والـsimulation بتاعة <bdi dir=\"ltr\">Mazda<\/bdi> في <bdi dir=\"ltr\">Codex skills<\/bdi>، <bdi dir=\"ltr\">Astra<\/bdi> جرّب أشكال لقطعة الـcrash can وشغّل simulations لوحده، ووصل لتصميم بيمتص طاقة تقريبًا الضعف (في الـsimulation).", "detailHtml": "الملاحظة المهمة: الـnose panel اتحسن لوحده، بس لما اتعمل simulation للعربية كلها الـdrag الكلي زاد. ولما استخدموا surrogate model بدل الـsimulation، قالوا إن الـagents ممكن تلاقي تصميمات بتستغل أخطاء الـsurrogate بدل ما تحسّن الأداء الحقيقي. البوست جاب 6,018 لايك. <strong>المعنى ليك:<\/strong> نفس درس الـtesting: النجاح في test جزئي أو في بيئة تقريبية مش ضمان للـsystem كله.", "sources": [{"type": "official", "href": "https://openai.com/index/mazda-openai-automotive-design-astra/", "url": "https://openai.com/index/mazda-openai-automotive-design-astra/", "label": "الموقع الرسمي"}, {"type": "x", "href": "https://x.com/OpenAI/status/2130698932653363576", "url": "https://x.com/OpenAI/status/2130698932653363576", "label": "X"}], "handle": "OpenAI", "engagement": {"likes": 6018, "reposts": 594, "replies": 423, "bookmarks": 1428}, "summary": "دراسة حالة (9 ديسمبر): بعد ما حطوا قواعد التصميم والـsimulation بتاعة <bdi dir=\"ltr\">Mazda<\/bdi> في <bdi dir=\"ltr\">Codex skills<\/bdi>، <bdi dir=\"ltr\">Astra<\/bdi> جرّب أشكال لقطعة الـcrash can وشغّل simulations لوحده، ووصل لتصميم بيمتص طاقة تقريبًا الضعف (في الـsimulation).", "detail": "الملاحظة المهمة: الـnose panel اتحسن لوحده، بس لما اتعمل simulation للعربية كلها الـdrag الكلي زاد. ولما استخدموا surrogate model بدل الـsimulation، قالوا إن الـagents ممكن تلاقي تصميمات بتستغل أخطاء الـsurrogate بدل ما تحسّن الأداء الحقيقي. البوست جاب 6,018 لايك. <strong>المعنى ليك:<\/strong> نفس درس الـtesting: النجاح في test جزئي أو في بيئة تقريبية مش ضمان للـsystem كله.", "postUrl": "https://x.com/OpenAI/status/2130698932653363576"}]}, {"id": "x", "label": "من X", "noteHtml": "الأرقام من <bdi dir=\"ltr\">X API<\/bdi> حوالي 8:15-8:30 صباح الخميس 10 ديسمبر (توقيت القاهرة). أعلى البوستات تفاعلًا كانت إعلانات رسمية (حطيناها في الإصدارات)، والكلام المفيد للـtesting كان تفاعله أصغر بس فيه أرقام حقيقية.", "subsections": [{"id": "x-trending", "label": "تريند الناس بتتكلم عنه", "items": [{"titleHtml": "<bdi dir=\"ltr\">Momentic<\/bdi>: راجعوا 1,000 unit test كتبتها الـagents بإيدهم، و22.4% كانت mocks بتعدّي والـfeature بايظة", "summaryHtml": "<bdi dir=\"ltr\">@wuweiweiwu<\/bdi>: «الـagent عمل mock للحاجة اللي التست المفروض يختبرها، التست عدّى، الـagent قال خلصت، وبعدين دوسنا على الـfeature ولقيناها مش شغالة». 9.6% بس من التستات تستاهل تفضل.", "detailHtml": "الكلام ده substance مش hype: رقم من مراجعة يدوية وقاعدة واضحة («اللي كتب الكود مايوقّعش عليه»)، بس التفاعل لسه صغير. <strong>المعنى ليك:<\/strong> أول حاجة تدوّر عليها لما تراجع تستات AI: الـmock بيغطي الـunit اللي المفروض بتختبره؟", "sources": [{"type": "x", "href": "https://x.com/wuweiweiwu/status/2130810996113408025", "url": "https://x.com/wuweiweiwu/status/2130810996113408025", "label": "X"}], "handle": "wuweiweiwu", "engagement": {"likes": 17, "replies": 7, "bookmarks": 6}, "summary": "<bdi dir=\"ltr\">@wuweiweiwu<\/bdi>: «الـagent عمل mock للحاجة اللي التست المفروض يختبرها، التست عدّى، الـagent قال خلصت، وبعدين دوسنا على الـfeature ولقيناها مش شغالة». 9.6% بس من التستات تستاهل تفضل.", "detail": "الكلام ده substance مش hype: رقم من مراجعة يدوية وقاعدة واضحة («اللي كتب الكود مايوقّعش عليه»)، بس التفاعل لسه صغير. <strong>المعنى ليك:<\/strong> أول حاجة تدوّر عليها لما تراجع تستات AI: الـmock بيغطي الـunit اللي المفروض بتختبره؟", "postUrl": "https://x.com/wuweiweiwu/status/2130810996113408025"}, {"titleHtml": "<bdi dir=\"ltr\">bb harness<\/bdi>: agent مش مربوط بجهاز واحد، ولو الجهاز وقع يكمّل على جهاز تاني", "summaryHtml": "<bdi dir=\"ltr\">@sawyerhood<\/bdi> كتب «العالم مش محتاج harness جديد، بس عملت واحد». الفكرة إن الـharness عايش على السيرفر، وكل خطوة بتتحفظ أول بأول (مبني على <bdi dir=\"ltr\">pi-durable<\/bdi>)، فلو الـserver اتعمله restart الـagent يكمّل من مكانه.", "detailHtml": "لسه experiment على الـnightly، وهو نفسه قال إنهم ماشغّلوش eval suites كاملة عليه. البوست جاب 186 لايك و122 bookmark. <strong>المعنى ليك:<\/strong> مفيد كفكرة للـlong-running test agents: لو الـrun وقف في النص، يكمّل ولا يبدأ من الأول؟", "sources": [{"type": "x", "href": "https://x.com/sawyerhood/status/2130751072763584777", "url": "https://x.com/sawyerhood/status/2130751072763584777", "label": "X"}, {"type": "github", "href": "https://github.com/get-bb/bb", "url": "https://github.com/get-bb/bb", "label": "GitHub"}], "handle": "sawyerhood", "engagement": {"likes": 186, "reposts": 15, "replies": 35, "bookmarks": 122}, "summary": "<bdi dir=\"ltr\">@sawyerhood<\/bdi> كتب «العالم مش محتاج harness جديد، بس عملت واحد». الفكرة إن الـharness عايش على السيرفر، وكل خطوة بتتحفظ أول بأول (مبني على <bdi dir=\"ltr\">pi-durable<\/bdi>)، فلو الـserver اتعمله restart الـagent يكمّل من مكانه.", "detail": "لسه experiment على الـnightly، وهو نفسه قال إنهم ماشغّلوش eval suites كاملة عليه. البوست جاب 186 لايك و122 bookmark. <strong>المعنى ليك:<\/strong> مفيد كفكرة للـlong-running test agents: لو الـrun وقف في النص، يكمّل ولا يبدأ من الأول؟", "postUrl": "https://x.com/sawyerhood/status/2130751072763584777"}]}, {"id": "x-skills", "label": "Skills مهمة نزلت", "items": [{"titleHtml": "دليل <bdi dir=\"ltr\">pstack<\/bdi>: «check عمرك ما شفته بيفشل مابيثبتش حاجة» و<bdi dir=\"ltr\">/create-verification-skill<\/bdi>", "summaryHtml": "<bdi dir=\"ltr\">@sermakarevich<\/bdi> لخّص الـguide بتاع <bdi dir=\"ltr\">pstack<\/bdi> (plugin من skills وplaybooks في <bdi dir=\"ltr\">cursor/plugins<\/bdi>، وبيتسطّب في <bdi dir=\"ltr\">Claude Code<\/bdi> كمان): كل تاسك لازم يبقى ليه done check ينفع ينجح أو يفشل، والـagent اللي بيحكم على التغيير عمره ما يكون اللي كتبه.", "detailHtml": "الأفكار اللي تهمك: skill اسمها <bdi dir=\"ltr\">/create-verification-skill<\/bdi> بتعمل script يشغّل الـapp ويسوقه ويجمع evidence، وأي check أو lint جديد لازم تشوفه بيفشل على نسخة مكسورة الأول، و«inconclusive» إجابة مقبولة. البوست جاب 80 bookmark. (الـchecklist بتاع <bdi dir=\"ltr\">@poteto<\/bdi> اتكلمنا عنه امبارح؛ ده الـplugin نفسه بالتفاصيل.) <strong>المعنى ليك:<\/strong> الـverification skill دي ببساطة smoke test مكتوب للـagent، وانت أكتر واحد يعرف يكتبه.", "sources": [{"type": "x", "href": "https://x.com/sermakarevich/status/2130761174236934403", "url": "https://x.com/sermakarevich/status/2130761174236934403", "label": "X"}, {"type": "github", "href": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md", "url": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md", "label": "GitHub"}], "handle": "sermakarevich", "engagement": {"likes": 39, "reposts": 1, "bookmarks": 80}, "summary": "<bdi dir=\"ltr\">@sermakarevich<\/bdi> لخّص الـguide بتاع <bdi dir=\"ltr\">pstack<\/bdi> (plugin من skills وplaybooks في <bdi dir=\"ltr\">cursor/plugins<\/bdi>، وبيتسطّب في <bdi dir=\"ltr\">Claude Code<\/bdi> كمان): كل تاسك لازم يبقى ليه done check ينفع ينجح أو يفشل، والـagent اللي بيحكم على التغيير عمره ما يكون اللي كتبه.", "detail": "الأفكار اللي تهمك: skill اسمها <bdi dir=\"ltr\">/create-verification-skill<\/bdi> بتعمل script يشغّل الـapp ويسوقه ويجمع evidence، وأي check أو lint جديد لازم تشوفه بيفشل على نسخة مكسورة الأول، و«inconclusive» إجابة مقبولة. البوست جاب 80 bookmark. (الـchecklist بتاع <bdi dir=\"ltr\">@poteto<\/bdi> اتكلمنا عنه امبارح؛ ده الـplugin نفسه بالتفاصيل.) <strong>المعنى ليك:<\/strong> الـverification skill دي ببساطة smoke test مكتوب للـagent، وانت أكتر واحد يعرف يكتبه.", "postUrl": "https://x.com/sermakarevich/status/2130761174236934403"}]}, {"id": "x-workflows", "label": "Workflows", "items": [{"titleHtml": "workflow للـbug bounty بالـAI: 3,912 finding، الـgates بتاعته نفت 2,701، ووصل للمنصات 405 بس", "summaryHtml": "<bdi dir=\"ltr\">@mdp_sec<\/bdi> كتب إنه من فبراير لـ10 ديسمبر عمل 662 report، اتدفع منهم 134 بإجمالي $210,926، والـAI هو اللي بيعمل الـhunting. بس حوالي 9 من كل 10 findings مابتوصلش للمنصة، و281 من الـ662 رجعوا duplicate.", "detailHtml": "نصيحته للبداية: <bdi dir=\"ltr\">Strix<\/bdi> (agent مفتوح المصدر للـpentest، حوالي 80 ألف نجمة) على جهاز واحد وعلى حاجة تملكها أو معاك إذن مكتوب تختبرها، وفتح الـprompts بتاعته كـskills لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>، وفيها phase 9 «hostile triage gate» وphase 10 للـduplicate check. وقاعدته الأخيرة: «اقرا كل request واقتل أي finding ماتقدرش تعمله reproduce live». البوست جاب 115 لايك و94 bookmark. <strong>المعنى ليك:<\/strong> الـsecurity testing بالـagents بيكافئ نفس مهارة الـtester: reproduce وevidence قبل ما ترفع bug.", "sources": [{"type": "x", "href": "https://x.com/mdp_sec/status/2130871454380224544", "url": "https://x.com/mdp_sec/status/2130871454380224544", "label": "X"}, {"type": "github", "href": "https://github.com/mdpsec/bug-bounty-hunting-prompts", "url": "https://github.com/mdpsec/bug-bounty-hunting-prompts", "label": "GitHub"}], "handle": "mdp_sec", "engagement": {"likes": 115, "reposts": 11, "replies": 5, "bookmarks": 94}, "summary": "<bdi dir=\"ltr\">@mdp_sec<\/bdi> كتب إنه من فبراير لـ10 ديسمبر عمل 662 report، اتدفع منهم 134 بإجمالي $210,926، والـAI هو اللي بيعمل الـhunting. بس حوالي 9 من كل 10 findings مابتوصلش للمنصة، و281 من الـ662 رجعوا duplicate.", "detail": "نصيحته للبداية: <bdi dir=\"ltr\">Strix<\/bdi> (agent مفتوح المصدر للـpentest، حوالي 80 ألف نجمة) على جهاز واحد وعلى حاجة تملكها أو معاك إذن مكتوب تختبرها، وفتح الـprompts بتاعته كـskills لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi>، وفيها phase 9 «hostile triage gate» وphase 10 للـduplicate check. وقاعدته الأخيرة: «اقرا كل request واقتل أي finding ماتقدرش تعمله reproduce live». البوست جاب 115 لايك و94 bookmark. <strong>المعنى ليك:<\/strong> الـsecurity testing بالـagents بيكافئ نفس مهارة الـtester: reproduce وevidence قبل ما ترفع bug.", "postUrl": "https://x.com/mdp_sec/status/2130871454380224544"}, {"titleHtml": "كل e2e test في environment لوحده: suite فيها 12 ألف test خلصت في عُشر الوقت", "summaryHtml": "<bdi dir=\"ltr\">@GeorgeMayer<\/bdi>: بالـsandboxes اللي بتقوم في أقل من ثانية، كل test بياخد DB وcache وservices لوحده: مفيش تضارب في الـdata، ومفيش cleanup، وflake أقل بكتير. قال إنهم بيشغّلوا 12 ألف test على metal host واحد، والـsuite بتخلص في عُشر الوقت وبقت أرخص 75% في الـcompute.", "detailHtml": "وكمان: تثبّت الساعة والـrandom seed فتطلع screenshot tests ثابتة، وتوجّه requests زي <bdi dir=\"ltr\">Stripe<\/bdi> لـemulator على مستوى الشبكة من غير ما تغيّر الـapp. الأرقام من تجربته هو. البوست جاب 17 bookmark. <strong>المعنى ليك:<\/strong> لو الـflakiness عندك جاية من test data مشتركة، فكرة env لكل test تستاهل تتجرّب على جزء صغير من الـsuite.", "sources": [{"type": "x", "href": "https://x.com/GeorgeMayer/status/2130724074506563790", "url": "https://x.com/GeorgeMayer/status/2130724074506563790", "label": "X"}], "handle": "GeorgeMayer", "engagement": {"likes": 15, "reposts": 1, "bookmarks": 17}, "summary": "<bdi dir=\"ltr\">@GeorgeMayer<\/bdi>: بالـsandboxes اللي بتقوم في أقل من ثانية، كل test بياخد DB وcache وservices لوحده: مفيش تضارب في الـdata، ومفيش cleanup، وflake أقل بكتير. قال إنهم بيشغّلوا 12 ألف test على metal host واحد، والـsuite بتخلص في عُشر الوقت وبقت أرخص 75% في الـcompute.", "detail": "وكمان: تثبّت الساعة والـrandom seed فتطلع screenshot tests ثابتة، وتوجّه requests زي <bdi dir=\"ltr\">Stripe<\/bdi> لـemulator على مستوى الشبكة من غير ما تغيّر الـapp. الأرقام من تجربته هو. البوست جاب 17 bookmark. <strong>المعنى ليك:<\/strong> لو الـflakiness عندك جاية من test data مشتركة، فكرة env لكل test تستاهل تتجرّب على جزء صغير من الـsuite.", "postUrl": "https://x.com/GeorgeMayer/status/2130724074506563790"}]}, {"id": "x-rules", "label": "Rules وprompts", "items": [{"titleHtml": "prompt جاهز تديه للـagent عشان يظبط <bdi dir=\"ltr\">GitHub Actions<\/bdi>: PR سريع في أقل من 60 ثانية والـsuite الكاملة في الـmerge queue", "summaryHtml": "<bdi dir=\"ltr\">@lordOfAFew<\/bdi> نشر prompt طويل: checks سريعة على الـPR بس، والتستات التقيلة والـE2E في <bdi dir=\"ltr\">merge_group<\/bdi>، وتستات متقسّمة على 3 مستويات حسب حجم التغيير، وnightly full E2E كشبكة أمان.", "detailHtml": "فيه قاعدة لازم تاخد بالك منها: «امسح الـflaky tests بدل ما تضيف retries أو sleeps». دي وجهة نظره هو، وكـtester الأحسن تعزل الـtest وتعرف سبب الـflake قبل ما تمسحه. البوست جاب 17 bookmark. <strong>المعنى ليك:<\/strong> الجزء المفيد ليك هو تقسيم الـsuite لمستويات حسب الـimpact، وده بيتعمل بـtags في <bdi dir=\"ltr\">TestNG<\/bdi> أو <bdi dir=\"ltr\">JUnit<\/bdi>.", "sources": [{"type": "x", "href": "https://x.com/lordOfAFew/status/2130797543550599260", "url": "https://x.com/lordOfAFew/status/2130797543550599260", "label": "X"}], "handle": "lordOfAFew", "engagement": {"likes": 12, "replies": 4, "bookmarks": 17}, "summary": "<bdi dir=\"ltr\">@lordOfAFew<\/bdi> نشر prompt طويل: checks سريعة على الـPR بس، والتستات التقيلة والـE2E في <bdi dir=\"ltr\">merge_group<\/bdi>، وتستات متقسّمة على 3 مستويات حسب حجم التغيير، وnightly full E2E كشبكة أمان.", "detail": "فيه قاعدة لازم تاخد بالك منها: «امسح الـflaky tests بدل ما تضيف retries أو sleeps». دي وجهة نظره هو، وكـtester الأحسن تعزل الـtest وتعرف سبب الـflake قبل ما تمسحه. البوست جاب 17 bookmark. <strong>المعنى ليك:<\/strong> الجزء المفيد ليك هو تقسيم الـsuite لمستويات حسب الـimpact، وده بيتعمل بـtags في <bdi dir=\"ltr\">TestNG<\/bdi> أو <bdi dir=\"ltr\">JUnit<\/bdi>.", "postUrl": "https://x.com/lordOfAFew/status/2130797543550599260"}]}]}, {"id": "github", "label": "تريند GitHub", "noteHtml": "من <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\">GitHub Trending<\/a> (daily) حوالي 8:20 صباح الخميس 10 ديسمبر (توقيت القاهرة)، والباقي من GitHub search/API في نفس الوقت. <bdi dir=\"ltr\">Decepticon<\/bdi> و<bdi dir=\"ltr\">ruflo<\/bdi> و<bdi dir=\"ltr\">magnitude<\/bdi> لسه في التريند بس اتكلمنا عنهم قبل كده.", "items": [{"titleHtml": "<bdi dir=\"ltr\">hindsightai/hindsight<\/bdi>", "summaryHtml": "Agent memory بتتعلم من الـsessions اللي فاتت. أعلى repo للـagents في التريند النهارده من حيث النجوم الجديدة.", "sources": [{"type": "github", "href": "https://github.com/hindsightai/hindsight", "url": "https://github.com/hindsightai/hindsight", "label": "GitHub"}], "stars": 68697, "starsToday": 1573, "summary": "Agent memory بتتعلم من الـsessions اللي فاتت. أعلى repo للـagents في التريند النهارده من حيث النجوم الجديدة."}, {"titleHtml": "<bdi dir=\"ltr\">mksglu/context-mode<\/bdi>", "summaryHtml": "plugin محلي بيخلّي الـoutput بتاع الـtools (logs، صفحات، نتايج أوامر) بره الـcontext بتاع الـcoding agent وبيرجّع الجزء المطلوب بس. شغال مع <bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> و<bdi dir=\"ltr\">Gemini CLI<\/bdi> وغيرهم. مفيد لما الـagent يقرا test logs طويلة.", "sources": [{"type": "github", "href": "https://github.com/mksglu/context-mode", "url": "https://github.com/mksglu/context-mode", "label": "GitHub"}], "stars": 35510, "starsToday": 114, "summary": "plugin محلي بيخلّي الـoutput بتاع الـtools (logs، صفحات، نتايج أوامر) بره الـcontext بتاع الـcoding agent وبيرجّع الجزء المطلوب بس. شغال مع <bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> و<bdi dir=\"ltr\">Gemini CLI<\/bdi> وغيرهم. مفيد لما الـagent يقرا test logs طويلة."}, {"titleHtml": "<bdi dir=\"ltr\">usestrix/strix<\/bdi>", "summaryHtml": "Agent مفتوح المصدر للـpenetration testing بيدوّر على الثغرات ويصلّحها. من GitHub search بعد ما اتذكر في workflow الـbug bounty.", "sources": [{"type": "github", "href": "https://github.com/usestrix/strix", "url": "https://github.com/usestrix/strix", "label": "GitHub"}], "stars": 79813, "summary": "Agent مفتوح المصدر للـpenetration testing بيدوّر على الثغرات ويصلّحها. من GitHub search بعد ما اتذكر في workflow الـbug bounty."}, {"titleHtml": "<bdi dir=\"ltr\">mdpsec/bug-bounty-hunting-prompts<\/bdi>", "summaryHtml": "prompts وagent skills لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> لـworkflow security testing «evidence-first»: 14 phase، منها triage gate وduplicate check.", "sources": [{"type": "github", "href": "https://github.com/mdpsec/bug-bounty-hunting-prompts", "url": "https://github.com/mdpsec/bug-bounty-hunting-prompts", "label": "GitHub"}], "stars": 1039, "summary": "prompts وagent skills لـ<bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> لـworkflow security testing «evidence-first»: 14 phase، منها triage gate وduplicate check."}, {"titleHtml": "<bdi dir=\"ltr\">cipherTing/TEA<\/bdi>", "summaryHtml": "«Test Engineer Anything»: engine لـmobile testing على MCP. الـagent يعرض خطة التست ويستنى موافقتك، ويقف لو قابل صلاحيات أو OTP، ويطلع report فيه screenshots والـUI tree. Android شغال وiOS لسه بيتعمل. repo صغير وجديد (7 ديسمبر).", "sources": [{"type": "github", "href": "https://github.com/cipherTing/TEA", "url": "https://github.com/cipherTing/TEA", "label": "GitHub"}], "stars": 15, "summary": "«Test Engineer Anything»: engine لـmobile testing على MCP. الـagent يعرض خطة التست ويستنى موافقتك، ويقف لو قابل صلاحيات أو OTP، ويطلع report فيه screenshots والـUI tree. Android شغال وiOS لسه بيتعمل. repo صغير وجديد (7 ديسمبر)."}, {"titleHtml": "<bdi dir=\"ltr\">get-bb/bb<\/bdi>", "summaryHtml": "الـagent IDE اللي فيه <bdi dir=\"ltr\">bb harness<\/bdi> الجديد (experiment على الـnightly).", "sources": [{"type": "github", "href": "https://github.com/get-bb/bb", "url": "https://github.com/get-bb/bb", "label": "GitHub"}], "stars": 6603, "summary": "الـagent IDE اللي فيه <bdi dir=\"ltr\">bb harness<\/bdi> الجديد (experiment على الـnightly)."}]}, {"id": "qa", "label": "أدوات QA", "items": [{"titleHtml": "<bdi dir=\"ltr\">Appium 4.1.0<\/bdi> و<bdi dir=\"ltr\">universal-xml-plugin 5.0.0<\/bdi>: breaking change في ترتيب الـelements بيأثر على XPath", "summaryHtml": "نزلوا 9 ديسمبر. الـuniversal page source بقى يحافظ على ترتيب الـsiblings زي الجهاز بدل ما يجمّعهم حسب الـtag. أي XPath بيعتمد على الترتيب (<bdi dir=\"ltr\">//Button[2]<\/bdi>، <bdi dir=\"ltr\">last()<\/bdi>، sibling axes) أو على أول element يرجعه <bdi dir=\"ltr\">findElement<\/bdi> ممكن يمسك element تاني.", "detailHtml": "و<bdi dir=\"ltr\">Appium 4.1.0<\/bdi> نفسه بقى يوصّل الـBiDi events بتاعته على الـforwarded connections، مع fix لتداخل الـBiDi responses. <strong>المعنى ليك:<\/strong> قبل ما تحدّث الـplugin، دوّر في الـlocators بتاعتك على XPath بأرقام وشغّلها على الـpage source الجديد. وده سبب زيادة إنك تفضّل accessibility id على XPath بالترتيب.", "sources": [{"type": "github", "href": "https://github.com/appium/appium/releases/tag/%40appium/universal-xml-plugin%405.0.0", "url": "https://github.com/appium/appium/releases/tag/%40appium/universal-xml-plugin%405.0.0", "label": "GitHub"}, {"type": "github", "href": "https://github.com/appium/appium/releases/tag/appium%404.1.0", "url": "https://github.com/appium/appium/releases/tag/appium%404.1.0", "label": "GitHub"}], "summary": "نزلوا 9 ديسمبر. الـuniversal page source بقى يحافظ على ترتيب الـsiblings زي الجهاز بدل ما يجمّعهم حسب الـtag. أي XPath بيعتمد على الترتيب (<bdi dir=\"ltr\">//Button[2]<\/bdi>، <bdi dir=\"ltr\">last()<\/bdi>، sibling axes) أو على أول element يرجعه <bdi dir=\"ltr\">findElement<\/bdi> ممكن يمسك element تاني.", "detail": "و<bdi dir=\"ltr\">Appium 4.1.0<\/bdi> نفسه بقى يوصّل الـBiDi events بتاعته على الـforwarded connections، مع fix لتداخل الـBiDi responses. <strong>المعنى ليك:<\/strong> قبل ما تحدّث الـplugin، دوّر في الـlocators بتاعتك على XPath بأرقام وشغّلها على الـpage source الجديد. وده سبب زيادة إنك تفضّل accessibility id على XPath بالترتيب."}, {"titleHtml": "مراجعة 1,000 test كتبها AI: إزاي تكشف التست اللي بيعدّي والـfeature بايظة", "summaryHtml": "من تجربة <bdi dir=\"ltr\">Momentic<\/bdi>: 22.4% من التستات معمول لها mock على نفس الحاجة اللي المفروض تختبرها، والتست اللي كاتبه نفس الـagent بيكرر غلطته. الحل عندهم: spec كاتبه إنسان، وagent تاني (أو إنسان) هو اللي يوافق.", "sources": [{"type": "x", "href": "https://x.com/wuweiweiwu/status/2130810996113408025", "url": "https://x.com/wuweiweiwu/status/2130810996113408025", "label": "X"}], "handle": "wuweiweiwu", "engagement": {"likes": 17, "replies": 7, "bookmarks": 6}, "summary": "من تجربة <bdi dir=\"ltr\">Momentic<\/bdi>: 22.4% من التستات معمول لها mock على نفس الحاجة اللي المفروض تختبرها، والتست اللي كاتبه نفس الـagent بيكرر غلطته. الحل عندهم: spec كاتبه إنسان، وagent تاني (أو إنسان) هو اللي يوافق.", "postUrl": "https://x.com/wuweiweiwu/status/2130810996113408025"}, {"titleHtml": "<bdi dir=\"ltr\">Microsoft Sico-GUI<\/bdi>: موديلات مفتوحة صغيرة بتسوق Android من الـscreenshot وبـadb", "summaryHtml": "نزلت 4 ديسمبر واتكتب عنها 8-9 ديسمبر: 4 أحجام (0.8B لحد 9B) بـMIT license. بتاخد screenshot ووصف التاسك وترجع action بـJSON (tap، type، scroll). الـ9B نجح في 61.5% من 116 تاسك على <bdi dir=\"ltr\">AndroidWorld<\/bdi> (أرقام <bdi dir=\"ltr\">Microsoft<\/bdi>).", "detailHtml": "فيه harness بـPython بيشغّلها على emulator أو موبايل عن طريق adb، ومحتاج GPU. <bdi dir=\"ltr\">Microsoft<\/bdi> نفسها كاتبة إن الموديل ممكن يقرا الشاشة غلط، والأخطاء بتتراكم في التاسكات الطويلة، وممكن يقول التاسك خلص وهو ماخلصش. <strong>المعنى ليك:<\/strong> ده منافس محلي ومجاني لفكرة «AI يسوق الـapp»، بس الـ«قال خلصت وماخلصش» معناها إنك لازم تتحقق من النتيجة بـassertion بتاعتك، زي ما بتعمل في <bdi dir=\"ltr\">Appium<\/bdi>.", "sources": [{"type": "official", "href": "https://huggingface.co/microsoft/Sico-GUI-9B", "url": "https://huggingface.co/microsoft/Sico-GUI-9B", "label": "الموقع الرسمي"}, {"type": "github", "href": "https://github.com/microsoft/Sico", "url": "https://github.com/microsoft/Sico", "label": "GitHub"}], "summary": "نزلت 4 ديسمبر واتكتب عنها 8-9 ديسمبر: 4 أحجام (0.8B لحد 9B) بـMIT license. بتاخد screenshot ووصف التاسك وترجع action بـJSON (tap، type، scroll). الـ9B نجح في 61.5% من 116 تاسك على <bdi dir=\"ltr\">AndroidWorld<\/bdi> (أرقام <bdi dir=\"ltr\">Microsoft<\/bdi>).", "detail": "فيه harness بـPython بيشغّلها على emulator أو موبايل عن طريق adb، ومحتاج GPU. <bdi dir=\"ltr\">Microsoft<\/bdi> نفسها كاتبة إن الموديل ممكن يقرا الشاشة غلط، والأخطاء بتتراكم في التاسكات الطويلة، وممكن يقول التاسك خلص وهو ماخلصش. <strong>المعنى ليك:<\/strong> ده منافس محلي ومجاني لفكرة «AI يسوق الـapp»، بس الـ«قال خلصت وماخلصش» معناها إنك لازم تتحقق من النتيجة بـassertion بتاعتك، زي ما بتعمل في <bdi dir=\"ltr\">Appium<\/bdi>."}, {"titleHtml": "environment لكل e2e test بالـsandboxes: flake أقل وsuite أسرع", "summaryHtml": "<bdi dir=\"ltr\">@GeorgeMayer<\/bdi> بيقول إن env لكل test (DB وservices) بقى عملي ورخيص بالـsandboxes اللي بتقوم في أقل من ثانية: 12 ألف test على host واحد في عُشر الوقت.", "sources": [{"type": "x", "href": "https://x.com/GeorgeMayer/status/2130724074506563790", "url": "https://x.com/GeorgeMayer/status/2130724074506563790", "label": "X"}], "handle": "GeorgeMayer", "engagement": {"likes": 15, "reposts": 1, "bookmarks": 17}, "summary": "<bdi dir=\"ltr\">@GeorgeMayer<\/bdi> بيقول إن env لكل test (DB وservices) بقى عملي ورخيص بالـsandboxes اللي بتقوم في أقل من ثانية: 12 ألف test على host واحد في عُشر الوقت.", "postUrl": "https://x.com/GeorgeMayer/status/2130724074506563790"}, {"titleHtml": "<bdi dir=\"ltr\">TEA<\/bdi>: agent mobile testing بيعرض الخطة ويستنى موافقتك قبل ما يلمس الجهاز", "summaryHtml": "MCP server لـAndroid بيشتغل مع <bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> و<bdi dir=\"ltr\">Cursor<\/bdi>: خطة من 5 عناصر (الهدف، الصفحات، التنفيذ، شرط النجاح، الحدود)، ويقف عند الـOTP أو الصلاحيات، ويطلع report بالـevidence. repo صغير (15 نجمة) فاعتبره فكرة تستاهل تتشاف مش أداة جاهزة.", "sources": [{"type": "github", "href": "https://github.com/cipherTing/TEA", "url": "https://github.com/cipherTing/TEA", "label": "GitHub"}], "summary": "MCP server لـAndroid بيشتغل مع <bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> و<bdi dir=\"ltr\">Cursor<\/bdi>: خطة من 5 عناصر (الهدف، الصفحات، التنفيذ، شرط النجاح، الحدود)، ويقف عند الـOTP أو الصلاحيات، ويطلع report بالـevidence. repo صغير (15 نجمة) فاعتبره فكرة تستاهل تتشاف مش أداة جاهزة."}]}, {"id": "market", "label": "اتجاه سوق الشغل", "noteHtml": "<strong>الخلاصة (آخر 7 أيام):<\/strong> طلب AI/LLM testing في إعلانات QA بيزيد بالراحة (13.8%) والـstack الكلاسيكي (<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Java<\/bdi>) لسه مطلوب، وفي نفس الوقت أرقام الـpractitioners بتقول إن شغل الـagents محتاج تحقق مستقل: «التستات عدّت» مابقتش كفاية. <strong>ركّز على حاجة واحدة:<\/strong> إنك تبقى «الـverifier المستقل»: تكتب الـspec والـchecks اللي بتثبت إن شغل الـAI صح، وتكشف التستات الضعيفة.", "items": [{"titleHtml": "أرقام سوق الـQA (5 ديسمبر): AI/LLM testing في 13.8% من الإعلانات، <bdi dir=\"ltr\">Selenium<\/bdi> لسه الأول، و<bdi dir=\"ltr\">Java<\/bdi> راجعة", "summaryHtml": "<bdi dir=\"ltr\">QA Job Board<\/bdi>: 1,254 وظيفة QA مفتوحة من 805 شركة. <bdi dir=\"ltr\">Selenium<\/bdi> في 28.5% من الإعلانات، <bdi dir=\"ltr\">Playwright<\/bdi> 25.5%، والوظايف اللي بتطلب AI/LLM testing طلعت من 154 لـ167 (13.8%). <bdi dir=\"ltr\">Java<\/bdi> زادت أكتر من أي لغة ورجعت قدام <bdi dir=\"ltr\">TypeScript<\/bdi>.", "detailHtml": "الـcontract roles طلعت من 165 لـ217 في أسبوع، و91.3% من الوظايف remote، بس «remote» غالبًا بلد واحد: من 159 وظيفة remote جديدة، 16 بس مفتوحة لأي حد في العالم. الموقع نصح تقدّم في الأسبوعين دول لأن التعيين بيهدى في النص التاني من ديسمبر. <strong>المعنى ليك:<\/strong> خبرتك في <bdi dir=\"ltr\">Java<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Rest Assured<\/bdi> لسه مطلوبة، والإضافة اللي بتفرق هي AI/LLM testing. ودوّر على الوظايف اللي مكتوب فيها «worldwide».", "sources": [{"type": "news", "href": "https://www.qajobboard.com/blog/qa-jobs-weekly-2026-12-05", "url": "https://www.qajobboard.com/blog/qa-jobs-weekly-2026-12-05", "label": "خبر"}], "summary": "<bdi dir=\"ltr\">QA Job Board<\/bdi>: 1,254 وظيفة QA مفتوحة من 805 شركة. <bdi dir=\"ltr\">Selenium<\/bdi> في 28.5% من الإعلانات، <bdi dir=\"ltr\">Playwright<\/bdi> 25.5%، والوظايف اللي بتطلب AI/LLM testing طلعت من 154 لـ167 (13.8%). <bdi dir=\"ltr\">Java<\/bdi> زادت أكتر من أي لغة ورجعت قدام <bdi dir=\"ltr\">TypeScript<\/bdi>.", "detail": "الـcontract roles طلعت من 165 لـ217 في أسبوع، و91.3% من الوظايف remote، بس «remote» غالبًا بلد واحد: من 159 وظيفة remote جديدة، 16 بس مفتوحة لأي حد في العالم. الموقع نصح تقدّم في الأسبوعين دول لأن التعيين بيهدى في النص التاني من ديسمبر. <strong>المعنى ليك:<\/strong> خبرتك في <bdi dir=\"ltr\">Java<\/bdi> و<bdi dir=\"ltr\">Selenium<\/bdi> و<bdi dir=\"ltr\">Rest Assured<\/bdi> لسه مطلوبة، والإضافة اللي بتفرق هي AI/LLM testing. ودوّر على الوظايف اللي مكتوب فيها «worldwide»."}, {"titleHtml": "الـverification بقت هي الشغل: «حل التاسك» مش معناه «كود ينفع يتعمله merge»", "summaryHtml": "<bdi dir=\"ltr\">@FeiziSoheil<\/bdi> عنده talk يوم 12 ديسمبر عن <bdi dir=\"ltr\">MergeReady-Bench<\/bdi>: الـagent اللي حل أكتر تاسكات (67%) طلّع تغييرات ينفع تتعمل merge في 19% بس من الـruns. ومن ناحية تانية <bdi dir=\"ltr\">Momentic<\/bdi> لقت إن 9.6% بس من الـunit tests اللي كتبتها الـagents تستاهل تفضل.", "detailHtml": "الاتنين بيقولوا نفس الحاجة: «التستات عدّت» بقى مقياس ضعيف لشغل الـagents، والفرق بيتعمل بالـspec المستقل والمراجعة. <strong>المعنى ليك:<\/strong> المهارة اللي بتكبر قيمتها: تحدد يعني إيه «جاهز للـmerge» وتكتب checks تثبته، مش بس تشغّل الـsuite.", "sources": [{"type": "x", "href": "https://x.com/FeiziSoheil/status/2130702240281239634", "url": "https://x.com/FeiziSoheil/status/2130702240281239634", "label": "X"}, {"type": "official", "href": "https://tai-eval.github.io/", "url": "https://tai-eval.github.io/", "label": "الموقع الرسمي"}, {"type": "x", "href": "https://x.com/wuweiweiwu/status/2130810996113408025", "url": "https://x.com/wuweiweiwu/status/2130810996113408025", "label": "X"}], "handle": "FeiziSoheil", "engagement": {"likes": 19, "reposts": 4, "replies": 2, "bookmarks": 3}, "summary": "<bdi dir=\"ltr\">@FeiziSoheil<\/bdi> عنده talk يوم 12 ديسمبر عن <bdi dir=\"ltr\">MergeReady-Bench<\/bdi>: الـagent اللي حل أكتر تاسكات (67%) طلّع تغييرات ينفع تتعمل merge في 19% بس من الـruns. ومن ناحية تانية <bdi dir=\"ltr\">Momentic<\/bdi> لقت إن 9.6% بس من الـunit tests اللي كتبتها الـagents تستاهل تفضل.", "detail": "الاتنين بيقولوا نفس الحاجة: «التستات عدّت» بقى مقياس ضعيف لشغل الـagents، والفرق بيتعمل بالـspec المستقل والمراجعة. <strong>المعنى ليك:<\/strong> المهارة اللي بتكبر قيمتها: تحدد يعني إيه «جاهز للـmerge» وتكتب checks تثبته، مش بس تشغّل الـsuite.", "postUrl": "https://x.com/FeiziSoheil/status/2130702240281239634"}, {"titleHtml": "playbook الـFDEs بتوع <bdi dir=\"ltr\">Anthropic<\/bdi>: الـevals والـacceptance criteria والـshadow mode هي اللي بتوصّل الـagent للـproduction (7 ديسمبر)", "summaryHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi> نشرت الطريقة اللي مهندسينها بيستخدموها مع الشركات: 5 مراحل و13 خطوة. فيها acceptance criteria (accuracy targets، critical errors ممنوع تحصل، regression testing)، وevals مبنية على snapshots من الـproduction، وتشغيل الـagent في shadow mode جنب الفريق قبل الـgo-live.", "detailHtml": "وقالوا إن أغلب الـschedule risk في الـaccess والـtest environment اللي يشبه الـproduction والـsecurity review، مش في كتابة الـagent. <strong>المعنى ليك:<\/strong> دي لغة الـQA بالظبط (test environment، acceptance criteria، regression، sign-off). لو هتقدّم على وظيفة فيها agents، اتكلم عن خبرتك بالمصطلحات دي.", "sources": [{"type": "official", "href": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents", "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents", "label": "الموقع الرسمي"}], "summary": "<bdi dir=\"ltr\">Anthropic<\/bdi> نشرت الطريقة اللي مهندسينها بيستخدموها مع الشركات: 5 مراحل و13 خطوة. فيها acceptance criteria (accuracy targets، critical errors ممنوع تحصل، regression testing)، وevals مبنية على snapshots من الـproduction، وتشغيل الـagent في shadow mode جنب الفريق قبل الـgo-live.", "detail": "وقالوا إن أغلب الـschedule risk في الـaccess والـtest environment اللي يشبه الـproduction والـsecurity review، مش في كتابة الـagent. <strong>المعنى ليك:<\/strong> دي لغة الـQA بالظبط (test environment، acceptance criteria، regression، sign-off). لو هتقدّم على وظيفة فيها agents، اتكلم عن خبرتك بالمصطلحات دي."}, {"titleHtml": "نقاش: الـAI هيقلل عدد المهندسين ولا فيه طلب على software مش متلبي؟", "summaryHtml": "<bdi dir=\"ltr\">@nicbstme<\/bdi> قارن المهندسين بالفلاحين: أمريكا كان فيها 9.9 مليون عامل زراعة في 1950 و3.2 مليون في 2000 والإنتاج اتضاعف، وقال الـagents ممكن تبقى «الجرارات». <bdi dir=\"ltr\">@johncrickett<\/bdi> رد بإن فيه طلب ضخم على software مش متلبي، واستشهد بالـplaybook بتاع <bdi dir=\"ltr\">Anthropic<\/bdi>: الشركات عندها من عشرات لمئات use cases مستنية.", "detailHtml": "دي آراء مش data، وتفاعلهم متقارب (128 و110 لايك). <strong>المعنى ليك:<\/strong> في الحالتين، اللي بيفضل مطلوب هو اللي بيقدر يثبت إن الـoutput صح، مش اللي بيكتب أكتر.", "sources": [{"type": "x", "href": "https://x.com/nicbstme/status/2130723070440784329", "url": "https://x.com/nicbstme/status/2130723070440784329", "label": "X"}, {"type": "x", "href": "https://x.com/johncrickett/status/2130650782932328484", "url": "https://x.com/johncrickett/status/2130650782932328484", "label": "X"}], "handle": "nicbstme", "engagement": {"likes": 128, "reposts": 11, "replies": 42, "bookmarks": 28}, "summary": "<bdi dir=\"ltr\">@nicbstme<\/bdi> قارن المهندسين بالفلاحين: أمريكا كان فيها 9.9 مليون عامل زراعة في 1950 و3.2 مليون في 2000 والإنتاج اتضاعف، وقال الـagents ممكن تبقى «الجرارات». <bdi dir=\"ltr\">@johncrickett<\/bdi> رد بإن فيه طلب ضخم على software مش متلبي، واستشهد بالـplaybook بتاع <bdi dir=\"ltr\">Anthropic<\/bdi>: الشركات عندها من عشرات لمئات use cases مستنية.", "detail": "دي آراء مش data، وتفاعلهم متقارب (128 و110 لايك). <strong>المعنى ليك:<\/strong> في الحالتين، اللي بيفضل مطلوب هو اللي بيقدر يثبت إن الـoutput صح، مش اللي بيكتب أكتر.", "postUrl": "https://x.com/nicbstme/status/2130723070440784329"}]}, {"id": "tester", "label": "مفيد لشغلك", "items": [{"titleHtml": "راجع 20 test كتبها AI بـ«اكسر الـfeature وشوف التست هيفشل؟»", "summaryHtml": "اختار 20 test في مشروعك اتكتبت بمساعدة AI. لكل واحد اكسر الـlogic اللي بيختبره (رجّع قيمة ثابتة أو علّق الـif) وشغّله. لو عدّى يبقى زي الـ22.4% بتوع Momentic: mock بيغطي على المشكلة. سجّل النسبة عندك.", "sources": [{"type": "x", "href": "https://x.com/wuweiweiwu/status/2130810996113408025", "url": "https://x.com/wuweiweiwu/status/2130810996113408025", "label": "X"}], "summary": "اختار 20 test في مشروعك اتكتبت بمساعدة AI. لكل واحد اكسر الـlogic اللي بيختبره (رجّع قيمة ثابتة أو علّق الـif) وشغّله. لو عدّى يبقى زي الـ22.4% بتوع Momentic: mock بيغطي على المشكلة. سجّل النسبة عندك."}, {"titleHtml": "افحص الـXPath بتاعك قبل <bdi dir=\"ltr\">universal-xml-plugin 5<\/bdi>", "summaryHtml": "دوّر في مشروع <bdi dir=\"ltr\">Appium<\/bdi>/<bdi dir=\"ltr\">SHAFT<\/bdi> على أي locator فيه <bdi dir=\"ltr\">[2]<\/bdi> أو <bdi dir=\"ltr\">last()<\/bdi> أو <bdi dir=\"ltr\">following-sibling<\/bdi>، وشغّلهم على الـpage source بعد التحديث في branch لوحده. وبدّل اللي ينفع بـaccessibility id.", "sources": [{"type": "github", "href": "https://github.com/appium/appium/releases/tag/%40appium/universal-xml-plugin%405.0.0", "url": "https://github.com/appium/appium/releases/tag/%40appium/universal-xml-plugin%405.0.0", "label": "GitHub"}], "summary": "دوّر في مشروع <bdi dir=\"ltr\">Appium<\/bdi>/<bdi dir=\"ltr\">SHAFT<\/bdi> على أي locator فيه <bdi dir=\"ltr\">[2]<\/bdi> أو <bdi dir=\"ltr\">last()<\/bdi> أو <bdi dir=\"ltr\">following-sibling<\/bdi>، وشغّلهم على الـpage source بعد التحديث في branch لوحده. وبدّل اللي ينفع بـaccessibility id."}, {"titleHtml": "اكتب «verification skill» صغيرة للـapp اللي بتختبره", "summaryHtml": "على طريقة <bdi dir=\"ltr\">pstack<\/bdi>: script واحد يشغّل الـapp، ويعمل 3 خطوات smoke، ويحفظ screenshots وlogs كـevidence، وملف <bdi dir=\"ltr\">SKILL.md<\/bdi> يقول للـagent يشغّله قبل ما يقول «خلصت». وجرّب إن الـcheck بيفشل فعلاً على build مكسور.", "sources": [{"type": "github", "href": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md", "url": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/README.md", "label": "GitHub"}], "summary": "على طريقة <bdi dir=\"ltr\">pstack<\/bdi>: script واحد يشغّل الـapp، ويعمل 3 خطوات smoke، ويحفظ screenshots وlogs كـevidence، وملف <bdi dir=\"ltr\">SKILL.md<\/bdi> يقول للـagent يشغّله قبل ما يقول «خلصت». وجرّب إن الـcheck بيفشل فعلاً على build مكسور."}, {"titleHtml": "جرّب async tool بسيطة مع <bdi dir=\"ltr\">Rest Assured<\/bdi> suite", "summaryHtml": "لو عندك وصول للـ<bdi dir=\"ltr\">Claude API<\/bdi>: اعمل tool «run_suite» ترجع <bdi dir=\"ltr\">status: running<\/bdi> وتبعت نتيجة <bdi dir=\"ltr\">mvn test<\/bdi> لما تخلص، واطلب من <bdi dir=\"ltr\">Claude<\/bdi> يجهّز ملخص الـtest plan في الوقت ده. هتفهم الـpattern اللي الـagents هتشتغل بيه مع الـsuites الطويلة.", "sources": [{"type": "official", "href": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools", "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools", "label": "الموقع الرسمي"}], "summary": "لو عندك وصول للـ<bdi dir=\"ltr\">Claude API<\/bdi>: اعمل tool «run_suite» ترجع <bdi dir=\"ltr\">status: running<\/bdi> وتبعت نتيجة <bdi dir=\"ltr\">mvn test<\/bdi> لما تخلص، واطلب من <bdi dir=\"ltr\">Claude<\/bdi> يجهّز ملخص الـtest plan في الوقت ده. هتفهم الـpattern اللي الـagents هتشتغل بيه مع الـsuites الطويلة."}, {"titleHtml": "حدّث الـCV بمصطلحات الـagent projects", "summaryHtml": "زوّد سطر عن خبرتك في acceptance criteria وregression وtest environments وsign-off، وسطر عن مراجعة تستات كتبها AI. دي نفس الكلمات اللي في playbook <bdi dir=\"ltr\">Anthropic<\/bdi> وفي إعلانات AI/LLM testing.", "sources": [{"type": "official", "href": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents", "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents", "label": "الموقع الرسمي"}, {"type": "news", "href": "https://www.qajobboard.com/blog/qa-jobs-weekly-2026-12-05", "url": "https://www.qajobboard.com/blog/qa-jobs-weekly-2026-12-05", "label": "خبر"}], "summary": "زوّد سطر عن خبرتك في acceptance criteria وregression وtest environments وsign-off، وسطر عن مراجعة تستات كتبها AI. دي نفس الكلمات اللي في playbook <bdi dir=\"ltr\">Anthropic<\/bdi> وفي إعلانات AI/LLM testing."}]}]}</script>
+  <script>
+(function () {
+  "use strict";
+
+  var app = document.getElementById("app");
+  var raw = document.getElementById("report-data");
+  var root = document.documentElement;
+  var data;
+  try {
+    data = JSON.parse(raw.textContent);
+  } catch (err) {
+    app.innerHTML = '<p class="err">تعذر قراءة بيانات التقرير.</p>';
+    return;
+  }
+
+  var THEME_KEY = "ai-news-theme";
+  var THEMES = ["system", "light", "dark"];
+  var THEME_LABEL = { system: "تلقائي", light: "فاتح", dark: "داكن" };
+  var THEME_NEXT = { system: "الفاتح", light: "الداكن", dark: "التلقائي" };
+
+  function getTheme() {
+    var t = null;
+    try { t = localStorage.getItem(THEME_KEY); } catch (e) {}
+    return THEMES.indexOf(t) >= 0 ? t : "system";
+  }
+
+  function applyTheme(t) {
+    if (t === "system") root.removeAttribute("data-theme");
+    else root.setAttribute("data-theme", t);
+    try { localStorage.setItem(THEME_KEY, t); } catch (e) {}
+  }
+
+  function esc(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function fmt(n) {
+    return Number(n).toLocaleString("en-US");
+  }
+
+  function badges(sources) {
+    if (!sources || !sources.length) return "";
+    return (
+      '<div class="badges">' +
+      sources
+        .map(function (s) {
+          return (
+            '<a class="badge badge-' +
+            esc(s.type) +
+            '" href="' +
+            esc(s.url || s.href || "#") +
+            '" target="_blank" rel="noopener noreferrer">المصدر: ' +
+            esc(s.label) +
+            "</a>"
+          );
+        })
+        .join("") +
+      "</div>"
+    );
+  }
+
+  function engagement(e) {
+    if (!e) return "";
+    var parts = [];
+    if (e.likes) parts.push(fmt(e.likes) + " إعجاب");
+    if (e.reposts) parts.push(fmt(e.reposts) + " إعادة نشر");
+    if (e.replies) parts.push(fmt(e.replies) + " رد");
+    if (e.bookmarks) parts.push(fmt(e.bookmarks) + " حفظ");
+    if (!parts.length) return "";
+    return '<div class="meta">' + parts.join("، ") + "</div>";
+  }
+
+  function stars(item) {
+    if (item.stars == null) return "";
+    var t = fmt(item.stars) + " نجمة";
+    if (item.starsToday != null) t += "، +" + fmt(item.starsToday) + " اليوم";
+    return '<div class="meta">' + t + "</div>";
+  }
+
+  function moreBtn(id, open) {
+    return (
+      '<button class="more" type="button" data-toggle="' +
+      esc(id) +
+      '" aria-expanded="' +
+      (open ? "true" : "false") +
+      '">' +
+      (open ? "أقل" : "المزيد") +
+      "</button>"
+    );
+  }
+
+  var openSet = {};
+
+  function itemBlock(item, kind, prefix, i) {
+    var id = prefix + "-" + i;
+    var hasDetail = !!(item.detail && String(item.detail).trim());
+    var open = !!openSet[id];
+    var handle = item.handle
+      ? '<a class="handle" href="' +
+        esc(item.postUrl || item.sources && item.sources[0] && item.sources[0].url || "#") +
+        '" target="_blank" rel="noopener noreferrer">@' +
+        esc(item.handle) +
+        "</a>"
+      : "";
+    var title = item.titleHtml || esc(item.title || "");
+    return (
+      '<article class="item kind-' +
+      esc(kind || "official") +
+      (open ? " is-open" : "") +
+      '" id="' +
+      esc(id) +
+      '">' +
+      (handle ? '<div class="meta">' + handle + "</div>" : "") +
+      '<h3 class="item-title">' +
+      title +
+      "</h3>" +
+      (item.summary ? '<p class="summary">' + item.summary + "</p>" : "") +
+      engagement(item.engagement) +
+      stars(item) +
+      badges(item.sources) +
+      (hasDetail
+        ? '<div class="detail"><div class="detail-inner">' +
+          item.detail +
+          "</div></div>" +
+          moreBtn(id, open)
+        : "") +
+      "</article>"
+    );
+  }
+
+  function currentTheme() {
+    return getTheme();
+  }
+
+  function themeIcon(t) {
+    if (t === "dark") {
+      return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.3A8.5 8.5 0 1 1 9.7 3 7 7 0 0 0 21 14.3z"/></svg>';
+    }
+    if (t === "light") {
+      return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M5 12H3M21 12h-2M6.2 6.2 7.6 7.6M16.4 16.4l1.4 1.4M17.8 6.2 16.4 7.6M7.6 16.4 6.2 17.8"/></svg>';
+    }
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg>';
+  }
+
+  var tabs = data.tabs || [];
+  var tabIds = tabs.map(function (t) { return t.id; });
+
+  function tabFromHash() {
+    var id = (location.hash || "").replace(/^#/, "");
+    return tabIds.indexOf(id) >= 0 ? id : (tabIds[0] || "");
+  }
+
+  function render(activeId, opts) {
+    opts = opts || {};
+    var theme = currentTheme();
+    var highlights = data.highlights || [];
+    var html = "";
+    html += '<div class="shell">';
+    html += '<header class="hero">';
+    html += '<div class="hero-copy"><h1>' + (data.titleHtml || esc(data.title || "")) + "</h1>";
+    html += '<p class="date">' + esc(data.date || "") + "</p></div>";
+    html += '<div class="hero-meta">';
+    html += '<div class="stamp" aria-hidden="true"><span class="day">' + esc(data.day || "") + '</span><span class="mon">' + esc(data.monthShort || "") + "</span></div>";
+    html +=
+      '<button class="icon-btn" type="button" id="theme-btn" aria-label="المظهر الحالي: ' +
+      THEME_LABEL[theme] +
+      ". اضغط للتبديل إلى " +
+      THEME_NEXT[theme] +
+      '">' +
+      themeIcon(theme) +
+      "</button>";
+    html += "</div>";
+    html += (data.introHtml ? '<p class="intro">' + data.introHtml + "</p>" : "") + "</header>";
+
+    html += '<section aria-labelledby="must-look">';
+    html += '<h2 class="kicker" id="must-look">' + esc(data.highlightsTitle || "لازم تبص عليها") + "</h2>";
+    html += '<div class="highlights">';
+    highlights.forEach(function (h, i) {
+      var id = "hl-" + i;
+      var open = !!openSet[id];
+      var hasDetail = !!(h.detail && String(h.detail).trim());
+      html +=
+        '<article class="hl' +
+        (open ? " is-open" : "") +
+        (opts.enterHighlights ? " is-entering" : "") +
+        '" id="' +
+        id +
+        '">';
+      html += '<span class="rank" aria-hidden="true">' + (i + 1) + "</span>";
+      html += "<h3>" + (h.titleHtml || esc(h.title || "")) + "</h3>";
+      if (h.summary) html += '<p class="summary">' + h.summary + "</p>";
+      html += badges(h.sources);
+      if (hasDetail) {
+        html += '<div class="detail"><div class="detail-inner">' + h.detail + "</div></div>";
+        html += moreBtn(id, open);
+      }
+      html += "</article>";
+    });
+    html += "</div></section>";
+
+    html += '<div class="board">';
+    html += '<div class="tabs-wrap" id="sections">';
+    html += '<div class="tabs" role="tablist" aria-label="أقسام التقرير">';
+    tabs.forEach(function (tab) {
+      var selected = tab.id === activeId;
+      var count = tab.count;
+      if (count == null) {
+        count = tab.items ? tab.items.length : 0;
+        if (tab.subsections) {
+          count += tab.subsections.reduce(function (n, s) { return n + (s.items ? s.items.length : 0); }, 0);
+        }
+      }
+      html +=
+        '<button class="tab" role="tab" type="button" id="tab-' +
+        esc(tab.id) +
+        '" aria-controls="panel-' +
+        esc(tab.id) +
+        '" aria-selected="' +
+        (selected ? "true" : "false") +
+        '" tabindex="' +
+        (selected ? "0" : "-1") +
+        '" data-tab="' +
+        esc(tab.id) +
+        '">' +
+        esc(tab.label) +
+        '<span class="count">' +
+        fmt(count) +
+        "</span></button>";
+    });
+    html += "</div></div>";
+
+    html += '<div class="panels">';
+    tabs.forEach(function (tab) {
+      var selected = tab.id === activeId;
+      html +=
+        '<section class="panel' +
+        (selected && opts.enterPanel ? " is-entering" : "") +
+        '" role="tabpanel" id="panel-' +
+        esc(tab.id) +
+        '" aria-labelledby="tab-' +
+        esc(tab.id) +
+        '"' +
+        (selected ? "" : " hidden") +
+        ">";
+      if (tab.noteHtml) html += '<p class="panel-note">' + tab.noteHtml + "</p>";
+      if (tab.subsections) {
+        tab.subsections.forEach(function (sub, si) {
+          html += '<h3 class="subhead">' + esc(sub.label) + "</h3>";
+          html += '<div class="list">';
+          (sub.items || []).forEach(function (item, ii) {
+            html += itemBlock(item, tab.kind || tab.id, tab.id + "-" + si, ii);
+          });
+          html += "</div>";
+        });
+      } else {
+        html += '<div class="list">';
+        (tab.items || []).forEach(function (item, ii) {
+          html += itemBlock(item, tab.kind || tab.id, tab.id, ii);
+        });
+        html += "</div>";
+      }
+      html += "</section>";
+    });
+    html += "</div>";
+    html += "</div>";
+    html += "</div>";
+    app.innerHTML = html;
+    bind(activeId);
+    revealActiveTab(activeId);
+  }
+
+  function revealActiveTab(id) {
+    var tab = document.getElementById("tab-" + id);
+    var list = tab && tab.closest ? tab.closest(".tabs") : null;
+    if (!tab || !list) return;
+    var tabRect = tab.getBoundingClientRect();
+    var listRect = list.getBoundingClientRect();
+    if (tabRect.left >= listRect.left - 1 && tabRect.right <= listRect.right + 1) return;
+    var delta = (tabRect.left + tabRect.right) / 2 - (listRect.left + listRect.right) / 2;
+    list.scrollLeft += delta;
+  }
+
+  function setTab(id, push) {
+    if (tabIds.indexOf(id) < 0) return;
+    if (push !== false) {
+      if (location.hash.replace(/^#/, "") !== id) {
+        history.replaceState(null, "", "#" + id);
+      }
+    }
+    render(id, { enterPanel: true });
+    var panel = document.getElementById("panel-" + id);
+    var tab = document.getElementById("tab-" + id);
+    if (tab) tab.focus();
+  }
+
+  function bind(activeId) {
+    var themeBtn = document.getElementById("theme-btn");
+    if (themeBtn) {
+      themeBtn.addEventListener("click", function () {
+        var cur = getTheme();
+        var next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
+        applyTheme(next);
+        render(tabFromHash());
+        var btn = document.getElementById("theme-btn");
+        if (btn) btn.focus();
+      });
+    }
+
+    app.querySelectorAll("[data-toggle]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-toggle");
+        openSet[id] = !openSet[id];
+        render(tabFromHash());
+        var again = app.querySelector('[data-toggle="' + id + '"]');
+        if (again) again.focus();
+      });
+    });
+
+    var tabButtons = Array.prototype.slice.call(app.querySelectorAll('[role="tab"]'));
+    tabButtons.forEach(function (btn, index) {
+      btn.addEventListener("click", function () {
+        setTab(btn.getAttribute("data-tab"));
+      });
+      btn.addEventListener("keydown", function (ev) {
+        var next = index;
+        if (ev.key === "ArrowLeft") next = (index + 1) % tabButtons.length;
+        else if (ev.key === "ArrowRight") next = (index - 1 + tabButtons.length) % tabButtons.length;
+        else if (ev.key === "Home") next = 0;
+        else if (ev.key === "End") next = tabButtons.length - 1;
+        else return;
+        ev.preventDefault();
+        setTab(tabButtons[next].getAttribute("data-tab"));
+      });
+    });
+  }
+
+  applyTheme(getTheme());
+  var start = tabFromHash();
+  if (location.hash.replace(/^#/, "") !== start && start) {
+    history.replaceState(null, "", "#" + start);
+  }
+  render(start, { enterHighlights: true });
+
+  window.addEventListener("hashchange", function () {
+    render(tabFromHash(), { enterPanel: true });
+  });
+})();
+  </script>
+</body>
+</html>
