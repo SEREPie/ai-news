@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>تقرير أخبار الـAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --paper: #f1f3f8;
+  --surface: #ffffff;
+  --ink: #14182a;
+  --muted: #5a6280;
+  --line: #d5dae8;
+  --accent: #2a46d6;
+  --accent-soft: #e8ecff;
+  --rose: #c43c6a;
+  --rose-soft: #fdeef3;
+  --x-ink: #1c1917;
+  --gh: #157a45;
+  --gh-soft: #e8f8ee;
+  --tool: #b45309;
+  --tool-soft: #fff4e6;
+  --official: #0f6b66;
+  --official-soft: #e6f7f5;
+  --news: #6b21a8;
+  --news-soft: #f4e8ff;
+  --shadow: 0 10px 28px rgba(20, 24, 42, 0.07);
+  --radius: 18px;
+  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+  --font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+  --shell: 1440px;
+  --pad: 1.15rem;
+  --nav: 16.5rem;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0c1020;
+  --surface: #161b2e;
+  --ink: #e8ebf6;
+  --muted: #9aa3bb;
+  --line: #2b3150;
+  --accent: #8aa2ff;
+  --accent-soft: #1c2450;
+  --rose: #f081a3;
+  --rose-soft: #3a1b2a;
+  --x-ink: #e7e5e4;
+  --gh: #6ee7a8;
+  --gh-soft: #123226;
+  --tool: #fdba74;
+  --tool-soft: #3a2710;
+  --official: #5eead4;
+  --official-soft: #133734;
+  --news: #e9d5ff;
+  --news-soft: #2e1a4a;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+}
+
+html[data-theme="light"] { color-scheme: light; }
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0c1020;
+    --surface: #161b2e;
+    --ink: #e8ebf6;
+    --muted: #9aa3bb;
+    --line: #2b3150;
+    --accent: #8aa2ff;
+    --accent-soft: #1c2450;
+    --rose: #f081a3;
+    --rose-soft: #3a1b2a;
+    --x-ink: #e7e5e4;
+    --gh: #6ee7a8;
+    --gh-soft: #123226;
+    --tool: #fdba74;
+    --tool-soft: #3a2710;
+    --official: #5eead4;
+    --official-soft: #133734;
+    --news: #e9d5ff;
+    --news-soft: #2e1a4a;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(1400px 520px at 100% -12%, rgba(42, 70, 214, 0.10), transparent 58%),
+    radial-gradient(900px 380px at 0% 8%, rgba(196, 60, 106, 0.05), transparent 50%),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 17.5px;
+  line-height: 1.85;
+  touch-action: manipulation;
+}
+@media (pointer: fine) {
+  html { overscroll-behavior: none; }
+}
+
+.skip {
+  position: absolute;
+  right: 1rem;
+  top: -3.5rem;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  z-index: 100;
+}
+.skip:focus { top: 0.6rem; }
+
+.shell {
+  width: 100%;
+  max-width: var(--shell);
+  margin: 0 auto;
+  padding: 1.15rem var(--pad) 4rem;
+  padding-inline: max(var(--pad), env(safe-area-inset-right, 0px), env(safe-area-inset-left, 0px));
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    "stamp copy theme"
+    "intro intro intro";
+  gap: 0.85rem 1.1rem;
+  align-items: start;
+  margin-bottom: 1.75rem;
+}
+.hero-copy { grid-area: copy; min-width: 0; }
+.hero-meta { display: contents; }
+.stamp { grid-area: stamp; }
+.icon-btn { grid-area: theme; justify-self: end; }
+.intro { grid-area: intro; }
+
+.stamp {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 16px;
+  min-width: 4.7rem;
+  padding: 0.65rem 0.7rem 0.55rem;
+  text-align: center;
+  line-height: 1.15;
+}
+.stamp .day {
+  font-size: 1.9rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: block;
+}
+.stamp .mon {
+  font-size: 0.8rem;
+  opacity: 0.86;
+  display: block;
+  margin-top: 0.15rem;
+}
+.hero-copy h1 {
+  margin: 0;
+  font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+  line-height: 1.3;
+  font-weight: 700;
+  text-wrap: balance;
+}
+.hero-copy .date {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.intro {
+  margin: 0;
+  max-width: 46rem;
+  color: var(--ink);
+}
+
+.icon-btn {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.icon-btn:hover { border-color: var(--accent); }
+.icon-btn:focus-visible,
+.tab:focus-visible,
+.more:focus-visible,
+a:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.icon-btn svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.kicker {
+  margin: 0 0 0.85rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  margin-bottom: 1.8rem;
+  align-items: stretch;
+}
+.hl {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem 0.95rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.hl::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: 5px;
+  background: var(--rose);
+}
+.hl h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  font-weight: 700;
+  text-wrap: pretty;
+  hyphens: none;
+}
+.hl h3 bdi, .item-title bdi, .hero-copy h1 bdi { white-space: nowrap; }
+.rank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 8px;
+  background: var(--rose-soft);
+  color: var(--rose);
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.55rem;
+}
+.summary { margin: 0; color: var(--ink); }
+.muted { color: var(--muted); }
+
+.detail {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s ease;
+}
+.detail > .detail-inner { overflow: hidden; min-height: 0; }
+.is-open > .detail,
+.hl.is-open .detail { grid-template-rows: 1fr; }
+.detail-inner { padding-top: 0; }
+.is-open .detail-inner { padding-top: 0.7rem; }
+.detail-inner p { margin: 0 0 0.7rem; }
+.detail-inner p:last-child { margin-bottom: 0; }
+.detail-inner ul { margin: 0.3rem 0 0.7rem; padding: 0 1.1rem 0 0; }
+.detail-inner li { margin: 0 0 0.45rem; }
+
+.more {
+  appearance: none;
+  margin-top: auto;
+  padding-top: 0.8rem;
+  align-self: start;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding-inline: 0;
+  padding-bottom: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.more::after { content: " ⌄"; }
+.is-open > .more::after,
+.hl.is-open .more::after { content: " ⌃"; }
+
+.badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0 0; }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.45;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  text-decoration: none;
+  color: inherit;
+}
+.badge:hover { filter: brightness(0.96); color: inherit; }
+.badge-official { background: var(--official-soft); color: var(--official); }
+.badge-x { background: #ececec; color: var(--x-ink); }
+html[data-theme="dark"] .badge-x,
+html:not([data-theme="light"]) .badge-x { background: #2a2725; color: var(--x-ink); }
+@media (prefers-color-scheme: light) {
+  html:not([data-theme="dark"]) .badge-x { background: #ececec; color: #1c1917; }
+}
+.badge-news { background: var(--news-soft); color: var(--news); }
+.badge-tool { background: var(--tool-soft); color: var(--tool); }
+.badge-github { background: var(--gh-soft); color: var(--gh); }
+
+.panel, .hl, .item { scroll-margin-top: 4.75rem; }
+
+.board { display: block; }
+.panels { min-width: 0; }
+
+.tabs-wrap {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 20;
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 0.45rem 0 0.55rem;
+  margin: 0 -0.15rem 1rem;
+  scroll-margin-top: 0.5rem;
+}
+.tabs {
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  padding: 0.15rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.tab[aria-selected="true"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.count {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.75rem;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  padding: 0 0.38rem;
+  border-radius: 999px;
+  line-height: 1.5;
+}
+
+.panel[hidden] { display: none; }
+.panel-note { color: var(--muted); margin: 0 0 0.9rem; font-size: 0.98rem; }
+.subhead {
+  margin: 1.35rem 0 0.7rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding-inline-start: 0.65rem;
+  border-inline-start: 3px solid var(--accent);
+}
+.subhead:first-child { margin-top: 0.2rem; }
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+.item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.95rem 1.05rem;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.item.kind-x { border-inline-start: 4px solid var(--x-ink); }
+.item.kind-github { border-inline-start: 4px solid var(--gh); }
+.item.kind-tool { border-inline-start: 4px solid var(--tool); }
+.item.kind-official { border-inline-start: 4px solid var(--official); }
+.item-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.item-title:empty { display: none; }
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.8rem;
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.handle { font-weight: 700; unicode-bidi: isolate; direction: ltr; }
+bdi, [dir="ltr"] { unicode-bidi: isolate; }
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.16em; }
+a:hover { color: var(--ink); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--accent-soft);
+  border-radius: 6px;
+  padding: 0.05em 0.35em;
+  direction: ltr;
+  unicode-bidi: isolate;
+  white-space: nowrap;
+}
+
+.hl, .item, .intro, .hero-copy { overflow-wrap: break-word; }
+
+@media (hover: hover) and (pointer: fine) {
+  .hl, .item {
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .hl:hover, .item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px rgba(20, 24, 42, 0.11);
+    border-color: color-mix(in srgb, var(--accent) 38%, var(--line));
+  }
+}
+
+.panel.is-entering {
+  animation: panel-in 0.34s ease both;
+}
+@keyframes panel-in {
+  from { opacity: 0; transform: translateX(-14px); }
+  to { opacity: 1; transform: none; }
+}
+.hl.is-entering {
+  animation: hl-in 0.45s ease both;
+}
+.hl.is-entering:nth-child(2) { animation-delay: 0.07s; }
+.hl.is-entering:nth-child(3) { animation-delay: 0.14s; }
+@keyframes hl-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hl, .panel, .detail, .item { animation: none !important; transition: none !important; }
+  .hl:hover, .item:hover { transform: none; }
+}
+
+/* Tablet: 768–1023 */
+@media (min-width: 768px) {
+  :root { --pad: 1.6rem; }
+  body { font-size: 17.5px; }
+  .shell { padding-top: 1.5rem; }
+  .stamp { min-width: 5.2rem; padding: 0.7rem 0.75rem 0.6rem; }
+  .stamp .day { font-size: 2.15rem; }
+  .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 21.25rem), 1fr)); gap: 0.9rem; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .highlights .hl:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+/* Desktop: 1024+ split hero, 3-col highlights, item card grid */
+@media (min-width: 1024px) {
+  :root { --pad: 2rem; }
+  .shell { padding-top: 2rem; padding-bottom: 4.5rem; }
+  .hero {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "copy meta"
+      "intro meta";
+    column-gap: 2.5rem;
+    row-gap: 0.8rem;
+    align-items: start;
+    margin-bottom: 2.1rem;
+  }
+  .hero-copy { grid-area: copy; }
+  .intro { grid-area: intro; margin: 0; max-width: 46rem; }
+  .hero-meta {
+    display: flex;
+    grid-area: meta;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+    min-width: 7.2rem;
+  }
+  .stamp, .icon-btn { grid-area: auto; justify-self: auto; }
+  .stamp { min-width: 6.4rem; padding: 0.95rem 0.9rem 0.8rem; border-radius: 20px; }
+  .stamp .day { font-size: 2.7rem; }
+  .stamp .mon { font-size: 0.9rem; }
+  .hero-copy h1 {
+    font-size: clamp(2rem, 2.4vw, 2.65rem);
+  }
+  .hero-copy .date { font-size: 1.02rem; }
+  .highlights { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.05rem; }
+  .hl { padding: 1.15rem 1.2rem 1.05rem; }
+  .list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 21.25rem), 1fr)); }
+  .panel, .hl, .item { scroll-margin-top: 5.25rem; }
+}
+
+/* Wide desktop: vertical sticky section nav on the RTL start (right) */
+@media (min-width: 1280px) {
+  .board {
+    display: grid;
+    grid-template-columns: var(--nav) minmax(0, 1fr);
+    gap: 1.6rem 1.75rem;
+    align-items: start;
+  }
+  .tabs-wrap {
+    position: sticky;
+    top: max(1rem, env(safe-area-inset-top, 0px));
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .tabs {
+    flex-direction: column;
+    overflow: visible;
+    padding: 0.45rem;
+    gap: 0.28rem;
+    border-radius: 18px;
+  }
+  .tab {
+    width: 100%;
+    justify-content: space-between;
+    white-space: normal;
+    text-align: start;
+    padding: 0.72rem 0.85rem;
+    line-height: 1.45;
+  }
+  .panel, .hl, .item { scroll-margin-top: 1.25rem; }
+}
+
+@media (max-width: 767px) {
+  body { font-size: 16.5px; }
+  .shell { padding-top: 1rem; padding-bottom: 3.4rem; }
+  .hero {
+    grid-template-areas:
+      "stamp copy theme"
+      "date date date"
+      "intro intro intro";
+  }
+  .hero-copy { display: contents; }
+  .hero-copy h1 { grid-area: copy; }
+  .hero-copy .date { grid-area: date; margin: 0; }
+}
+
+@media print {
+  body { background: #fff; }
+  .board { display: block; }
+  .tabs-wrap, .icon-btn, .more, .skip { display: none !important; }
+  .panel[hidden] { display: block !important; }
+  .detail { grid-template-rows: 1fr !important; }
+  .hl, .item { box-shadow: none; break-inside: avoid; transform: none; }
+  .highlights, .list { grid-template-columns: 1fr 1fr; }
+}
+
+.err { padding: 2rem; color: #b91c1c; }
+
+  </style>
+</head>
+<body>
+  <a class="skip" href="#app">تخطي إلى المحتوى</a>
+  <div id="app"></div>
+  <noscript><p class="err">افتح الملف في متصفح فيه JavaScript عشان التبويبات والبطاقات تشتغل.</p></noscript>
+  <!--
+  بيانات التقرير موجودة في عنصر script type=application/json بالمعرّف report-data.
+  الصفحة بترسم الواجهة كلها من الـJSON ده. لتقرير جديد: انسخ template.html واملأ الـJSON فقط.
+
+  المخطط (schema):
+  {
+    title, titleHtml, pageTitle, date, day, monthShort, introHtml, highlightsTitle,
+    highlights: [ Highlight, ... ],
+    tabs: [ Tab, ... ]
+  }
+
+  Highlight: { title او titleHtml, summary, detail, sources: [Source] }
+  Source: { type: official | x | news | tool | github, label, url }
+  Tab: { id, label, kind, noteHtml?, items: [Item], subsections?: [{label, items}] }
+  Item: { title او titleHtml, summary, detail?, sources,
+          handle?, postUrl?, engagement?: {likes, reposts, replies, bookmarks},
+          stars?, starsToday?, repoUrl? }
+
+  قواعد: لا تخترع أخبار أو حسابات أو أرقام. احذف أي تبويب فرعي في X فاضي.
+  المصطلحات الإنجليزية داخل bdi. كل رابط: target=_blank و rel=noopener noreferrer.
+-->
+
+  <script type="application/json" id="report-data">
+{
+  "title": "تقرير أخبار الـAI الصباحي",
+  "titleHtml": "تقرير أخبار الـ<bdi dir=\"ltr\">AI</bdi> الصباحي",
+  "pageTitle": "تقرير أخبار الـAI — الجمعة 18 ديسمبر 2026",
+  "date": "الجمعة 18 ديسمبر 2026 (توقيت القاهرة)",
+  "day": "18",
+  "monthShort": "ديسمبر",
+  "introHtml": "يوم دسم في أدوات الـ<bdi dir=\"ltr\">agents</bdi> والـ<bdi dir=\"ltr\">evals</bdi>: <bdi dir=\"ltr\">Claude Code 2.1.352</bdi> بيضيّق صلاحيات <bdi dir=\"ltr\">MCP</bdi> على مستوى باراميتر واحد، و<bdi dir=\"ltr\">LangChain</bdi> بتطلق <bdi dir=\"ltr\">raven-1</bdi> لتقييم مسارات الـ<bdi dir=\"ltr\">agents</bdi> بتكلفة رمزية، و<bdi dir=\"ltr\">Google</bdi> بتنزّل <bdi dir=\"ltr\">Agent View</bdi> في <bdi dir=\"ltr\">Antigravity CLI</bdi>، مع بيانات جديدة من <bdi dir=\"ltr\">JetBrains</bdi> ومصر عن اتجاه سوق الـ<bdi dir=\"ltr\">QA</bdi>.",
+  "highlightsTitle": "لازم تبص عليها",
+  "highlights": [
+    {
+      "rank": 1,
+      "titleHtml": "<bdi dir=\"ltr\">Claude Code 2.1.352</bdi>: صلاحيات <bdi dir=\"ltr\">MCP</bdi> على باراميتر واحد، و<bdi dir=\"ltr\">/code-review --stack</bdi>",
+      "summaryHtml": "تحديث 17 ديسمبر بيسمح تمنع أو تطلب موافقة على باراميتر محدد جوه أداة <bdi dir=\"ltr\">MCP</bdi>، ويفتح بورتات محلية معينة بس في الـ<bdi dir=\"ltr\">sandbox</bdi>، ويراجع سلسلة فروع متتالية في ضربة واحدة.",
+      "detailHtml": "الميزات الجديدة تشمل: <code>/code-review --stack</code> لمراجعة فرع وكل الفروع المبني عليها مع توجيه كل ملاحظة لـ<bdi dir=\"ltr\">PR</bdi> بتاعها، وقواعد <code>deny</code>/<code>ask</code> على باراميتر واحد مثل <code>mcp__github__create_pull_request(repo:acme*)</code>، و<code>sandbox.network.allowLocalPorts</code> للسماح بالاتصال ببورت محلي محدد أثناء الـ<bdi dir=\"ltr\">testing</bdi>، بالإضافة لتبويبات <code>/diff</code> لعدة مستودعات وإعداد <code>pluginRedirects</code> للشركات.",
+      "sources": [
+        {
+          "type": "official",
+          "href": "https://code.claude.com/docs/en/changelog",
+          "label": "المصدر: الموقع الرسمي"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "titleHtml": "<bdi dir=\"ltr\">LangChain raven-1</bdi>: موديل مخصوص لتقييم مسارات الـ<bdi dir=\"ltr\">agents</bdi> لحد 5 مليون توكن",
+      "summaryHtml": "أول <bdi dir=\"ltr\">Trajectory Model</bdi> من <bdi dir=\"ltr\">LangChain</bdi> يقيّم سلوك الـ<bdi dir=\"ltr\">agents</bdi> بدقة ~90% من <bdi dir=\"ltr\">Opus 5.5</bdi> وبتكلفة أقل 450 مرة (<bdi dir=\"ltr\">$1.14</bdi> لكل 1,000 مسار)، ومجاني في <bdi dir=\"ltr\">LangSmith</bdi> لحد 31 ديسمبر.",
+      "detailHtml": "الموديل بيشتغل على مرحلتين (موديل 70M يختار المقاطع المهمة ثم موديل قرار مبني على <bdi dir=\"ltr\">Qwen3.6-35B-A3B</bdi>) وبيرجّع <bdi dir=\"ltr\">evidence spans</bdi> تشاورلك بالظبط على الرسالة أو الـ<bdi dir=\"ltr\">tool call</bdi> اللي سبّب النتيجة. مهم جداً لبناء <bdi dir=\"ltr\">evals</bdi> مستمرة في <bdi dir=\"ltr\">CI</bdi> وعلى الإنتاج بدون فاتورة ضخمة.",
+      "sources": [
+        {
+          "type": "official",
+          "href": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+          "label": "المصدر: الموقع الرسمي"
+        },
+        {
+          "type": "x",
+          "href": "https://x.com/hwchase17/status/2133260418638622734",
+          "label": "المصدر: X"
+        }
+      ],
+      "handle": "hwchase17",
+      "engagement": {
+        "likes": 377,
+        "reposts": 21,
+        "bookmarks": 213
+      }
+    },
+    {
+      "rank": 3,
+      "titleHtml": "<bdi dir=\"ltr\">Google Antigravity CLI 1.6.0</bdi>: ميزة <bdi dir=\"ltr\">Agent View</bdi> لإدارة عدة <bdi dir=\"ltr\">agents</bdi> بالتوازي",
+      "summaryHtml": "شاشة <bdi dir=\"ltr\">terminal</bdi> مقسومة بتجمع كل جلسات الـ<bdi dir=\"ltr\">agents</bdi> الشغالة عبر مستودعات وسيرفرات <bdi dir=\"ltr\">SSH</bdi> في مكان واحد، مرتبة حسب مين مستني موافقتك دلوقتي.",
+      "detailHtml": "بدل ما تتنقل بين تبويبات و<bdi dir=\"ltr\">tmux</bdi>، تقدر تشغّل <bdi dir=\"ltr\">refactor</bdi> في ريبو و<bdi dir=\"ltr\">test suite</bdi> في ريبو تاني، وتعاين اللي محتاج تدخلك بـ<code>Space</code> وتوافق على أمر معلّق بـ<code>1</code> وتفصل الـ<bdi dir=\"ltr\">terminal</bdi> من غير ما الشغل يقف بفضل الـ<bdi dir=\"ltr\">local CLI server</bdi>.",
+      "sources": [
+        {
+          "type": "official",
+          "href": "https://antigravity.google/blog/agent-view-in-antigravity-cli/",
+          "label": "المصدر: الموقع الرسمي"
+        }
+      ]
+    }
+  ],
+  "tabs": [
+    {
+      "id": "official",
+      "label": "إصدارات رسمية",
+      "items": [
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Claude Code 2.1.352</bdi>: قواعد <bdi dir=\"ltr\">MCP</bdi> دقيقة، و<bdi dir=\"ltr\">/code-review --stack</bdi>، وبورتات محلية",
+          "summaryHtml": "التحديث (17 ديسمبر) أضاف تقييد صلاحيات أدوات <bdi dir=\"ltr\">MCP</bdi> على باراميتر واحد، ومراجعة الفروع المتتالية، والسماح ببورتات محلية محددة في الـ<bdi dir=\"ltr\">sandbox</bdi>.",
+          "detailHtml": "كمان أضاف تبويبات <code>/diff</code> عند العمل على عدة مستودعات في نفس الجلسة، وإعداد <code>pluginRedirects</code> للمؤسسات لتحويل المستخدمين لنسخة موثقة من الـ<bdi dir=\"ltr\">plugin</bdi>.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://code.claude.com/docs/en/changelog",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">OpenAI Codex CLI v0.179.0</bdi>: موافقة قبل الـ<bdi dir=\"ltr\">retry</bdi> خارج الـ<bdi dir=\"ltr\">sandbox</bdi> وإصلاحات <bdi dir=\"ltr\">MCP</bdi>",
+          "summaryHtml": "الإصدار المستقر الجديد (17 ديسمبر) بيطلب موافقة منفصلة قبل إعادة المحاولة خارج الـ<bdi dir=\"ltr\">sandbox</bdi>، وبيصلّح استعادة أدوات <bdi dir=\"ltr\">MCP</bdi> وقيود الـ<bdi dir=\"ltr\">symlinks</bdi>.",
+          "detailHtml": "الإصدار أضاف كمان اختصار <code>Ctrl+X</code> ثم <code>o</code> لإخفاء القوائم الجانبية، وحركات <bdi dir=\"ltr\">Vim</bdi> لتحديد النص في الـ<bdi dir=\"ltr\">transcript</bdi>، وتثبيت المهام السحابية (<bdi dir=\"ltr\">Cloud task pinning</bdi>) في واجهة الـ<bdi dir=\"ltr\">agents</bdi>.",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">LangChain raven-1</bdi>: تقييم مسارات الـ<bdi dir=\"ltr\">agents</bdi> لحد 5 مليون توكن",
+          "summaryHtml": "موديل مخصص لمراجعة مسارات عمل الـ<bdi dir=\"ltr\">agents</bdi> بالكامل وإرجاع مقاطع الأدلة (<bdi dir=\"ltr\">evidence spans</bdi>) بتكلفة <bdi dir=\"ltr\">$0.00075</bdi> للطلب + <bdi dir=\"ltr\">$0.0025</bdi> لكل مليون توكن.",
+          "detailHtml": "حقق 77.3 على بنشمارك <bdi dir=\"ltr\">LangChain</bdi> الداخلي (حوالي 90% من دقة <bdi dir=\"ltr\">Claude Opus 5.5</bdi> بـ450 ضعف توفير في السعر)، ومتاح مجاناً في <bdi dir=\"ltr\">LangSmith Online Evaluators</bdi> حتى 31 ديسمبر 2026 وعلى <bdi dir=\"ltr\">OpenRouter</bdi> باسم <code>langchain/raven-1</code>.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+              "label": "المصدر: الموقع الرسمي"
+            },
+            {
+              "type": "x",
+              "href": "https://x.com/hwchase17/status/2133260418638622734",
+              "label": "المصدر: X"
+            }
+          ],
+          "handle": "hwchase17",
+          "engagement": {
+            "likes": 377,
+            "reposts": 21,
+            "bookmarks": 213
+          }
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Google Antigravity CLI 1.6.0</bdi>: <bdi dir=\"ltr\">Agent View</bdi> لمتابعة الـ<bdi dir=\"ltr\">agents</bdi> المتوازية",
+          "summaryHtml": "لوحة متابعة حية في الـ<bdi dir=\"ltr\">terminal</bdi> ترتّب جلسات الـ<bdi dir=\"ltr\">agents</bdi> تلقائياً (مثبّت، محتاجك، شغال، غير مقروء) مع موافقة فورية من الكيبورد.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://antigravity.google/blog/agent-view-in-antigravity-cli/",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Claude Desktop</bdi> يضيف <bdi dir=\"ltr\">quick write</bdi>: اتكلم بدل ما تكتب في أي تطبيق",
+          "summaryHtml": "ميزة <bdi dir=\"ltr\">beta</bdi> على كل الخطط (بما فيها المجانية): دوس على اختصار واتكلم، أو اطلب من <bdi dir=\"ltr\">Claude</bdi> يجهّزلك رد في أي تطبيق على الكمبيوتر.",
+          "detailHtml": "الإعلان حقق تفاعل ضخم على <bdi dir=\"ltr\">X</bdi> وتزامن مع توسيع وضع الصوت ليدعم 50 لغة، ومفيد عملياً لكتابة تقارير الـ<bdi dir=\"ltr\">bugs</bdi> وملاحظات الـ<bdi dir=\"ltr\">exploratory testing</bdi> بسرعة.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/claudeai/status/2133624240683589660",
+              "label": "المصدر: X"
+            },
+            {
+              "type": "news",
+              "href": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+              "label": "المصدر: خبر"
+            }
+          ],
+          "handle": "claudeai",
+          "engagement": {
+            "likes": 20395,
+            "reposts": 1092,
+            "replies": 1021,
+            "bookmarks": 8959
+          }
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Claude Platform</bdi>: إتاحة <bdi dir=\"ltr\">Zero Data Retention (ZDR)</bdi> مع <bdi dir=\"ltr\">Enterprise Frontier Safeguards</bdi>",
+          "summaryHtml": "الشركات اللي بتبني منتجات فوق <bdi dir=\"ltr\">Claude Platform</bdi> تقدر دلوقتي تقدم لعملائها المؤهلين عدم الاحتفاظ بالبيانات في <bdi dir=\"ltr\">public beta</bdi>.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/claudeai/status/2133640163351777650",
+              "label": "المصدر: X"
+            }
+          ],
+          "handle": "claudeai",
+          "engagement": {
+            "likes": 3106,
+            "reposts": 179,
+            "replies": 197,
+            "bookmarks": 1261
+          }
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">xAI</bdi>: <bdi dir=\"ltr\">Grok 4.8</bdi> الأسبوع الجاي، و<bdi dir=\"ltr\">Grok 4.9</bdi> في يناير",
+          "summaryHtml": "إيلون ماسك أعلن إن <bdi dir=\"ltr\">Grok 1.7T</bdi> في مرحلة الـ<bdi dir=\"ltr\">RL</bdi> وهينزل الأسبوع الجاي باسم <bdi dir=\"ltr\">Grok 4.8</bdi> كقفزة عن <bdi dir=\"ltr\">4.7</bdi> (وإن كان لسه مش الأعلى)، ويليه <bdi dir=\"ltr\">Grok 4.9</bdi> (<bdi dir=\"ltr\">1.8T looped</bdi>) خلال 3–4 أسابيع.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/elonmusk/status/2133743338071212488",
+              "label": "المصدر: X"
+            }
+          ],
+          "handle": "elonmusk",
+          "engagement": {
+            "likes": 20894,
+            "reposts": 1624,
+            "replies": 1827,
+            "bookmarks": 1654
+          }
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Android CLI 1.1.17205650</bdi>: كشف تسريبات الذاكرة بـ<bdi dir=\"ltr\">LeakCanary</bdi> وتوحيد تسميات الشاشة للـ<bdi dir=\"ltr\">agents</bdi>",
+          "summaryHtml": "أمر <code>android profiler leakcanary</code> الجديد يراقب تسريبات الذاكرة ويحلل الـ<bdi dir=\"ltr\">heap dumps</bdi> من الـ<bdi dir=\"ltr\">terminal</bdi>، وتوحيد ترقيم <code>screen capture --annotate</code> مع <code>screen resolve</code>.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://developer.android.com/tools/agents/android-cli/release-notes",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "label": "من X",
+      "subsections": [
+        {
+          "id": "x-trending",
+          "label": "تريند الناس بتتكلم عنه",
+          "items": [
+            {
+              "titleHtml": "ظاهرة «تأجيل الميزة لحد ما ينزل موديل أذكى» — نقاش واسع من <bdi dir=\"ltr\">@bcherny</bdi>",
+              "summaryHtml": "بوست تخطى مليون مشاهدة: فرق بدأت تأجل بناء ميزات غير عاجلة شهر أو شهرين لأن الموديل الجاي هيبنيها أسهل وأرخص.",
+              "detailHtml": "الفكرة فتحت نقاش عملي بين المطورين: إيه اللي يستاهل تبنيه دلوقتي وإيه اللي فعلاً بتستنى عليه لأن الـ<bdi dir=\"ltr\">harness</bdi> والموديلات بتتطور بسرعة كل شهرين.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/bcherny/status/2133385146942529738",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "bcherny",
+              "engagement": {
+                "likes": 11910,
+                "reposts": 683,
+                "replies": 837,
+                "bookmarks": 3364
+              }
+            },
+            {
+              "titleHtml": "«ميتا الموديلات» حالياً: تقسيم الأدوار بين <bdi dir=\"ltr\">Astra 6.3</bdi> و<bdi dir=\"ltr\">Gemini Neon</bdi> و<bdi dir=\"ltr\">Opus 5.5</bdi>",
+              "summaryHtml": "<bdi dir=\"ltr\">Garry Tan</bdi> لخّص إزاي المطورين بيوزّعوا الشغل بين 3 موديلات: <bdi dir=\"ltr\">Astra 6.3</bdi> للبحث والتخطيط، و<bdi dir=\"ltr\">Gemini Neon</bdi> لكتابة الكود، و<bdi dir=\"ltr\">Opus 5.5</bdi> كمراجع صارم و<bdi dir=\"ltr\">adversarial</bdi>.",
+              "detailHtml": "الخلاصة اللي بتتكرر وسط المطورين: بدل الاعتماد على موديل واحد يكتب ويراجع، خلي موديل تاني يشتغل بدور «المراجع الصارم» اللي بيدوّر على الثغرات وحالات الحافة.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/garrytan/status/2133403410716312054",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "garrytan",
+              "engagement": {
+                "likes": 2010,
+                "reposts": 65,
+                "replies": 226,
+                "bookmarks": 727
+              }
+            },
+            {
+              "titleHtml": "انقسام المطورين لنصّين بسبب أدوات الـ<bdi dir=\"ltr\">AI</bdi>",
+              "summaryHtml": "<bdi dir=\"ltr\">Gergely Orosz</bdi>: نص الصناعة بيبني سوفتوير جديد بلغات ما اتعلمهاش قبل كده (زي <bdi dir=\"ltr\">Rust</bdi> أو <bdi dir=\"ltr\">React</bdi>) بفضل الـ<bdi dir=\"ltr\">AI</bdi>، والنص التاني شايف إن ده كدب ومستحيل.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/GergelyOrosz/status/2133549151585747390",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "GergelyOrosz",
+              "engagement": {
+                "likes": 495,
+                "reposts": 21,
+                "replies": 129,
+                "bookmarks": 112
+              }
+            }
+          ]
+        },
+        {
+          "id": "x-skills",
+          "label": "Skills مهمة نزلت",
+          "items": [
+            {
+              "titleHtml": "إضافة <bdi dir=\"ltr\">Exa</bdi> في <bdi dir=\"ltr\">ChatGPT</bdi> و<bdi dir=\"ltr\">Codex</bdi> + بنشمارك <bdi dir=\"ltr\">ATLAS</bdi>",
+              "summaryHtml": "<bdi dir=\"ltr\">@OpenAIDevs</bdi> استعرضوا <bdi dir=\"ltr\">Exa plugin</bdi> للبحث الوكيلي على الويب داخل <bdi dir=\"ltr\">Codex</bdi>، وبناء بنشمارك <bdi dir=\"ltr\">ATLAS</bdi> لقياس كفاءة الـ<bdi dir=\"ltr\">agents</bdi> في إيجاد إجابات دقيقة من الويب.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/OpenAIDevs/status/2133690825628688765",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "OpenAIDevs",
+              "engagement": {
+                "likes": 502,
+                "reposts": 44,
+                "replies": 73,
+                "bookmarks": 161
+              }
+            },
+            {
+              "titleHtml": "أكتر من 40 <bdi dir=\"ltr\">Android skill</bdi> جاهزة عبر <bdi dir=\"ltr\">Android CLI</bdi>",
+              "summaryHtml": "فريق <bdi dir=\"ltr\">@AndroidDev</bdi> نزل حزمة <bdi dir=\"ltr\">skills</bdi> رسمية لأي <bdi dir=\"ltr\">coding agent</bdi> (بما فيها أداء <bdi dir=\"ltr\">Jetpack Compose</bdi> وفحص <bdi dir=\"ltr\">Crashlytics</bdi> والاختبار) تتثبّت بأمر <code>android skills add</code>.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/AndroidDev/status/2132917705036468339",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "AndroidDev",
+              "engagement": {
+                "likes": 265,
+                "reposts": 30,
+                "bookmarks": 154
+              }
+            }
+          ]
+        },
+        {
+          "id": "x-workflows",
+          "label": "Workflows",
+          "items": [
+            {
+              "titleHtml": "الطريق لـ<bdi dir=\"ltr\">AI-native SDLC</bdi>: ضعف الـ<bdi dir=\"ltr\">PRs</bdi> وهبوط الـ<bdi dir=\"ltr\">reverts</bdi> أكتر من 40%",
+              "summaryHtml": "<bdi dir=\"ltr\">Addy Osmani</bdi> شارك دليل عملي (أكتر من 1,300 <bdi dir=\"ltr\">bookmark</bdi>) يشرح من أين تبدأ في تحويل دورة التطوير والاختبار لفريقك بالاستفادة من تجربة فريق <bdi dir=\"ltr\">Claude Code</bdi>.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/addyosmani/status/2133626124265816114",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "addyosmani",
+              "engagement": {
+                "likes": 919,
+                "reposts": 100,
+                "replies": 63,
+                "bookmarks": 1312
+              }
+            },
+            {
+              "titleHtml": "تنقيب <bdi dir=\"ltr\">coding agent traces</bdi> باستخدام <bdi dir=\"ltr\">Raven-1</bdi>",
+              "summaryHtml": "<bdi dir=\"ltr\">Harrison Chase</bdi> (مؤسس <bdi dir=\"ltr\">LangChain</bdi>) نزل شرح عملي إزاي تفحص مئات الـ<bdi dir=\"ltr\">traces</bdi> بتاعة الـ<bdi dir=\"ltr\">coding agents</bdi> عشان تكتشف أنماط الأخطاء المتكررة وتصلّح الـ<bdi dir=\"ltr\">prompts</bdi> والأدوات.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/hwchase17/status/2133613793179734497",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "hwchase17",
+              "engagement": {
+                "likes": 179,
+                "reposts": 21,
+                "bookmarks": 126
+              }
+            },
+            {
+              "titleHtml": "واجهة الـ<bdi dir=\"ltr\">coordinator agent</bdi>: تورّيه العيب وهو يشغّل <bdi dir=\"ltr\">Codex</bdi> يصلّحه",
+              "summaryHtml": "<bdi dir=\"ltr\">McKay Wrigley</bdi> حكى تجربته مع <bdi dir=\"ltr\">Skydive</bdi> كـ<bdi dir=\"ltr\">coordinator</bdi> بيشوف المشكلة مباشرة في التطبيق وينسّق جلسة <bdi dir=\"ltr\">Codex</bdi> لإصلاحها.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/mckaywrigley/status/2133349386956804372",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "mckaywrigley",
+              "engagement": {
+                "likes": 815,
+                "reposts": 27,
+                "replies": 133,
+                "bookmarks": 291
+              }
+            }
+          ]
+        },
+        {
+          "id": "x-rules",
+          "label": "Rules وprompts",
+          "items": [
+            {
+              "titleHtml": "امتى تستخدم <bdi dir=\"ltr\">/code-review</bdi> مقابل <bdi dir=\"ltr\">/ship</bdi> و<bdi dir=\"ltr\">/steward</bdi> في <bdi dir=\"ltr\">Claude Code</bdi>",
+              "summaryHtml": "ملخص سريع من <bdi dir=\"ltr\">@EricBuess</bdi> بيفرّق بين الأوامر التلاتة: <code>/code-review</code> للمراجعة المحلية السريعة لاكتشاف أخطاء المنطق بدون فتح <bdi dir=\"ltr\">PR</bdi>، مع اختيار مستوى الـ<bdi dir=\"ltr\">effort</bdi> (<bdi dir=\"ltr\">low/medium/high/max</bdi>).",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/EricBuess/status/2133302376794624022",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "EricBuess",
+              "engagement": {
+                "likes": 20,
+                "replies": 1,
+                "bookmarks": 38
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "label": "تريند GitHub",
+      "noteHtml": "لقطة صفحة <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending</bdi></a> اليومية بتاريخ 18 ديسمبر 2026.",
+      "items": [
+        {
+          "titleHtml": "<bdi dir=\"ltr\">openai/plugins</bdi>",
+          "summaryHtml": "مستودع إضافات <bdi dir=\"ltr\">OpenAI</bdi> الرسمي اللي متصدّر التريند النهارده لربط الأدوات الخارجية بـ<bdi dir=\"ltr\">ChatGPT</bdi> و<bdi dir=\"ltr\">Codex</bdi>.",
+          "stars": "11,530",
+          "starsToday": "1,248",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/openai/plugins",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">mattpocock/skills</bdi>",
+          "summaryHtml": "مجموعة <bdi dir=\"ltr\">skills</bdi> عملية لمهندسي السوفتوير مأخوذة مباشرة من مجلد <code>.agents</code> بتاع <bdi dir=\"ltr\">Matt Pocock</bdi>.",
+          "stars": "351,148",
+          "starsToday": "1,347",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/mattpocock/skills",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">google-gemini/gemini-skills</bdi>",
+          "summaryHtml": "حزمة <bdi dir=\"ltr\">skills</bdi> رسمية من جوجل للتعامل مع <bdi dir=\"ltr\">Gemini API</bdi> و<bdi dir=\"ltr\">SDK</bdi> وتفاعلات الـ<bdi dir=\"ltr\">agents</bdi>.",
+          "stars": "6,163",
+          "starsToday": "265",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/google-gemini/gemini-skills",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">obra/superpowers</bdi>",
+          "summaryHtml": "إطار <bdi dir=\"ltr\">agentic skills</bdi> ومنهجية هندسية كاملة (تخطيط، <bdi dir=\"ltr\">TDD</bdi>، ومراجعة) لتشغيل الـ<bdi dir=\"ltr\">coding agents</bdi> بانضباط.",
+          "stars": "339,945",
+          "starsToday": "571",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/obra/superpowers",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">BitterSecurity/Decepticon</bdi>",
+          "summaryHtml": "<bdi dir=\"ltr\">Autonomous Hacking Agent</bdi> مفتوح المصدر لفرق الـ<bdi dir=\"ltr\">Red Team</bdi> واختبارات الأمان الآلية.",
+          "stars": "19,408",
+          "starsToday": "1,419",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/BitterSecurity/Decepticon",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Zaneris/passenger</bdi>",
+          "summaryHtml": "<bdi dir=\"ltr\">IDE</bdi> مفتوح المصدر لـ<bdi dir=\"ltr\">C#/.NET</bdi> يجمع <bdi dir=\"ltr\">step-back debugging</bdi> و<bdi dir=\"ltr\">profiler</bdi> وأدوات مبنية خصيصاً للـ<bdi dir=\"ltr\">AI coding agent</bdi>.",
+          "stars": "2,212",
+          "starsToday": "386",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/Zaneris/passenger",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "label": "أدوات QA",
+      "items": [
+        {
+          "titleHtml": "<bdi dir=\"ltr\">LangChain raven-1</bdi>: تقييم تلقائي لمسارات الـ<bdi dir=\"ltr\">agents</bdi> مع تحديد مكان الخطأ",
+          "summaryHtml": "بدل ما تقرأ لوجات طويلة للـ<bdi dir=\"ltr\">agents</bdi> يدوياً، <bdi dir=\"ltr\">raven-1</bdi> يقيّم لحد 5 مليون توكن ويدّيك <bdi dir=\"ltr\">evidence spans</bdi> للمكان اللي فشل فيه الـ<bdi dir=\"ltr\">agent</bdi>، ومجاني في <bdi dir=\"ltr\">LangSmith</bdi> حتى 31 ديسمبر.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Android CLI</bdi>: فحص <bdi dir=\"ltr\">LeakCanary</bdi> وثبات ترقيم عناصر الشاشة للـ<bdi dir=\"ltr\">AI agents</bdi>",
+          "summaryHtml": "تحديث ديسمبر أضاف <code>android profiler leakcanary</code> لاكتشاف تسريبات الذاكرة من الـ<bdi dir=\"ltr\">CLI</bdi>، وضبط تسميات <code>screen capture --annotate</code> مع <code>screen resolve</code> لاختبار أدق لتطبيقات <bdi dir=\"ltr\">Android</bdi>.",
+          "detailHtml": "مفيد جداً لو بتختبر تطبيقات موبايل بـ<bdi dir=\"ltr\">Appium</bdi> وعايز تضيف فحص <bdi dir=\"ltr\">memory leaks</bdi> أو تخلي الـ<bdi dir=\"ltr\">coding agent</bdi> يشوف عناصر الشاشة بثبات أثناء التصحيح.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://developer.android.com/tools/agents/android-cli/release-notes",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Claude Code 2.1.352</bdi>: عزل اختبارات الـ<bdi dir=\"ltr\">API</bdi> المحلية بـ<bdi dir=\"ltr\">allowLocalPorts</bdi>",
+          "summaryHtml": "إعداد <code>sandbox.network.allowLocalPorts</code> بيخلي الـ<bdi dir=\"ltr\">agent</bdi> يتصل بسيرفر الاختبار المحلي بس (زي بيئة <bdi dir=\"ltr\">Rest Assured</bdi> أو <bdi dir=\"ltr\">mock server</bdi>) مع قفل باقي الشبكة وتقييد أدوات <bdi dir=\"ltr\">MCP</bdi> على مستوى الباراميتر.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://code.claude.com/docs/en/changelog",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "مسح <bdi dir=\"ltr\">JetBrains 2026</bdi> لأطر الأتمتة: مقارنة <bdi dir=\"ltr\">Playwright</bdi> و<bdi dir=\"ltr\">Selenium</bdi> و<bdi dir=\"ltr\">Cypress</bdi>",
+          "summaryHtml": "بيانات قرابة 2,000 مختص <bdi dir=\"ltr\">testing</bdi>: <bdi dir=\"ltr\">Playwright</bdi> تضاعف لـ39.1% (أكتر إطار مستخدم)، و<bdi dir=\"ltr\">Selenium</bdi> عند 23.7% (تراجع بطيء مش انهيار)، و<bdi dir=\"ltr\">Cypress</bdi> نزل لـ8.7%.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks/",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "label": "اتجاه سوق الشغل",
+      "noteHtml": "<strong>الخلاصة من بيانات ديسمبر 2026:</strong> الطلب على أتمتة الاختبارات مستمر، لكن التميّز والرواتب الأعلى رايحين لمن يجمع بين أتمتة حديثة (<bdi dir=\"ltr\">Playwright</bdi>) والقدرة على التحقق من كود الـ<bdi dir=\"ltr\">AI</bdi> وبناء <bdi dir=\"ltr\">evals</bdi>. <strong>حاجة واحدة تركّز عليها:</strong> ابني خبرة عملية في تقييم مخرجات الـ<bdi dir=\"ltr\">LLMs</bdi> والـ<bdi dir=\"ltr\">agents</bdi> (<bdi dir=\"ltr\">trajectory evals</bdi>) جنب خبرتك في <bdi dir=\"ltr\">Selenium</bdi>/<bdi dir=\"ltr\">Appium</bdi>/<bdi dir=\"ltr\">Rest Assured</bdi>.",
+      "items": [
+        {
+          "titleHtml": "بيانات <bdi dir=\"ltr\">JetBrains</bdi> (ديسمبر 2026): <bdi dir=\"ltr\">Playwright</bdi> يتصدّر بـ39.1% و<bdi dir=\"ltr\">Selenium</bdi> يتراجع ببطء لـ23.7%",
+          "summaryHtml": "في استطلاع <bdi dir=\"ltr\">JetBrains Developer Ecosystem 2026</bdi>، ارتفع استخدام <bdi dir=\"ltr\">Playwright</bdi> من 18.9% في 2025 لـ39.1% في 2026 متقدماً على <bdi dir=\"ltr\">JUnit</bdi> (30.1%) و<bdi dir=\"ltr\">pytest</bdi> (29.3%)، بينما ظل <bdi dir=\"ltr\">Selenium</bdi> مستخدماً لدى 23.7%.",
+          "detailHtml": "<strong>ده معناه إيه ليك عملياً:</strong> خبرتك في <bdi dir=\"ltr\">Selenium</bdi> و<bdi dir=\"ltr\">SHAFT</bdi> مش بتختفي فجأة، لكن إضافة <bdi dir=\"ltr\">Playwright</bdi> لرصيدك (خصوصاً مع الـ<bdi dir=\"ltr\">AI coding agents</bdi>) بتفتحلك الشريحة الأسرع نمواً في وظائف الأتمتة.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks/",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "تقرير <bdi dir=\"ltr\">QA Job Board</bdi> (2 ديسمبر 2026): 12.9% من وظائف الـ<bdi dir=\"ltr\">QA</bdi> بقت تطلب مهارات <bdi dir=\"ltr\">AI/LLM testing</bdi>",
+          "summaryHtml": "من أصل 1,166 وظيفة <bdi dir=\"ltr\">QA</bdi> موصوفة، ذكرت 150 وظيفة (12.9%) اختبار <bdi dir=\"ltr\">LLMs</bdi> أو منتجات <bdi dir=\"ltr\">AI</bdi>؛ الوظائف دي أعلى في الأقدمية وأكتر <bdi dir=\"ltr\">remote</bdi> وتطلب <bdi dir=\"ltr\">Playwright</bdi> و<bdi dir=\"ltr\">Python</bdi>/<bdi dir=\"ltr\">TypeScript</bdi> بدون اشتراط شهادة <bdi dir=\"ltr\">ML</bdi>.",
+          "detailHtml": "<strong>ده معناه إيه ليك عملياً:</strong> مش محتاج تتحول لمهندس <bdi dir=\"ltr\">ML</bdi>؛ عقليتك كـ<bdi dir=\"ltr\">tester</bdi> + أساس الأتمتة + فهم إزاي تختبر نظام مخرجاته غير ثابتة (<bdi dir=\"ltr\">evals</bdi>، <bdi dir=\"ltr\">hallucinations</bdi>، <bdi dir=\"ltr\">prompt injection</bdi>) هو اللي بيحطك في الشريحة الأعلى.",
+          "sources": [
+            {
+              "type": "news",
+              "href": "https://www.qajobboard.com/blog/ai-testing-jobs-2026",
+              "label": "المصدر: خبر"
+            }
+          ]
+        },
+        {
+          "titleHtml": "مؤشر <bdi dir=\"ltr\">Alion</bdi> لمصر (قياس 3 ديسمبر 2026): 5.3% من وظائف مصر المعلنة هي وظائف <bdi dir=\"ltr\">AI</bdi>",
+          "summaryHtml": "من أصل 5,249 وظيفة حية لدى 641 شركة على مواقعها الرسمية في مصر، فيه 278 وظيفة <bdi dir=\"ltr\">AI</bdi> (5.3% مقابل 5% عالمياً).",
+          "detailHtml": "<strong>ده معناه إيه ليك عملياً:</strong> السوق المحلي في مصر مشي فعلياً في موجة توظيف الـ<bdi dir=\"ltr\">AI</bdi>؛ اللي يسبق كمهندس <bdi dir=\"ltr\">QA</bdi> فاهم <bdi dir=\"ltr\">API testing</bdi> + <bdi dir=\"ltr\">AI verification</bdi> هيبقى عنده أفضلية واضحة في الشركات المحلية والـ<bdi dir=\"ltr\">remote</bdi>.",
+          "sources": [
+            {
+              "type": "news",
+              "href": "https://alion.io/data/ai-hiring/2026-12/egypt",
+              "label": "المصدر: خبر"
+            }
+          ]
+        },
+        {
+          "titleHtml": "مع تضاعف الـ<bdi dir=\"ltr\">PRs</bdi> في <bdi dir=\"ltr\">AI-native SDLC</bdi>، عنق الزجاجة بقى التحقق (<bdi dir=\"ltr\">verification</bdi>)",
+          "summaryHtml": "<bdi dir=\"ltr\">Addy Osmani</bdi> (17 ديسمبر) استشهد بتجربة <bdi dir=\"ltr\">Claude Code</bdi>: تضاعف الـ<bdi dir=\"ltr\">PRs</bdi> المدموجة في 3 شهور مع انخفاض الـ<bdi dir=\"ltr\">reverts</bdi> أكتر من 40% بفضل أنظمة المراجعة والاختبار الآلي.",
+          "detailHtml": "<strong>ده معناه إيه ليك عملياً:</strong> قيمة الـ<bdi dir=\"ltr\">tester</bdi> بتزيد كل ما الفريق يكتب كود أسرع بالـ<bdi dir=\"ltr\">agents</bdi> — بشرط إنك تبني شبكات تحقق آلية ومراجعة ذكية بدل تنفيذ <bdi dir=\"ltr\">test cases</bdi> روتينية بإيدك.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/addyosmani/status/2133626124265816114",
+              "label": "المصدر: X"
+            }
+          ],
+          "handle": "addyosmani",
+          "engagement": {
+            "likes": 919,
+            "reposts": 100,
+            "replies": 63,
+            "bookmarks": 1312
+          }
+        }
+      ]
+    },
+    {
+      "id": "tester",
+      "label": "مفيد لشغلك",
+      "items": [
+        {
+          "titleHtml": "جرّب <bdi dir=\"ltr\">raven-1</bdi> مجاناً قبل آخر الشهر لتقييم <bdi dir=\"ltr\">workflow</bdi> اختباري",
+          "summaryHtml": "بما إنه مجاني في <bdi dir=\"ltr\">LangSmith Online Evaluators</bdi> لحد 31 ديسمبر، ابعتله لوج جلسة <bdi dir=\"ltr\">coding agent</bdi> أو <bdi dir=\"ltr\">prompt</bdi> بتستخدمه في توليد الـ<bdi dir=\"ltr\">tests</bdi> وشوف إزاي بيطلعلك <bdi dir=\"ltr\">evidence spans</bdi> لكل غلطة.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "اقفل الشبكة على بورت محلي واحد بس وقت اختبار الـ<bdi dir=\"ltr\">API</bdi> مع الـ<bdi dir=\"ltr\">agent</bdi>",
+          "summaryHtml": "في <bdi dir=\"ltr\">Claude Code 2.1.352</bdi>، استخدم <code>sandbox.network.allowLocalPorts</code> مع قواعد <bdi dir=\"ltr\">MCP</bdi> على مستوى الباراميتر عشان الـ<bdi dir=\"ltr\">agent</bdi> يجرب الـ<bdi dir=\"ltr\">endpoints</bdi> المحلية (<bdi dir=\"ltr\">Rest Assured</bdi> / <bdi dir=\"ltr\">mock API</bdi>) بأمان تام.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://code.claude.com/docs/en/changelog",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "أضف فحص <bdi dir=\"ltr\">LeakCanary</bdi> من الـ<bdi dir=\"ltr\">CLI</bdi> جنب اختبارات <bdi dir=\"ltr\">Appium</bdi> على <bdi dir=\"ltr\">Android</bdi>",
+          "summaryHtml": "أمر <code>android profiler leakcanary</code> في <bdi dir=\"ltr\">Android CLI</bdi> بيدّيك تقرير تسريبات ذاكرة تلقائي بعد تشغيل سيناريوهات التطبيق — إضافة تقنية قوية في تقارير الـ<bdi dir=\"ltr\">QA</bdi> بتاعتك.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://developer.android.com/tools/agents/android-cli/release-notes",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
+        },
+        {
+          "titleHtml": "استلهم <bdi dir=\"ltr\">SKILL.md</bdi> خاص بـ<bdi dir=\"ltr\">SHAFT</bdi> و<bdi dir=\"ltr\">Rest Assured</bdi> من مستودعات التريند",
+          "summaryHtml": "بص على طريقة تنظيم <code>mattpocock/skills</code> و<code>obra/superpowers</code> في صياغة خطوات الـ<bdi dir=\"ltr\">TDD</bdi> والمراجعة، واعمّل <bdi dir=\"ltr\">skill</bdi> صغيرة تخلي الـ<bdi dir=\"ltr\">agent</bdi> يلتزم بقواعد الـ<bdi dir=\"ltr\">assertions</bdi> والـ<bdi dir=\"ltr\">API contracts</bdi> في مشروعك.",
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/mattpocock/skills",
+              "label": "المصدر: GitHub"
+            },
+            {
+              "type": "github",
+              "href": "https://github.com/obra/superpowers",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script>
+(function () {
+  "use strict";
+
+  var app = document.getElementById("app");
+  var raw = document.getElementById("report-data");
+  var root = document.documentElement;
+  var data;
+  try {
+    data = JSON.parse(raw.textContent);
+  } catch (err) {
+    app.innerHTML = '<p class="err">تعذر قراءة بيانات التقرير.</p>';
+    return;
+  }
+
+  var THEME_KEY = "ai-news-theme";
+  var THEMES = ["system", "light", "dark"];
+  var THEME_LABEL = { system: "تلقائي", light: "فاتح", dark: "داكن" };
+  var THEME_NEXT = { system: "الفاتح", light: "الداكن", dark: "التلقائي" };
+
+  function getTheme() {
+    var t = null;
+    try { t = localStorage.getItem(THEME_KEY); } catch (e) {}
+    return THEMES.indexOf(t) >= 0 ? t : "system";
+  }
+
+  function applyTheme(t) {
+    if (t === "system") root.removeAttribute("data-theme");
+    else root.setAttribute("data-theme", t);
+    try { localStorage.setItem(THEME_KEY, t); } catch (e) {}
+  }
+
+  function esc(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function fmt(n) {
+    return Number(n).toLocaleString("en-US");
+  }
+
+  function badges(sources) {
+    if (!sources || !sources.length) return "";
+    return (
+      '<div class="badges">' +
+      sources
+        .map(function (s) {
+          return (
+            '<a class="badge badge-' +
+            esc(s.type) +
+            '" href="' +
+            esc(s.url || s.href || "#") +
+            '" target="_blank" rel="noopener noreferrer">المصدر: ' +
+            esc(s.label) +
+            "</a>"
+          );
+        })
+        .join("") +
+      "</div>"
+    );
+  }
+
+  function engagement(e) {
+    if (!e) return "";
+    var parts = [];
+    if (e.likes) parts.push(fmt(e.likes) + " إعجاب");
+    if (e.reposts) parts.push(fmt(e.reposts) + " إعادة نشر");
+    if (e.replies) parts.push(fmt(e.replies) + " رد");
+    if (e.bookmarks) parts.push(fmt(e.bookmarks) + " حفظ");
+    if (!parts.length) return "";
+    return '<div class="meta">' + parts.join("، ") + "</div>";
+  }
+
+  function stars(item) {
+    if (item.stars == null) return "";
+    var t = fmt(item.stars) + " نجمة";
+    if (item.starsToday != null) t += "، +" + fmt(item.starsToday) + " اليوم";
+    return '<div class="meta">' + t + "</div>";
+  }
+
+  function moreBtn(id, open) {
+    return (
+      '<button class="more" type="button" data-toggle="' +
+      esc(id) +
+      '" aria-expanded="' +
+      (open ? "true" : "false") +
+      '">' +
+      (open ? "أقل" : "المزيد") +
+      "</button>"
+    );
+  }
+
+  var openSet = {};
+
+  function itemBlock(item, kind, prefix, i) {
+    var id = prefix + "-" + i;
+    var hasDetail = !!(item.detail && String(item.detail).trim());
+    var open = !!openSet[id];
+    var handle = item.handle
+      ? '<a class="handle" href="' +
+        esc(item.postUrl || item.sources && item.sources[0] && item.sources[0].url || "#") +
+        '" target="_blank" rel="noopener noreferrer">@' +
+        esc(item.handle) +
+        "</a>"
+      : "";
+    var title = item.titleHtml || esc(item.title || "");
+    return (
+      '<article class="item kind-' +
+      esc(kind || "official") +
+      (open ? " is-open" : "") +
+      '" id="' +
+      esc(id) +
+      '">' +
+      (handle ? '<div class="meta">' + handle + "</div>" : "") +
+      '<h3 class="item-title">' +
+      title +
+      "</h3>" +
+      (item.summary ? '<p class="summary">' + item.summary + "</p>" : "") +
+      engagement(item.engagement) +
+      stars(item) +
+      badges(item.sources) +
+      (hasDetail
+        ? '<div class="detail"><div class="detail-inner">' +
+          item.detail +
+          "</div></div>" +
+          moreBtn(id, open)
+        : "") +
+      "</article>"
+    );
+  }
+
+  function currentTheme() {
+    return getTheme();
+  }
+
+  function themeIcon(t) {
+    if (t === "dark") {
+      return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.3A8.5 8.5 0 1 1 9.7 3 7 7 0 0 0 21 14.3z"/></svg>';
+    }
+    if (t === "light") {
+      return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M5 12H3M21 12h-2M6.2 6.2 7.6 7.6M16.4 16.4l1.4 1.4M17.8 6.2 16.4 7.6M7.6 16.4 6.2 17.8"/></svg>';
+    }
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg>';
+  }
+
+  var tabs = data.tabs || [];
+  var tabIds = tabs.map(function (t) { return t.id; });
+
+  function tabFromHash() {
+    var id = (location.hash || "").replace(/^#/, "");
+    return tabIds.indexOf(id) >= 0 ? id : (tabIds[0] || "");
+  }
+
+  function render(activeId, opts) {
+    opts = opts || {};
+    var theme = currentTheme();
+    var highlights = data.highlights || [];
+    var html = "";
+    html += '<div class="shell">';
+    html += '<header class="hero">';
+    html += '<div class="hero-copy"><h1>' + (data.titleHtml || esc(data.title || "")) + "</h1>";
+    html += '<p class="date">' + esc(data.date || "") + "</p></div>";
+    html += '<div class="hero-meta">';
+    html += '<div class="stamp" aria-hidden="true"><span class="day">' + esc(data.day || "") + '</span><span class="mon">' + esc(data.monthShort || "") + "</span></div>";
+    html +=
+      '<button class="icon-btn" type="button" id="theme-btn" aria-label="المظهر الحالي: ' +
+      THEME_LABEL[theme] +
+      ". اضغط للتبديل إلى " +
+      THEME_NEXT[theme] +
+      '">' +
+      themeIcon(theme) +
+      "</button>";
+    html += "</div>";
+    html += (data.introHtml ? '<p class="intro">' + data.introHtml + "</p>" : "") + "</header>";
+
+    html += '<section aria-labelledby="must-look">';
+    html += '<h2 class="kicker" id="must-look">' + esc(data.highlightsTitle || "لازم تبص عليها") + "</h2>";
+    html += '<div class="highlights">';
+    highlights.forEach(function (h, i) {
+      var id = "hl-" + i;
+      var open = !!openSet[id];
+      var hasDetail = !!(h.detail && String(h.detail).trim());
+      html +=
+        '<article class="hl' +
+        (open ? " is-open" : "") +
+        (opts.enterHighlights ? " is-entering" : "") +
+        '" id="' +
+        id +
+        '">';
+      html += '<span class="rank" aria-hidden="true">' + (i + 1) + "</span>";
+      html += "<h3>" + (h.titleHtml || esc(h.title || "")) + "</h3>";
+      if (h.summary) html += '<p class="summary">' + h.summary + "</p>";
+      html += badges(h.sources);
+      if (hasDetail) {
+        html += '<div class="detail"><div class="detail-inner">' + h.detail + "</div></div>";
+        html += moreBtn(id, open);
+      }
+      html += "</article>";
+    });
+    html += "</div></section>";
+
+    html += '<div class="board">';
+    html += '<div class="tabs-wrap" id="sections">';
+    html += '<div class="tabs" role="tablist" aria-label="أقسام التقرير">';
+    tabs.forEach(function (tab) {
+      var selected = tab.id === activeId;
+      var count = tab.count;
+      if (count == null) {
+        count = tab.items ? tab.items.length : 0;
+        if (tab.subsections) {
+          count += tab.subsections.reduce(function (n, s) { return n + (s.items ? s.items.length : 0); }, 0);
+        }
+      }
+      html +=
+        '<button class="tab" role="tab" type="button" id="tab-' +
+        esc(tab.id) +
+        '" aria-controls="panel-' +
+        esc(tab.id) +
+        '" aria-selected="' +
+        (selected ? "true" : "false") +
+        '" tabindex="' +
+        (selected ? "0" : "-1") +
+        '" data-tab="' +
+        esc(tab.id) +
+        '">' +
+        esc(tab.label) +
+        '<span class="count">' +
+        fmt(count) +
+        "</span></button>";
+    });
+    html += "</div></div>";
+
+    html += '<div class="panels">';
+    tabs.forEach(function (tab) {
+      var selected = tab.id === activeId;
+      html +=
+        '<section class="panel' +
+        (selected && opts.enterPanel ? " is-entering" : "") +
+        '" role="tabpanel" id="panel-' +
+        esc(tab.id) +
+        '" aria-labelledby="tab-' +
+        esc(tab.id) +
+        '"' +
+        (selected ? "" : " hidden") +
+        ">";
+      if (tab.noteHtml) html += '<p class="panel-note">' + tab.noteHtml + "</p>";
+      if (tab.subsections) {
+        tab.subsections.forEach(function (sub, si) {
+          html += '<h3 class="subhead">' + esc(sub.label) + "</h3>";
+          html += '<div class="list">';
+          (sub.items || []).forEach(function (item, ii) {
+            html += itemBlock(item, tab.kind || tab.id, tab.id + "-" + si, ii);
+          });
+          html += "</div>";
+        });
+      } else {
+        html += '<div class="list">';
+        (tab.items || []).forEach(function (item, ii) {
+          html += itemBlock(item, tab.kind || tab.id, tab.id, ii);
+        });
+        html += "</div>";
+      }
+      html += "</section>";
+    });
+    html += "</div>";
+    html += "</div>";
+    html += "</div>";
+    app.innerHTML = html;
+    bind(activeId);
+    revealActiveTab(activeId);
+  }
+
+  function revealActiveTab(id) {
+    var tab = document.getElementById("tab-" + id);
+    var list = tab && tab.closest ? tab.closest(".tabs") : null;
+    if (!tab || !list) return;
+    var tabRect = tab.getBoundingClientRect();
+    var listRect = list.getBoundingClientRect();
+    if (tabRect.left >= listRect.left - 1 && tabRect.right <= listRect.right + 1) return;
+    var delta = (tabRect.left + tabRect.right) / 2 - (listRect.left + listRect.right) / 2;
+    list.scrollLeft += delta;
+  }
+
+  function setTab(id, push) {
+    if (tabIds.indexOf(id) < 0) return;
+    if (push !== false) {
+      if (location.hash.replace(/^#/, "") !== id) {
+        history.replaceState(null, "", "#" + id);
+      }
+    }
+    render(id, { enterPanel: true });
+    var panel = document.getElementById("panel-" + id);
+    var tab = document.getElementById("tab-" + id);
+    if (tab) tab.focus();
+  }
+
+  function bind(activeId) {
+    var themeBtn = document.getElementById("theme-btn");
+    if (themeBtn) {
+      themeBtn.addEventListener("click", function () {
+        var cur = getTheme();
+        var next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
+        applyTheme(next);
+        render(tabFromHash());
+        var btn = document.getElementById("theme-btn");
+        if (btn) btn.focus();
+      });
+    }
+
+    app.querySelectorAll("[data-toggle]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-toggle");
+        openSet[id] = !openSet[id];
+        render(tabFromHash());
+        var again = app.querySelector('[data-toggle="' + id + '"]');
+        if (again) again.focus();
+      });
+    });
+
+    var tabButtons = Array.prototype.slice.call(app.querySelectorAll('[role="tab"]'));
+    tabButtons.forEach(function (btn, index) {
+      btn.addEventListener("click", function () {
+        setTab(btn.getAttribute("data-tab"));
+      });
+      btn.addEventListener("keydown", function (ev) {
+        var next = index;
+        if (ev.key === "ArrowLeft") next = (index + 1) % tabButtons.length;
+        else if (ev.key === "ArrowRight") next = (index - 1 + tabButtons.length) % tabButtons.length;
+        else if (ev.key === "Home") next = 0;
+        else if (ev.key === "End") next = tabButtons.length - 1;
+        else return;
+        ev.preventDefault();
+        setTab(tabButtons[next].getAttribute("data-tab"));
+      });
+    });
+  }
+
+  applyTheme(getTheme());
+  var start = tabFromHash();
+  if (location.hash.replace(/^#/, "") !== start && start) {
+    history.replaceState(null, "", "#" + start);
+  }
+  render(start, { enterHighlights: true });
+
+  window.addEventListener("hashchange", function () {
+    render(tabFromHash(), { enterPanel: true });
+  });
+})();
+  </script>
+</body>
+</html>
