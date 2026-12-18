@@ -646,9 +646,12 @@ code {
         {
           "type": "official",
           "href": "https://code.claude.com/docs/en/changelog",
-          "label": "المصدر: الموقع الرسمي"
+          "label": "الموقع الرسمي",
+          "url": "https://code.claude.com/docs/en/changelog"
         }
-      ]
+      ],
+      "summary": "تحديث 17 ديسمبر بيسمح تمنع أو تطلب موافقة على باراميتر محدد جوه أداة <bdi dir=\"ltr\">MCP</bdi>، ويفتح بورتات محلية معينة بس في الـ<bdi dir=\"ltr\">sandbox</bdi>، ويراجع سلسلة فروع متتالية في ضربة واحدة.",
+      "detail": "الميزات الجديدة تشمل: <code>/code-review --stack</code> لمراجعة فرع وكل الفروع المبني عليها مع توجيه كل ملاحظة لـ<bdi dir=\"ltr\">PR</bdi> بتاعها، وقواعد <code>deny</code>/<code>ask</code> على باراميتر واحد مثل <code>mcp__github__create_pull_request(repo:acme*)</code>، و<code>sandbox.network.allowLocalPorts</code> للسماح بالاتصال ببورت محلي محدد أثناء الـ<bdi dir=\"ltr\">testing</bdi>، بالإضافة لتبويبات <code>/diff</code> لعدة مستودعات وإعداد <code>pluginRedirects</code> للشركات."
     },
     {
       "rank": 2,
@@ -659,12 +662,14 @@ code {
         {
           "type": "official",
           "href": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-          "label": "المصدر: الموقع الرسمي"
+          "label": "الموقع الرسمي",
+          "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
         },
         {
           "type": "x",
           "href": "https://x.com/hwchase17/status/2133260418638622734",
-          "label": "المصدر: X"
+          "label": "X",
+          "url": "https://x.com/hwchase17/status/2133260418638622734"
         }
       ],
       "handle": "hwchase17",
@@ -672,7 +677,10 @@ code {
         "likes": 377,
         "reposts": 21,
         "bookmarks": 213
-      }
+      },
+      "summary": "أول <bdi dir=\"ltr\">Trajectory Model</bdi> من <bdi dir=\"ltr\">LangChain</bdi> يقيّم سلوك الـ<bdi dir=\"ltr\">agents</bdi> بدقة ~90% من <bdi dir=\"ltr\">Opus 5.5</bdi> وبتكلفة أقل 450 مرة (<bdi dir=\"ltr\">$1.14</bdi> لكل 1,000 مسار)، ومجاني في <bdi dir=\"ltr\">LangSmith</bdi> لحد 31 ديسمبر.",
+      "detail": "الموديل بيشتغل على مرحلتين (موديل 70M يختار المقاطع المهمة ثم موديل قرار مبني على <bdi dir=\"ltr\">Qwen3.6-35B-A3B</bdi>) وبيرجّع <bdi dir=\"ltr\">evidence spans</bdi> تشاورلك بالظبط على الرسالة أو الـ<bdi dir=\"ltr\">tool call</bdi> اللي سبّب النتيجة. مهم جداً لبناء <bdi dir=\"ltr\">evals</bdi> مستمرة في <bdi dir=\"ltr\">CI</bdi> وعلى الإنتاج بدون فاتورة ضخمة.",
+      "postUrl": "https://x.com/hwchase17/status/2133260418638622734"
     },
     {
       "rank": 3,
@@ -683,9 +691,12 @@ code {
         {
           "type": "official",
           "href": "https://antigravity.google/blog/agent-view-in-antigravity-cli/",
-          "label": "المصدر: الموقع الرسمي"
+          "label": "الموقع الرسمي",
+          "url": "https://antigravity.google/blog/agent-view-in-antigravity-cli/"
         }
-      ]
+      ],
+      "summary": "شاشة <bdi dir=\"ltr\">terminal</bdi> مقسومة بتجمع كل جلسات الـ<bdi dir=\"ltr\">agents</bdi> الشغالة عبر مستودعات وسيرفرات <bdi dir=\"ltr\">SSH</bdi> في مكان واحد، مرتبة حسب مين مستني موافقتك دلوقتي.",
+      "detail": "بدل ما تتنقل بين تبويبات و<bdi dir=\"ltr\">tmux</bdi>، تقدر تشغّل <bdi dir=\"ltr\">refactor</bdi> في ريبو و<bdi dir=\"ltr\">test suite</bdi> في ريبو تاني، وتعاين اللي محتاج تدخلك بـ<code>Space</code> وتوافق على أمر معلّق بـ<code>1</code> وتفصل الـ<bdi dir=\"ltr\">terminal</bdi> من غير ما الشغل يقف بفضل الـ<bdi dir=\"ltr\">local CLI server</bdi>."
     }
   ],
   "tabs": [
@@ -701,9 +712,12 @@ code {
             {
               "type": "official",
               "href": "https://code.claude.com/docs/en/changelog",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://code.claude.com/docs/en/changelog"
             }
-          ]
+          ],
+          "summary": "التحديث (17 ديسمبر) أضاف تقييد صلاحيات أدوات <bdi dir=\"ltr\">MCP</bdi> على باراميتر واحد، ومراجعة الفروع المتتالية، والسماح ببورتات محلية محددة في الـ<bdi dir=\"ltr\">sandbox</bdi>.",
+          "detail": "كمان أضاف تبويبات <code>/diff</code> عند العمل على عدة مستودعات في نفس الجلسة، وإعداد <code>pluginRedirects</code> للمؤسسات لتحويل المستخدمين لنسخة موثقة من الـ<bdi dir=\"ltr\">plugin</bdi>."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">OpenAI Codex CLI v0.179.0</bdi>: موافقة قبل الـ<bdi dir=\"ltr\">retry</bdi> خارج الـ<bdi dir=\"ltr\">sandbox</bdi> وإصلاحات <bdi dir=\"ltr\">MCP</bdi>",
@@ -713,9 +727,12 @@ code {
             {
               "type": "github",
               "href": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
-              "label": "المصدر: GitHub"
+              "label": "GitHub",
+              "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
             }
-          ]
+          ],
+          "summary": "الإصدار المستقر الجديد (17 ديسمبر) بيطلب موافقة منفصلة قبل إعادة المحاولة خارج الـ<bdi dir=\"ltr\">sandbox</bdi>، وبيصلّح استعادة أدوات <bdi dir=\"ltr\">MCP</bdi> وقيود الـ<bdi dir=\"ltr\">symlinks</bdi>.",
+          "detail": "الإصدار أضاف كمان اختصار <code>Ctrl+X</code> ثم <code>o</code> لإخفاء القوائم الجانبية، وحركات <bdi dir=\"ltr\">Vim</bdi> لتحديد النص في الـ<bdi dir=\"ltr\">transcript</bdi>، وتثبيت المهام السحابية (<bdi dir=\"ltr\">Cloud task pinning</bdi>) في واجهة الـ<bdi dir=\"ltr\">agents</bdi>."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">LangChain raven-1</bdi>: تقييم مسارات الـ<bdi dir=\"ltr\">agents</bdi> لحد 5 مليون توكن",
@@ -725,12 +742,14 @@ code {
             {
               "type": "official",
               "href": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
             },
             {
               "type": "x",
               "href": "https://x.com/hwchase17/status/2133260418638622734",
-              "label": "المصدر: X"
+              "label": "X",
+              "url": "https://x.com/hwchase17/status/2133260418638622734"
             }
           ],
           "handle": "hwchase17",
@@ -738,7 +757,10 @@ code {
             "likes": 377,
             "reposts": 21,
             "bookmarks": 213
-          }
+          },
+          "summary": "موديل مخصص لمراجعة مسارات عمل الـ<bdi dir=\"ltr\">agents</bdi> بالكامل وإرجاع مقاطع الأدلة (<bdi dir=\"ltr\">evidence spans</bdi>) بتكلفة <bdi dir=\"ltr\">$0.00075</bdi> للطلب + <bdi dir=\"ltr\">$0.0025</bdi> لكل مليون توكن.",
+          "detail": "حقق 77.3 على بنشمارك <bdi dir=\"ltr\">LangChain</bdi> الداخلي (حوالي 90% من دقة <bdi dir=\"ltr\">Claude Opus 5.5</bdi> بـ450 ضعف توفير في السعر)، ومتاح مجاناً في <bdi dir=\"ltr\">LangSmith Online Evaluators</bdi> حتى 31 ديسمبر 2026 وعلى <bdi dir=\"ltr\">OpenRouter</bdi> باسم <code>langchain/raven-1</code>.",
+          "postUrl": "https://x.com/hwchase17/status/2133260418638622734"
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">Google Antigravity CLI 1.6.0</bdi>: <bdi dir=\"ltr\">Agent View</bdi> لمتابعة الـ<bdi dir=\"ltr\">agents</bdi> المتوازية",
@@ -747,9 +769,11 @@ code {
             {
               "type": "official",
               "href": "https://antigravity.google/blog/agent-view-in-antigravity-cli/",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://antigravity.google/blog/agent-view-in-antigravity-cli/"
             }
-          ]
+          ],
+          "summary": "لوحة متابعة حية في الـ<bdi dir=\"ltr\">terminal</bdi> ترتّب جلسات الـ<bdi dir=\"ltr\">agents</bdi> تلقائياً (مثبّت، محتاجك، شغال، غير مقروء) مع موافقة فورية من الكيبورد."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">Claude Desktop</bdi> يضيف <bdi dir=\"ltr\">quick write</bdi>: اتكلم بدل ما تكتب في أي تطبيق",
@@ -759,12 +783,14 @@ code {
             {
               "type": "x",
               "href": "https://x.com/claudeai/status/2133624240683589660",
-              "label": "المصدر: X"
+              "label": "X",
+              "url": "https://x.com/claudeai/status/2133624240683589660"
             },
             {
               "type": "news",
               "href": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-              "label": "المصدر: خبر"
+              "label": "خبر",
+              "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
             }
           ],
           "handle": "claudeai",
@@ -773,7 +799,10 @@ code {
             "reposts": 1092,
             "replies": 1021,
             "bookmarks": 8959
-          }
+          },
+          "summary": "ميزة <bdi dir=\"ltr\">beta</bdi> على كل الخطط (بما فيها المجانية): دوس على اختصار واتكلم، أو اطلب من <bdi dir=\"ltr\">Claude</bdi> يجهّزلك رد في أي تطبيق على الكمبيوتر.",
+          "detail": "الإعلان حقق تفاعل ضخم على <bdi dir=\"ltr\">X</bdi> وتزامن مع توسيع وضع الصوت ليدعم 50 لغة، ومفيد عملياً لكتابة تقارير الـ<bdi dir=\"ltr\">bugs</bdi> وملاحظات الـ<bdi dir=\"ltr\">exploratory testing</bdi> بسرعة.",
+          "postUrl": "https://x.com/claudeai/status/2133624240683589660"
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">Claude Platform</bdi>: إتاحة <bdi dir=\"ltr\">Zero Data Retention (ZDR)</bdi> مع <bdi dir=\"ltr\">Enterprise Frontier Safeguards</bdi>",
@@ -782,7 +811,8 @@ code {
             {
               "type": "x",
               "href": "https://x.com/claudeai/status/2133640163351777650",
-              "label": "المصدر: X"
+              "label": "X",
+              "url": "https://x.com/claudeai/status/2133640163351777650"
             }
           ],
           "handle": "claudeai",
@@ -791,7 +821,9 @@ code {
             "reposts": 179,
             "replies": 197,
             "bookmarks": 1261
-          }
+          },
+          "summary": "الشركات اللي بتبني منتجات فوق <bdi dir=\"ltr\">Claude Platform</bdi> تقدر دلوقتي تقدم لعملائها المؤهلين عدم الاحتفاظ بالبيانات في <bdi dir=\"ltr\">public beta</bdi>.",
+          "postUrl": "https://x.com/claudeai/status/2133640163351777650"
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">xAI</bdi>: <bdi dir=\"ltr\">Grok 4.8</bdi> الأسبوع الجاي، و<bdi dir=\"ltr\">Grok 4.9</bdi> في يناير",
@@ -800,7 +832,8 @@ code {
             {
               "type": "x",
               "href": "https://x.com/elonmusk/status/2133743338071212488",
-              "label": "المصدر: X"
+              "label": "X",
+              "url": "https://x.com/elonmusk/status/2133743338071212488"
             }
           ],
           "handle": "elonmusk",
@@ -809,7 +842,9 @@ code {
             "reposts": 1624,
             "replies": 1827,
             "bookmarks": 1654
-          }
+          },
+          "summary": "إيلون ماسك أعلن إن <bdi dir=\"ltr\">Grok 1.7T</bdi> في مرحلة الـ<bdi dir=\"ltr\">RL</bdi> وهينزل الأسبوع الجاي باسم <bdi dir=\"ltr\">Grok 4.8</bdi> كقفزة عن <bdi dir=\"ltr\">4.7</bdi> (وإن كان لسه مش الأعلى)، ويليه <bdi dir=\"ltr\">Grok 4.9</bdi> (<bdi dir=\"ltr\">1.8T looped</bdi>) خلال 3–4 أسابيع.",
+          "postUrl": "https://x.com/elonmusk/status/2133743338071212488"
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">Android CLI 1.1.17205650</bdi>: كشف تسريبات الذاكرة بـ<bdi dir=\"ltr\">LeakCanary</bdi> وتوحيد تسميات الشاشة للـ<bdi dir=\"ltr\">agents</bdi>",
@@ -818,9 +853,11 @@ code {
             {
               "type": "official",
               "href": "https://developer.android.com/tools/agents/android-cli/release-notes",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://developer.android.com/tools/agents/android-cli/release-notes"
             }
-          ]
+          ],
+          "summary": "أمر <code>android profiler leakcanary</code> الجديد يراقب تسريبات الذاكرة ويحلل الـ<bdi dir=\"ltr\">heap dumps</bdi> من الـ<bdi dir=\"ltr\">terminal</bdi>، وتوحيد ترقيم <code>screen capture --annotate</code> مع <code>screen resolve</code>."
         }
       ]
     },
@@ -840,7 +877,8 @@ code {
                 {
                   "type": "x",
                   "href": "https://x.com/bcherny/status/2133385146942529738",
-                  "label": "المصدر: X"
+                  "label": "X",
+                  "url": "https://x.com/bcherny/status/2133385146942529738"
                 }
               ],
               "handle": "bcherny",
@@ -849,7 +887,10 @@ code {
                 "reposts": 683,
                 "replies": 837,
                 "bookmarks": 3364
-              }
+              },
+              "summary": "بوست تخطى مليون مشاهدة: فرق بدأت تأجل بناء ميزات غير عاجلة شهر أو شهرين لأن الموديل الجاي هيبنيها أسهل وأرخص.",
+              "detail": "الفكرة فتحت نقاش عملي بين المطورين: إيه اللي يستاهل تبنيه دلوقتي وإيه اللي فعلاً بتستنى عليه لأن الـ<bdi dir=\"ltr\">harness</bdi> والموديلات بتتطور بسرعة كل شهرين.",
+              "postUrl": "https://x.com/bcherny/status/2133385146942529738"
             },
             {
               "titleHtml": "«ميتا الموديلات» حالياً: تقسيم الأدوار بين <bdi dir=\"ltr\">Astra 6.3</bdi> و<bdi dir=\"ltr\">Gemini Neon</bdi> و<bdi dir=\"ltr\">Opus 5.5</bdi>",
@@ -859,7 +900,8 @@ code {
                 {
                   "type": "x",
                   "href": "https://x.com/garrytan/status/2133403410716312054",
-                  "label": "المصدر: X"
+                  "label": "X",
+                  "url": "https://x.com/garrytan/status/2133403410716312054"
                 }
               ],
               "handle": "garrytan",
@@ -868,7 +910,10 @@ code {
                 "reposts": 65,
                 "replies": 226,
                 "bookmarks": 727
-              }
+              },
+              "summary": "<bdi dir=\"ltr\">Garry Tan</bdi> لخّص إزاي المطورين بيوزّعوا الشغل بين 3 موديلات: <bdi dir=\"ltr\">Astra 6.3</bdi> للبحث والتخطيط، و<bdi dir=\"ltr\">Gemini Neon</bdi> لكتابة الكود، و<bdi dir=\"ltr\">Opus 5.5</bdi> كمراجع صارم و<bdi dir=\"ltr\">adversarial</bdi>.",
+              "detail": "الخلاصة اللي بتتكرر وسط المطورين: بدل الاعتماد على موديل واحد يكتب ويراجع، خلي موديل تاني يشتغل بدور «المراجع الصارم» اللي بيدوّر على الثغرات وحالات الحافة.",
+              "postUrl": "https://x.com/garrytan/status/2133403410716312054"
             },
             {
               "titleHtml": "انقسام المطورين لنصّين بسبب أدوات الـ<bdi dir=\"ltr\">AI</bdi>",
@@ -877,7 +922,8 @@ code {
                 {
                   "type": "x",
                   "href": "https://x.com/GergelyOrosz/status/2133549151585747390",
-                  "label": "المصدر: X"
+                  "label": "X",
+                  "url": "https://x.com/GergelyOrosz/status/2133549151585747390"
                 }
               ],
               "handle": "GergelyOrosz",
@@ -886,7 +932,9 @@ code {
                 "reposts": 21,
                 "replies": 129,
                 "bookmarks": 112
-              }
+              },
+              "summary": "<bdi dir=\"ltr\">Gergely Orosz</bdi>: نص الصناعة بيبني سوفتوير جديد بلغات ما اتعلمهاش قبل كده (زي <bdi dir=\"ltr\">Rust</bdi> أو <bdi dir=\"ltr\">React</bdi>) بفضل الـ<bdi dir=\"ltr\">AI</bdi>، والنص التاني شايف إن ده كدب ومستحيل.",
+              "postUrl": "https://x.com/GergelyOrosz/status/2133549151585747390"
             }
           ]
         },
@@ -901,7 +949,8 @@ code {
                 {
                   "type": "x",
                   "href": "https://x.com/OpenAIDevs/status/2133690825628688765",
-                  "label": "المصدر: X"
+                  "label": "X",
+                  "url": "https://x.com/OpenAIDevs/status/2133690825628688765"
                 }
               ],
               "handle": "OpenAIDevs",
@@ -910,7 +959,9 @@ code {
                 "reposts": 44,
                 "replies": 73,
                 "bookmarks": 161
-              }
+              },
+              "summary": "<bdi dir=\"ltr\">@OpenAIDevs</bdi> استعرضوا <bdi dir=\"ltr\">Exa plugin</bdi> للبحث الوكيلي على الويب داخل <bdi dir=\"ltr\">Codex</bdi>، وبناء بنشمارك <bdi dir=\"ltr\">ATLAS</bdi> لقياس كفاءة الـ<bdi dir=\"ltr\">agents</bdi> في إيجاد إجابات دقيقة من الويب.",
+              "postUrl": "https://x.com/OpenAIDevs/status/2133690825628688765"
             },
             {
               "titleHtml": "أكتر من 40 <bdi dir=\"ltr\">Android skill</bdi> جاهزة عبر <bdi dir=\"ltr\">Android CLI</bdi>",
@@ -919,7 +970,8 @@ code {
                 {
                   "type": "x",
                   "href": "https://x.com/AndroidDev/status/2132917705036468339",
-                  "label": "المصدر: X"
+                  "label": "X",
+                  "url": "https://x.com/AndroidDev/status/2132917705036468339"
                 }
               ],
               "handle": "AndroidDev",
@@ -927,7 +979,9 @@ code {
                 "likes": 265,
                 "reposts": 30,
                 "bookmarks": 154
-              }
+              },
+              "summary": "فريق <bdi dir=\"ltr\">@AndroidDev</bdi> نزل حزمة <bdi dir=\"ltr\">skills</bdi> رسمية لأي <bdi dir=\"ltr\">coding agent</bdi> (بما فيها أداء <bdi dir=\"ltr\">Jetpack Compose</bdi> وفحص <bdi dir=\"ltr\">Crashlytics</bdi> والاختبار) تتثبّت بأمر <code>android skills add</code>.",
+              "postUrl": "https://x.com/AndroidDev/status/2132917705036468339"
             }
           ]
         },
@@ -942,7 +996,8 @@ code {
                 {
                   "type": "x",
                   "href": "https://x.com/addyosmani/status/2133626124265816114",
-                  "label": "المصدر: X"
+                  "label": "X",
+                  "url": "https://x.com/addyosmani/status/2133626124265816114"
                 }
               ],
               "handle": "addyosmani",
@@ -951,7 +1006,9 @@ code {
                 "reposts": 100,
                 "replies": 63,
                 "bookmarks": 1312
-              }
+              },
+              "summary": "<bdi dir=\"ltr\">Addy Osmani</bdi> شارك دليل عملي (أكتر من 1,300 <bdi dir=\"ltr\">bookmark</bdi>) يشرح من أين تبدأ في تحويل دورة التطوير والاختبار لفريقك بالاستفادة من تجربة فريق <bdi dir=\"ltr\">Claude Code</bdi>.",
+              "postUrl": "https://x.com/addyosmani/status/2133626124265816114"
             },
             {
               "titleHtml": "تنقيب <bdi dir=\"ltr\">coding agent traces</bdi> باستخدام <bdi dir=\"ltr\">Raven-1</bdi>",
@@ -960,7 +1017,8 @@ code {
                 {
                   "type": "x",
                   "href": "https://x.com/hwchase17/status/2133613793179734497",
-                  "label": "المصدر: X"
+                  "label": "X",
+                  "url": "https://x.com/hwchase17/status/2133613793179734497"
                 }
               ],
               "handle": "hwchase17",
@@ -968,7 +1026,9 @@ code {
                 "likes": 179,
                 "reposts": 21,
                 "bookmarks": 126
-              }
+              },
+              "summary": "<bdi dir=\"ltr\">Harrison Chase</bdi> (مؤسس <bdi dir=\"ltr\">LangChain</bdi>) نزل شرح عملي إزاي تفحص مئات الـ<bdi dir=\"ltr\">traces</bdi> بتاعة الـ<bdi dir=\"ltr\">coding agents</bdi> عشان تكتشف أنماط الأخطاء المتكررة وتصلّح الـ<bdi dir=\"ltr\">prompts</bdi> والأدوات.",
+              "postUrl": "https://x.com/hwchase17/status/2133613793179734497"
             },
             {
               "titleHtml": "واجهة الـ<bdi dir=\"ltr\">coordinator agent</bdi>: تورّيه العيب وهو يشغّل <bdi dir=\"ltr\">Codex</bdi> يصلّحه",
@@ -977,7 +1037,8 @@ code {
                 {
                   "type": "x",
                   "href": "https://x.com/mckaywrigley/status/2133349386956804372",
-                  "label": "المصدر: X"
+                  "label": "X",
+                  "url": "https://x.com/mckaywrigley/status/2133349386956804372"
                 }
               ],
               "handle": "mckaywrigley",
@@ -986,7 +1047,9 @@ code {
                 "reposts": 27,
                 "replies": 133,
                 "bookmarks": 291
-              }
+              },
+              "summary": "<bdi dir=\"ltr\">McKay Wrigley</bdi> حكى تجربته مع <bdi dir=\"ltr\">Skydive</bdi> كـ<bdi dir=\"ltr\">coordinator</bdi> بيشوف المشكلة مباشرة في التطبيق وينسّق جلسة <bdi dir=\"ltr\">Codex</bdi> لإصلاحها.",
+              "postUrl": "https://x.com/mckaywrigley/status/2133349386956804372"
             }
           ]
         },
@@ -1001,7 +1064,8 @@ code {
                 {
                   "type": "x",
                   "href": "https://x.com/EricBuess/status/2133302376794624022",
-                  "label": "المصدر: X"
+                  "label": "X",
+                  "url": "https://x.com/EricBuess/status/2133302376794624022"
                 }
               ],
               "handle": "EricBuess",
@@ -1009,7 +1073,9 @@ code {
                 "likes": 20,
                 "replies": 1,
                 "bookmarks": 38
-              }
+              },
+              "summary": "ملخص سريع من <bdi dir=\"ltr\">@EricBuess</bdi> بيفرّق بين الأوامر التلاتة: <code>/code-review</code> للمراجعة المحلية السريعة لاكتشاف أخطاء المنطق بدون فتح <bdi dir=\"ltr\">PR</bdi>، مع اختيار مستوى الـ<bdi dir=\"ltr\">effort</bdi> (<bdi dir=\"ltr\">low/medium/high/max</bdi>).",
+              "postUrl": "https://x.com/EricBuess/status/2133302376794624022"
             }
           ]
         }
@@ -1023,82 +1089,95 @@ code {
         {
           "titleHtml": "<bdi dir=\"ltr\">openai/plugins</bdi>",
           "summaryHtml": "مستودع إضافات <bdi dir=\"ltr\">OpenAI</bdi> الرسمي اللي متصدّر التريند النهارده لربط الأدوات الخارجية بـ<bdi dir=\"ltr\">ChatGPT</bdi> و<bdi dir=\"ltr\">Codex</bdi>.",
-          "stars": "11,530",
-          "starsToday": "1,248",
+          "stars": 11530,
+          "starsToday": 1248,
           "sources": [
             {
               "type": "github",
               "href": "https://github.com/openai/plugins",
-              "label": "المصدر: GitHub"
+              "label": "GitHub",
+              "url": "https://github.com/openai/plugins"
             }
-          ]
+          ],
+          "summary": "مستودع إضافات <bdi dir=\"ltr\">OpenAI</bdi> الرسمي اللي متصدّر التريند النهارده لربط الأدوات الخارجية بـ<bdi dir=\"ltr\">ChatGPT</bdi> و<bdi dir=\"ltr\">Codex</bdi>."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">mattpocock/skills</bdi>",
           "summaryHtml": "مجموعة <bdi dir=\"ltr\">skills</bdi> عملية لمهندسي السوفتوير مأخوذة مباشرة من مجلد <code>.agents</code> بتاع <bdi dir=\"ltr\">Matt Pocock</bdi>.",
-          "stars": "351,148",
-          "starsToday": "1,347",
+          "stars": 351148,
+          "starsToday": 1347,
           "sources": [
             {
               "type": "github",
               "href": "https://github.com/mattpocock/skills",
-              "label": "المصدر: GitHub"
+              "label": "GitHub",
+              "url": "https://github.com/mattpocock/skills"
             }
-          ]
+          ],
+          "summary": "مجموعة <bdi dir=\"ltr\">skills</bdi> عملية لمهندسي السوفتوير مأخوذة مباشرة من مجلد <code>.agents</code> بتاع <bdi dir=\"ltr\">Matt Pocock</bdi>."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">google-gemini/gemini-skills</bdi>",
           "summaryHtml": "حزمة <bdi dir=\"ltr\">skills</bdi> رسمية من جوجل للتعامل مع <bdi dir=\"ltr\">Gemini API</bdi> و<bdi dir=\"ltr\">SDK</bdi> وتفاعلات الـ<bdi dir=\"ltr\">agents</bdi>.",
-          "stars": "6,163",
-          "starsToday": "265",
+          "stars": 6163,
+          "starsToday": 265,
           "sources": [
             {
               "type": "github",
               "href": "https://github.com/google-gemini/gemini-skills",
-              "label": "المصدر: GitHub"
+              "label": "GitHub",
+              "url": "https://github.com/google-gemini/gemini-skills"
             }
-          ]
+          ],
+          "summary": "حزمة <bdi dir=\"ltr\">skills</bdi> رسمية من جوجل للتعامل مع <bdi dir=\"ltr\">Gemini API</bdi> و<bdi dir=\"ltr\">SDK</bdi> وتفاعلات الـ<bdi dir=\"ltr\">agents</bdi>."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">obra/superpowers</bdi>",
           "summaryHtml": "إطار <bdi dir=\"ltr\">agentic skills</bdi> ومنهجية هندسية كاملة (تخطيط، <bdi dir=\"ltr\">TDD</bdi>، ومراجعة) لتشغيل الـ<bdi dir=\"ltr\">coding agents</bdi> بانضباط.",
-          "stars": "339,945",
-          "starsToday": "571",
+          "stars": 339945,
+          "starsToday": 571,
           "sources": [
             {
               "type": "github",
               "href": "https://github.com/obra/superpowers",
-              "label": "المصدر: GitHub"
+              "label": "GitHub",
+              "url": "https://github.com/obra/superpowers"
             }
-          ]
+          ],
+          "summary": "إطار <bdi dir=\"ltr\">agentic skills</bdi> ومنهجية هندسية كاملة (تخطيط، <bdi dir=\"ltr\">TDD</bdi>، ومراجعة) لتشغيل الـ<bdi dir=\"ltr\">coding agents</bdi> بانضباط."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">BitterSecurity/Decepticon</bdi>",
           "summaryHtml": "<bdi dir=\"ltr\">Autonomous Hacking Agent</bdi> مفتوح المصدر لفرق الـ<bdi dir=\"ltr\">Red Team</bdi> واختبارات الأمان الآلية.",
-          "stars": "19,408",
-          "starsToday": "1,419",
+          "stars": 19408,
+          "starsToday": 1419,
           "sources": [
             {
               "type": "github",
               "href": "https://github.com/BitterSecurity/Decepticon",
-              "label": "المصدر: GitHub"
+              "label": "GitHub",
+              "url": "https://github.com/BitterSecurity/Decepticon"
             }
-          ]
+          ],
+          "summary": "<bdi dir=\"ltr\">Autonomous Hacking Agent</bdi> مفتوح المصدر لفرق الـ<bdi dir=\"ltr\">Red Team</bdi> واختبارات الأمان الآلية."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">Zaneris/passenger</bdi>",
           "summaryHtml": "<bdi dir=\"ltr\">IDE</bdi> مفتوح المصدر لـ<bdi dir=\"ltr\">C#/.NET</bdi> يجمع <bdi dir=\"ltr\">step-back debugging</bdi> و<bdi dir=\"ltr\">profiler</bdi> وأدوات مبنية خصيصاً للـ<bdi dir=\"ltr\">AI coding agent</bdi>.",
-          "stars": "2,212",
-          "starsToday": "386",
+          "stars": 2212,
+          "starsToday": 386,
           "sources": [
             {
               "type": "github",
               "href": "https://github.com/Zaneris/passenger",
-              "label": "المصدر: GitHub"
+              "label": "GitHub",
+              "url": "https://github.com/Zaneris/passenger"
             }
-          ]
+          ],
+          "summary": "<bdi dir=\"ltr\">IDE</bdi> مفتوح المصدر لـ<bdi dir=\"ltr\">C#/.NET</bdi> يجمع <bdi dir=\"ltr\">step-back debugging</bdi> و<bdi dir=\"ltr\">profiler</bdi> وأدوات مبنية خصيصاً للـ<bdi dir=\"ltr\">AI coding agent</bdi>."
         }
-      ]
+      ],
+      "note": "لقطة صفحة <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending</bdi></a> اليومية بتاريخ 18 ديسمبر 2026."
     },
     {
       "id": "qa",
@@ -1111,9 +1190,11 @@ code {
             {
               "type": "official",
               "href": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
             }
-          ]
+          ],
+          "summary": "بدل ما تقرأ لوجات طويلة للـ<bdi dir=\"ltr\">agents</bdi> يدوياً، <bdi dir=\"ltr\">raven-1</bdi> يقيّم لحد 5 مليون توكن ويدّيك <bdi dir=\"ltr\">evidence spans</bdi> للمكان اللي فشل فيه الـ<bdi dir=\"ltr\">agent</bdi>، ومجاني في <bdi dir=\"ltr\">LangSmith</bdi> حتى 31 ديسمبر."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">Android CLI</bdi>: فحص <bdi dir=\"ltr\">LeakCanary</bdi> وثبات ترقيم عناصر الشاشة للـ<bdi dir=\"ltr\">AI agents</bdi>",
@@ -1123,9 +1204,12 @@ code {
             {
               "type": "official",
               "href": "https://developer.android.com/tools/agents/android-cli/release-notes",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://developer.android.com/tools/agents/android-cli/release-notes"
             }
-          ]
+          ],
+          "summary": "تحديث ديسمبر أضاف <code>android profiler leakcanary</code> لاكتشاف تسريبات الذاكرة من الـ<bdi dir=\"ltr\">CLI</bdi>، وضبط تسميات <code>screen capture --annotate</code> مع <code>screen resolve</code> لاختبار أدق لتطبيقات <bdi dir=\"ltr\">Android</bdi>.",
+          "detail": "مفيد جداً لو بتختبر تطبيقات موبايل بـ<bdi dir=\"ltr\">Appium</bdi> وعايز تضيف فحص <bdi dir=\"ltr\">memory leaks</bdi> أو تخلي الـ<bdi dir=\"ltr\">coding agent</bdi> يشوف عناصر الشاشة بثبات أثناء التصحيح."
         },
         {
           "titleHtml": "<bdi dir=\"ltr\">Claude Code 2.1.352</bdi>: عزل اختبارات الـ<bdi dir=\"ltr\">API</bdi> المحلية بـ<bdi dir=\"ltr\">allowLocalPorts</bdi>",
@@ -1134,9 +1218,11 @@ code {
             {
               "type": "official",
               "href": "https://code.claude.com/docs/en/changelog",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://code.claude.com/docs/en/changelog"
             }
-          ]
+          ],
+          "summary": "إعداد <code>sandbox.network.allowLocalPorts</code> بيخلي الـ<bdi dir=\"ltr\">agent</bdi> يتصل بسيرفر الاختبار المحلي بس (زي بيئة <bdi dir=\"ltr\">Rest Assured</bdi> أو <bdi dir=\"ltr\">mock server</bdi>) مع قفل باقي الشبكة وتقييد أدوات <bdi dir=\"ltr\">MCP</bdi> على مستوى الباراميتر."
         },
         {
           "titleHtml": "مسح <bdi dir=\"ltr\">JetBrains 2026</bdi> لأطر الأتمتة: مقارنة <bdi dir=\"ltr\">Playwright</bdi> و<bdi dir=\"ltr\">Selenium</bdi> و<bdi dir=\"ltr\">Cypress</bdi>",
@@ -1145,9 +1231,11 @@ code {
             {
               "type": "official",
               "href": "https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks/",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks/"
             }
-          ]
+          ],
+          "summary": "بيانات قرابة 2,000 مختص <bdi dir=\"ltr\">testing</bdi>: <bdi dir=\"ltr\">Playwright</bdi> تضاعف لـ39.1% (أكتر إطار مستخدم)، و<bdi dir=\"ltr\">Selenium</bdi> عند 23.7% (تراجع بطيء مش انهيار)، و<bdi dir=\"ltr\">Cypress</bdi> نزل لـ8.7%."
         }
       ]
     },
@@ -1164,9 +1252,12 @@ code {
             {
               "type": "official",
               "href": "https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks/",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks/"
             }
-          ]
+          ],
+          "summary": "في استطلاع <bdi dir=\"ltr\">JetBrains Developer Ecosystem 2026</bdi>، ارتفع استخدام <bdi dir=\"ltr\">Playwright</bdi> من 18.9% في 2025 لـ39.1% في 2026 متقدماً على <bdi dir=\"ltr\">JUnit</bdi> (30.1%) و<bdi dir=\"ltr\">pytest</bdi> (29.3%)، بينما ظل <bdi dir=\"ltr\">Selenium</bdi> مستخدماً لدى 23.7%.",
+          "detail": "<strong>ده معناه إيه ليك عملياً:</strong> خبرتك في <bdi dir=\"ltr\">Selenium</bdi> و<bdi dir=\"ltr\">SHAFT</bdi> مش بتختفي فجأة، لكن إضافة <bdi dir=\"ltr\">Playwright</bdi> لرصيدك (خصوصاً مع الـ<bdi dir=\"ltr\">AI coding agents</bdi>) بتفتحلك الشريحة الأسرع نمواً في وظائف الأتمتة."
         },
         {
           "titleHtml": "تقرير <bdi dir=\"ltr\">QA Job Board</bdi> (2 ديسمبر 2026): 12.9% من وظائف الـ<bdi dir=\"ltr\">QA</bdi> بقت تطلب مهارات <bdi dir=\"ltr\">AI/LLM testing</bdi>",
@@ -1176,9 +1267,12 @@ code {
             {
               "type": "news",
               "href": "https://www.qajobboard.com/blog/ai-testing-jobs-2026",
-              "label": "المصدر: خبر"
+              "label": "خبر",
+              "url": "https://www.qajobboard.com/blog/ai-testing-jobs-2026"
             }
-          ]
+          ],
+          "summary": "من أصل 1,166 وظيفة <bdi dir=\"ltr\">QA</bdi> موصوفة، ذكرت 150 وظيفة (12.9%) اختبار <bdi dir=\"ltr\">LLMs</bdi> أو منتجات <bdi dir=\"ltr\">AI</bdi>؛ الوظائف دي أعلى في الأقدمية وأكتر <bdi dir=\"ltr\">remote</bdi> وتطلب <bdi dir=\"ltr\">Playwright</bdi> و<bdi dir=\"ltr\">Python</bdi>/<bdi dir=\"ltr\">TypeScript</bdi> بدون اشتراط شهادة <bdi dir=\"ltr\">ML</bdi>.",
+          "detail": "<strong>ده معناه إيه ليك عملياً:</strong> مش محتاج تتحول لمهندس <bdi dir=\"ltr\">ML</bdi>؛ عقليتك كـ<bdi dir=\"ltr\">tester</bdi> + أساس الأتمتة + فهم إزاي تختبر نظام مخرجاته غير ثابتة (<bdi dir=\"ltr\">evals</bdi>، <bdi dir=\"ltr\">hallucinations</bdi>، <bdi dir=\"ltr\">prompt injection</bdi>) هو اللي بيحطك في الشريحة الأعلى."
         },
         {
           "titleHtml": "مؤشر <bdi dir=\"ltr\">Alion</bdi> لمصر (قياس 3 ديسمبر 2026): 5.3% من وظائف مصر المعلنة هي وظائف <bdi dir=\"ltr\">AI</bdi>",
@@ -1188,9 +1282,12 @@ code {
             {
               "type": "news",
               "href": "https://alion.io/data/ai-hiring/2026-12/egypt",
-              "label": "المصدر: خبر"
+              "label": "خبر",
+              "url": "https://alion.io/data/ai-hiring/2026-12/egypt"
             }
-          ]
+          ],
+          "summary": "من أصل 5,249 وظيفة حية لدى 641 شركة على مواقعها الرسمية في مصر، فيه 278 وظيفة <bdi dir=\"ltr\">AI</bdi> (5.3% مقابل 5% عالمياً).",
+          "detail": "<strong>ده معناه إيه ليك عملياً:</strong> السوق المحلي في مصر مشي فعلياً في موجة توظيف الـ<bdi dir=\"ltr\">AI</bdi>؛ اللي يسبق كمهندس <bdi dir=\"ltr\">QA</bdi> فاهم <bdi dir=\"ltr\">API testing</bdi> + <bdi dir=\"ltr\">AI verification</bdi> هيبقى عنده أفضلية واضحة في الشركات المحلية والـ<bdi dir=\"ltr\">remote</bdi>."
         },
         {
           "titleHtml": "مع تضاعف الـ<bdi dir=\"ltr\">PRs</bdi> في <bdi dir=\"ltr\">AI-native SDLC</bdi>، عنق الزجاجة بقى التحقق (<bdi dir=\"ltr\">verification</bdi>)",
@@ -1200,7 +1297,8 @@ code {
             {
               "type": "x",
               "href": "https://x.com/addyosmani/status/2133626124265816114",
-              "label": "المصدر: X"
+              "label": "X",
+              "url": "https://x.com/addyosmani/status/2133626124265816114"
             }
           ],
           "handle": "addyosmani",
@@ -1209,9 +1307,13 @@ code {
             "reposts": 100,
             "replies": 63,
             "bookmarks": 1312
-          }
+          },
+          "summary": "<bdi dir=\"ltr\">Addy Osmani</bdi> (17 ديسمبر) استشهد بتجربة <bdi dir=\"ltr\">Claude Code</bdi>: تضاعف الـ<bdi dir=\"ltr\">PRs</bdi> المدموجة في 3 شهور مع انخفاض الـ<bdi dir=\"ltr\">reverts</bdi> أكتر من 40% بفضل أنظمة المراجعة والاختبار الآلي.",
+          "detail": "<strong>ده معناه إيه ليك عملياً:</strong> قيمة الـ<bdi dir=\"ltr\">tester</bdi> بتزيد كل ما الفريق يكتب كود أسرع بالـ<bdi dir=\"ltr\">agents</bdi> — بشرط إنك تبني شبكات تحقق آلية ومراجعة ذكية بدل تنفيذ <bdi dir=\"ltr\">test cases</bdi> روتينية بإيدك.",
+          "postUrl": "https://x.com/addyosmani/status/2133626124265816114"
         }
-      ]
+      ],
+      "note": "<strong>الخلاصة من بيانات ديسمبر 2026:</strong> الطلب على أتمتة الاختبارات مستمر، لكن التميّز والرواتب الأعلى رايحين لمن يجمع بين أتمتة حديثة (<bdi dir=\"ltr\">Playwright</bdi>) والقدرة على التحقق من كود الـ<bdi dir=\"ltr\">AI</bdi> وبناء <bdi dir=\"ltr\">evals</bdi>. <strong>حاجة واحدة تركّز عليها:</strong> ابني خبرة عملية في تقييم مخرجات الـ<bdi dir=\"ltr\">LLMs</bdi> والـ<bdi dir=\"ltr\">agents</bdi> (<bdi dir=\"ltr\">trajectory evals</bdi>) جنب خبرتك في <bdi dir=\"ltr\">Selenium</bdi>/<bdi dir=\"ltr\">Appium</bdi>/<bdi dir=\"ltr\">Rest Assured</bdi>."
     },
     {
       "id": "tester",
@@ -1224,9 +1326,11 @@ code {
             {
               "type": "official",
               "href": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
             }
-          ]
+          ],
+          "summary": "بما إنه مجاني في <bdi dir=\"ltr\">LangSmith Online Evaluators</bdi> لحد 31 ديسمبر، ابعتله لوج جلسة <bdi dir=\"ltr\">coding agent</bdi> أو <bdi dir=\"ltr\">prompt</bdi> بتستخدمه في توليد الـ<bdi dir=\"ltr\">tests</bdi> وشوف إزاي بيطلعلك <bdi dir=\"ltr\">evidence spans</bdi> لكل غلطة."
         },
         {
           "titleHtml": "اقفل الشبكة على بورت محلي واحد بس وقت اختبار الـ<bdi dir=\"ltr\">API</bdi> مع الـ<bdi dir=\"ltr\">agent</bdi>",
@@ -1235,9 +1339,11 @@ code {
             {
               "type": "official",
               "href": "https://code.claude.com/docs/en/changelog",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://code.claude.com/docs/en/changelog"
             }
-          ]
+          ],
+          "summary": "في <bdi dir=\"ltr\">Claude Code 2.1.352</bdi>، استخدم <code>sandbox.network.allowLocalPorts</code> مع قواعد <bdi dir=\"ltr\">MCP</bdi> على مستوى الباراميتر عشان الـ<bdi dir=\"ltr\">agent</bdi> يجرب الـ<bdi dir=\"ltr\">endpoints</bdi> المحلية (<bdi dir=\"ltr\">Rest Assured</bdi> / <bdi dir=\"ltr\">mock API</bdi>) بأمان تام."
         },
         {
           "titleHtml": "أضف فحص <bdi dir=\"ltr\">LeakCanary</bdi> من الـ<bdi dir=\"ltr\">CLI</bdi> جنب اختبارات <bdi dir=\"ltr\">Appium</bdi> على <bdi dir=\"ltr\">Android</bdi>",
@@ -1246,9 +1352,11 @@ code {
             {
               "type": "official",
               "href": "https://developer.android.com/tools/agents/android-cli/release-notes",
-              "label": "المصدر: الموقع الرسمي"
+              "label": "الموقع الرسمي",
+              "url": "https://developer.android.com/tools/agents/android-cli/release-notes"
             }
-          ]
+          ],
+          "summary": "أمر <code>android profiler leakcanary</code> في <bdi dir=\"ltr\">Android CLI</bdi> بيدّيك تقرير تسريبات ذاكرة تلقائي بعد تشغيل سيناريوهات التطبيق — إضافة تقنية قوية في تقارير الـ<bdi dir=\"ltr\">QA</bdi> بتاعتك."
         },
         {
           "titleHtml": "استلهم <bdi dir=\"ltr\">SKILL.md</bdi> خاص بـ<bdi dir=\"ltr\">SHAFT</bdi> و<bdi dir=\"ltr\">Rest Assured</bdi> من مستودعات التريند",
@@ -1257,18 +1365,22 @@ code {
             {
               "type": "github",
               "href": "https://github.com/mattpocock/skills",
-              "label": "المصدر: GitHub"
+              "label": "GitHub",
+              "url": "https://github.com/mattpocock/skills"
             },
             {
               "type": "github",
               "href": "https://github.com/obra/superpowers",
-              "label": "المصدر: GitHub"
+              "label": "GitHub",
+              "url": "https://github.com/obra/superpowers"
             }
-          ]
+          ],
+          "summary": "بص على طريقة تنظيم <code>mattpocock/skills</code> و<code>obra/superpowers</code> في صياغة خطوات الـ<bdi dir=\"ltr\">TDD</bdi> والمراجعة، واعمّل <bdi dir=\"ltr\">skill</bdi> صغيرة تخلي الـ<bdi dir=\"ltr\">agent</bdi> يلتزم بقواعد الـ<bdi dir=\"ltr\">assertions</bdi> والـ<bdi dir=\"ltr\">API contracts</bdi> في مشروعك."
         }
       ]
     }
-  ]
+  ],
+  "intro": "يوم دسم في أدوات الـ<bdi dir=\"ltr\">agents</bdi> والـ<bdi dir=\"ltr\">evals</bdi>: <bdi dir=\"ltr\">Claude Code 2.1.352</bdi> بيضيّق صلاحيات <bdi dir=\"ltr\">MCP</bdi> على مستوى باراميتر واحد، و<bdi dir=\"ltr\">LangChain</bdi> بتطلق <bdi dir=\"ltr\">raven-1</bdi> لتقييم مسارات الـ<bdi dir=\"ltr\">agents</bdi> بتكلفة رمزية، و<bdi dir=\"ltr\">Google</bdi> بتنزّل <bdi dir=\"ltr\">Agent View</bdi> في <bdi dir=\"ltr\">Antigravity CLI</bdi>، مع بيانات جديدة من <bdi dir=\"ltr\">JetBrains</bdi> ومصر عن اتجاه سوق الـ<bdi dir=\"ltr\">QA</bdi>."
 }
 </script>
   <script>
