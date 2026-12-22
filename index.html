@@ -655,250 +655,296 @@ code {
 
   <script type="application/json" id="report-data">
 {
-  "title": "تقرير أخبار الـAI الصباحي",
-  "titleHtml": "تقرير أخبار الـ<bdi dir=\"ltr\">AI<\/bdi> الصباحي",
-  "pageTitle": "تقرير أخبار الـAI الصباحي — 21 ديسمبر 2026",
-  "date": "الإثنين 21 ديسمبر 2026 (توقيت القاهرة)",
-  "day": "21",
+  "title": "تقرير أخبار الـAI الصباحي — 22 ديسمبر 2026",
+  "titleHtml": "تقرير أخبار الـ<bdi dir=\"ltr\">AI</bdi> الصباحي",
+  "pageTitle": "تقرير أخبار الـAI الصباحي — 22 ديسمبر 2026",
+  "date": "الثلاثاء 22 ديسمبر 2026 (توقيت القاهرة)",
+  "day": "22",
   "monthShort": "ديسمبر",
-  "introHtml": "ملخص الإثنين 21 ديسمبر (آخر 24 ساعة + اللي فات من الويك إند وماتغطّاش امبارح) بزاوية الـ<bdi dir=\"ltr\">QA<\/bdi> والـ<bdi dir=\"ltr\">Automation<\/bdi>: نقاش واسع على <bdi dir=\"ltr\">X<\/bdi> عن إن اختبارات الـ<bdi dir=\"ltr\">mobile E2E<\/bdi> لسه بطيئة ومش موثوقة رغم الـ<bdi dir=\"ltr\">AI<\/bdi>، وتحديثات <bdi dir=\"ltr\">appium-mcp<\/bdi> لتوليد الـ<bdi dir=\"ltr\">locators<\/bdi>، و<bdi dir=\"ltr\">SpannerCG<\/bdi> من <bdi dir=\"ltr\">Google<\/bdi> لتقليل توكنز الـ<bdi dir=\"ltr\">agents<\/bdi>، وكلام فريق <bdi dir=\"ltr\">Claude Code<\/bdi> عن التحقق والمقابلات.",
+  "introHtml": "يوم تقيل جدًا في عالم الـ<bdi dir=\"ltr\">AI</bdi>: <bdi dir=\"ltr\">Anthropic</bdi> نزلت <bdi dir=\"ltr\">Claude Opus 5.6</bdi> و<bdi dir=\"ltr\">Sonnet 5.6</bdi> بنفس السعر ومضاعفة حدود الاستخدام، و<bdi dir=\"ltr\">OpenAI</bdi> ردت بـ<bdi dir=\"ltr\">Voyager</bdi> (<bdi dir=\"ltr\">GPT-Ada</bdi>) و<bdi dir=\"ltr\">GPT-6.2 Cyber</bdi> في نفس اليوم، ومعاهم أرقام جديدة لسوق الـ<bdi dir=\"ltr\">QA</bdi> والـ<bdi dir=\"ltr\">Evals</bdi>.",
   "highlightsTitle": "لازم تبص عليها",
   "highlights": [
     {
       "rank": 1,
-      "titleHtml": "<bdi dir=\"ltr\">Gergely Orosz<\/bdi>: هل اختبارات الـ<bdi dir=\"ltr\">mobile E2E<\/bdi> اتحسّنت فعلاً من 2022 مع كل تقدم الـ<bdi dir=\"ltr\">AI<\/bdi>؟",
-      "sources": [
-        {
-          "type": "x",
-          "url": "https://x.com/GergelyOrosz/status/2134598624919130413",
-          "label": "X"
-        }
-      ],
-      "handle": "GergelyOrosz",
-      "engagement": {
-        "likes": 531,
-        "reposts": 8,
-        "replies": 176,
-        "bookmarks": 244
-      },
-      "postUrl": "https://x.com/GergelyOrosz/status/2134598624919130413",
-      "summary": "سأل <bdi dir=\"ltr\">Gergely Orosz<\/bdi> (صاحب <bdi dir=\"ltr\">The Pragmatic Engineer<\/bdi>) يوم الأحد 20 ديسمبر سؤال فتح 176 رد: هل حصل أي تحسّن حقيقي في اختبارات الـ<bdi dir=\"ltr\">E2E<\/bdi> الآلية على <bdi dir=\"ltr\">iOS<\/bdi> و<bdi dir=\"ltr\">Android<\/bdi> من 2022، ولا لسه بطيئة ومش موثوقة؟",
-      "detail": "<p>الردود اتقسمت: شركات أدوات زي <bdi dir=\"ltr\">Momentic<\/bdi> عرضت كتابة التيستات بالإنجليزي وتشغيل نفس الـ<bdi dir=\"ltr\">spec<\/bdi> على <bdi dir=\"ltr\">iOS<\/bdi> و<bdi dir=\"ltr\">Android<\/bdi> والويب، وممارسين ردوا إن المشكلة مش السرعة بس، لكن الـ<bdi dir=\"ltr\">flaky tests<\/bdi> والـ<bdi dir=\"ltr\">triage<\/bdi> (هل الفشل ده باج حقيقي ولا مشكلة في الـ<bdi dir=\"ltr\">simulator<\/bdi>؟). <strong>ليه يهمك كـtester:<\/strong> ده بالظبط المجال اللي إنت شغال فيه (<bdi dir=\"ltr\">Appium<\/bdi>)، والنقاش بيقول إن القيمة الجاية مش في «كتابة» التيست بالـ<bdi dir=\"ltr\">AI<\/bdi>، لكن في تخليته <strong>موثوق<\/strong> وتقليل الـ<bdi dir=\"ltr\">flakiness<\/bdi> وتحليل سبب الفشل.<\/p>"
-    },
-    {
-      "rank": 2,
-      "titleHtml": "<bdi dir=\"ltr\">appium-mcp<\/bdi>: تحديثات 20–21 ديسمبر لتوليد الـ<bdi dir=\"ltr\">locators<\/bdi> أسرع وإصلاح جلسات <bdi dir=\"ltr\">Appium<\/bdi> البعيدة",
-      "sources": [
-        {
-          "type": "github",
-          "url": "https://github.com/appium/appium-mcp/releases",
-          "label": "GitHub"
-        }
-      ],
-      "summary": "سيرفر <bdi dir=\"ltr\">appium-mcp<\/bdi> الرسمي (اللي بيوصّل <bdi dir=\"ltr\">AI assistants<\/bdi> بأجهزة <bdi dir=\"ltr\">Android<\/bdi> و<bdi dir=\"ltr\">iOS<\/bdi>) نزّل كذا إصدار بين الأحد والإثنين: تحسينات أداء في توليد الـ<bdi dir=\"ltr\">locators<\/bdi> (3.3.9 و3.3.10)، وإصلاح بيحافظ على الإعدادات الصريحة في جلسات <bdi dir=\"ltr\">Appium<\/bdi> البعيدة (3.3.5).",
-      "detail": "<p>في 3.3.9 بقى توليد الـ<bdi dir=\"ltr\">locators<\/bdi> يعيد استخدام <bdi dir=\"ltr\">DOM<\/bdi> واحد لكل صفحة بدل ما يقرأه من جديد، وفي 3.3.10 بيعيد استخدام نتايج <bdi dir=\"ltr\">XPath<\/bdi> المتكررة جوه كل دفعة توليد. وكمان 3.3.6 رفع الحد الأدنى لدرايفر <bdi dir=\"ltr\">XCUITest<\/bdi> المدمج لـ13.11.1. <strong>ليه يهمك:<\/strong> لو بتستخدم <bdi dir=\"ltr\">agent<\/bdi> يكتب أو يصلّح تيستات <bdi dir=\"ltr\">Appium<\/bdi>، التحديث ده بيقلل الوقت والخطوات وقت اقتراح الـ<bdi dir=\"ltr\">locators<\/bdi>.<\/p>"
-    },
-    {
-      "rank": 3,
-      "titleHtml": "<bdi dir=\"ltr\">Google Cloud<\/bdi> تفتح مصدر <bdi dir=\"ltr\">SpannerCG<\/bdi>: خريطة كود عبر <bdi dir=\"ltr\">MCP<\/bdi> بتوفر لحد 50% من توكنز الـ<bdi dir=\"ltr\">coding agents<\/bdi>",
+      "titleHtml": "<bdi dir=\"ltr\">Anthropic</bdi> تطلق <bdi dir=\"ltr\">Claude Opus 5.6</bdi> و<bdi dir=\"ltr\">Sonnet 5.6</bdi> بنفس السعر وحدود 2x للإجازات",
+      "summaryHtml": "قفزة في البرمجة والتحليل وفهم الصور والمساحات (<bdi dir=\"ltr\">vision &amp; spatial awareness</bdi>)، و<bdi dir=\"ltr\">Sonnet 5.6</bdi> بقى الموديل الافتراضي في الباقة المجانية، مع مضاعفة حدود الاستخدام للباقات المدفوعة المؤهلة لحد 3 يناير.",
+      "detailHtml": "<bdi dir=\"ltr\">Opus 5.6</bdi> بقى أكثر دقة في قراءة المصادر ومراجعة شغله بنفسه (<bdi dir=\"ltr\">more conscientious</bdi>) وأقوى في شغل الـ<bdi dir=\"ltr\">front-end</bdi> وقراءة الـ<bdi dir=\"ltr\">charts</bdi> والوثائق الكثيفة، وده مفيد مباشرة ليك كـ<bdi dir=\"ltr\">Tester</bdi> في مراجعة شاشات الـ<bdi dir=\"ltr\">UI</bdi> وملفات الـ<bdi dir=\"ltr\">specs</bdi> وتوليد اختبارات أدق. الموديلين متاحين كمان في <bdi dir=\"ltr\">Claude Duet</bdi> وميزة <bdi dir=\"ltr\">Claude 3D Builds</bdi> الجديدة.",
       "sources": [
         {
           "type": "official",
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-          "label": "الموقع الرسمي"
+          "href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "label": "المصدر: الموقع الرسمي"
         },
         {
           "type": "x",
-          "url": "https://x.com/sysxplore/status/2134579344081093068",
-          "label": "X"
+          "href": "https://x.com/claudeai/status/2135097185549070631",
+          "label": "المصدر: X"
         }
       ],
-      "handle": "sysxplore",
+      "handle": "claudeai",
       "engagement": {
-        "likes": 762,
-        "reposts": 60,
-        "replies": 69,
-        "bookmarks": 930
-      },
-      "postUrl": "https://x.com/sysxplore/status/2134579344081093068",
-      "summary": "<bdi dir=\"ltr\">SpannerCG<\/bdi> أداة مفتوحة المصدر (<bdi dir=\"ltr\">MIT<\/bdi>) بتبني <bdi dir=\"ltr\">code graph<\/bdi> للـ<bdi dir=\"ltr\">repo<\/bdi> مرة واحدة وتقدّمه للـ<bdi dir=\"ltr\">agents<\/bdi> زي <bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> و<bdi dir=\"ltr\">Antigravity<\/bdi> عن طريق <bdi dir=\"ltr\">MCP<\/bdi>، فبدل ما الـ<bdi dir=\"ltr\">agent<\/bdi> يدوّر بـ<bdi dir=\"ltr\">grep<\/bdi> وقراءة ملفات كاملة، يسأل عن مسارات الاستدعاء وتأثير التغيير.",
-      "detail": "<p>حسب مدونة <bdi dir=\"ltr\">Google Cloud<\/bdi> (19 ديسمبر)، الـ<bdi dir=\"ltr\">agents<\/bdi> بيصرفوا 40%–60% من جولات المحادثة والتوكنز في البحث عن الكود، و<bdi dir=\"ltr\">SpannerCG<\/bdi> قلّل التوكنز لحد 50% وعدد الـ<bdi dir=\"ltr\">tool calls<\/bdi> لحد 65% في اختبارات على <bdi dir=\"ltr\">repos<\/bdi> كبيرة. البوست المنتشر على <bdi dir=\"ltr\">X<\/bdi> اتحفظ أكتر من 900 مرة. <strong>ليه يهمك:<\/strong> نفس الفكرة تنفع لمشاريع التيست الكبيرة: تساعد الـ<bdi dir=\"ltr\">agent<\/bdi> يلاقي التيستات والـ<bdi dir=\"ltr\">Page Objects<\/bdi> المتأثرة بتغيير معيّن بسرعة.<\/p>"
+        "likes": 90797,
+        "reposts": 9138,
+        "replies": 3545,
+        "bookmarks": 12650
+      }
+    },
+    {
+      "rank": 2,
+      "titleHtml": "<bdi dir=\"ltr\">OpenAI</bdi> تطلق <bdi dir=\"ltr\">Voyager</bdi> بموديل <bdi dir=\"ltr\">GPT-Ada</bdi> و<bdi dir=\"ltr\">GPT-6.2 Cyber</bdi> لاكتشاف وإصلاح الثغرات",
+      "summaryHtml": "في نفس اليوم، <bdi dir=\"ltr\">OpenAI</bdi> أعلنت برنامج <bdi dir=\"ltr\">Voyager</bdi> وأول موديل فيه <bdi dir=\"ltr\">GPT-Ada</bdi> للمهام الهندسية الطويلة (وصل بالفعل <bdi dir=\"ltr\">private preview</bdi> في <bdi dir=\"ltr\">GitHub Copilot</bdi>)، ومعاه <bdi dir=\"ltr\">GPT-6.2 Cyber</bdi> للـ<bdi dir=\"ltr\">exploits</bdi> والـ<bdi dir=\"ltr\">patches</bdi>.",
+      "detailHtml": "في <bdi dir=\"ltr\">GitHub Copilot</bdi>، موديل <bdi dir=\"ltr\">GPT-Ada</bdi> مصمم للمهام المعقدة اللي بتطوّل؛ بيقدر ينسق بين أكتر من <bdi dir=\"ltr\">Agent</bdi> لتتبع الأعطال الخفية ومقارنة الإصلاحات عبر <bdi dir=\"ltr\">codebases</bdi> ضخمة. أما <bdi dir=\"ltr\">GPT-6.2 Cyber</bdi> (ضمن <bdi dir=\"ltr\">Daybreak Red</bdi>) فبيكتشف الثغرات ويكتب الباتش ويعمل له <bdi dir=\"ltr\">red-teaming</bdi> حتى بدون <bdi dir=\"ltr\">source code</bdi>.",
+      "sources": [
+        {
+          "type": "official",
+          "href": "https://openai.com/index/voyager/",
+          "label": "المصدر: الموقع الرسمي"
+        },
+        {
+          "type": "official",
+          "href": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "label": "المصدر: الموقع الرسمي"
+        },
+        {
+          "type": "x",
+          "href": "https://x.com/OpenAI/status/2135014448427565210",
+          "label": "المصدر: X"
+        }
+      ],
+      "handle": "OpenAI",
+      "engagement": {
+        "likes": 50420,
+        "reposts": 5428,
+        "replies": 2506,
+        "bookmarks": 15656
+      }
+    },
+    {
+      "rank": 3,
+      "titleHtml": "بيانات <bdi dir=\"ltr\">Landed.jobs</bdi> (18 ديسمبر): 16% من وظائف <bdi dir=\"ltr\">QA</bdi> بتطلب <bdi dir=\"ltr\">AI</bdi> و<bdi dir=\"ltr\">Evals Engineer</bdi> أعلى بـ42 ألف دولار",
+      "summaryHtml": "تحليل حي لـ2,019 وظيفة <bdi dir=\"ltr\">QA Engineer</bdi> مفتوحة في ديسمبر 2026 بيورّي تحوّل واضح ناحية مهارات <bdi dir=\"ltr\">LLM</bdi> و<bdi dir=\"ltr\">AI agents</bdi> وصعود سريع لمسمّى <bdi dir=\"ltr\">Evals Engineer</bdi>.",
+      "detailHtml": "وظائف <bdi dir=\"ltr\">Evals Engineer</bdi> قفزت من 21 وظيفة في 1 سبتمبر إلى 91–92 وظيفة مفتوحة في منتصف ديسمبر، بمتوسط راتب معلن <bdi dir=\"ltr\">$127k–$177k</bdi> مقابل <bdi dir=\"ltr\">$88k–$125k</bdi> للـ<bdi dir=\"ltr\">QA</bdi> التقليدي. الشغلانة دي حرفيًا امتداد لعقلية الـ<bdi dir=\"ltr\">QA</bdi>: بناء <bdi dir=\"ltr\">test sets</bdi> و<bdi dir=\"ltr\">graders</bdi> لأنظمة مخرجاتها بتتغير من تشغيل للتاني.",
+      "sources": [
+        {
+          "type": "news",
+          "href": "https://www.landed.jobs/roles/changing/qa-engineer",
+          "label": "المصدر: خبر"
+        },
+        {
+          "type": "news",
+          "href": "https://www.landed.jobs/roles/evals-engineer",
+          "label": "المصدر: خبر"
+        }
+      ]
     }
   ],
   "tabs": [
     {
       "id": "official",
       "label": "إصدارات رسمية",
-      "kind": "official",
       "items": [
         {
-          "titleHtml": "<bdi dir=\"ltr\">GitHub Copilot CLI 1.0.130<\/bdi>: وضع <bdi dir=\"ltr\">flex<\/bdi> الأرخص في <bdi dir=\"ltr\">prompt mode<\/bdi> وإصلاح أسماء أدوات <bdi dir=\"ltr\">MCP<\/bdi> في الـ<bdi dir=\"ltr\">hooks<\/bdi>",
-          "sources": [
-            {
-              "type": "github",
-              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-0",
-              "label": "GitHub"
-            }
-          ],
-          "summary": "نزل <bdi dir=\"ltr\">Copilot CLI 1.0.130-0<\/bdi> فجر الإثنين 21 ديسمبر: إضافة <bdi dir=\"ltr\">--service-tier flex<\/bdi> لطلبات أقل تكلفة في وضع <bdi dir=\"ltr\">-p<\/bdi> على الموديلات المدعومة، واستخدام <bdi dir=\"ltr\">skills<\/bdi> مدمجة زي <bdi dir=\"ltr\">/workiqmcp<\/bdi> لما يكون الـ<bdi dir=\"ltr\">Connector<\/bdi> متوصّل.",
-          "detail": "<p>تغيير مهم لو عندك <bdi dir=\"ltr\">hooks<\/bdi>: أسماء أدوات <bdi dir=\"ltr\">MCP<\/bdi> في <bdi dir=\"ltr\">permissionRequest hooks<\/bdi> بقت بصيغة <bdi dir=\"ltr\">server-tool<\/bdi> بدل <bdi dir=\"ltr\">server/tool<\/bdi>، فلازم تحدّث الـ<bdi dir=\"ltr\">matchers<\/bdi> والسكربتات القديمة. وكمان <bdi dir=\"ltr\">Computer Use<\/bdi> على <bdi dir=\"ltr\">Linux<\/bdi> مابقاش يشغّل متصفحات <bdi dir=\"ltr\">Chromium<\/bdi> كـ<bdi dir=\"ltr\">root<\/bdi>. النسخة <bdi dir=\"ltr\">1.0.130-1<\/bdi> بعدها إصلاحات صغيرة.<\/p>"
-        },
-        {
-          "titleHtml": "<bdi dir=\"ltr\">Google Cloud SpannerCG<\/bdi>: <bdi dir=\"ltr\">code graph<\/bdi> مفتوح المصدر للـ<bdi dir=\"ltr\">coding agents<\/bdi> عبر <bdi dir=\"ltr\">MCP<\/bdi>",
+          "titleHtml": "<bdi dir=\"ltr\">Claude Opus 5.6</bdi> و<bdi dir=\"ltr\">Claude Sonnet 5.6</bdi> من <bdi dir=\"ltr\">Anthropic</bdi>",
+          "summaryHtml": "إصداران جديدان بنفس التسعير لكل <bdi dir=\"ltr\">token</bdi>، مع تحسينات كبيرة في البرمجة ومراجعة الشغل والـ<bdi dir=\"ltr\">vision</bdi>، و<bdi dir=\"ltr\">Sonnet 5.6</bdi> بقى مجانيًا كافتراضي على <bdi dir=\"ltr\">claude.ai</bdi>.",
+          "detailHtml": "بالإضافة لـ<bdi dir=\"ltr\">Claude Duet</bdi> و<bdi dir=\"ltr\">Claude 3D Builds</bdi>، أعلنت <bdi dir=\"ltr\">Anthropic</bdi> رفع حدود الاستخدام حتى <bdi dir=\"ltr\">2x</bdi> للمشتركين المؤهلين في الباقات المدفوعة من 21 ديسمبر حتى 3 يناير.",
           "sources": [
             {
               "type": "official",
-              "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-              "label": "الموقع الرسمي"
-            },
-            {
-              "type": "github",
-              "url": "https://github.com/cloudspannerecosystem/spannercg",
-              "label": "GitHub"
-            }
-          ],
-          "summary": "أداة <bdi dir=\"ltr\">SpannerCG<\/bdi> (نُشرت 19 ديسمبر) بتفهرس الرموز ومسارات الاستدعاء والاعتماديات في <bdi dir=\"ltr\">graph<\/bdi>، وبتتظبط مع الـ<bdi dir=\"ltr\">agents<\/bdi> اللي بتدعم <bdi dir=\"ltr\">MCP<\/bdi>. بتشتغل على <bdi dir=\"ltr\">Cloud Spanner<\/bdi> للفرق أو محلياً عن طريق <bdi dir=\"ltr\">Spanner Omni<\/bdi>.",
-          "detail": "<p>الملفات الأصلية بتفضل في بيئتك، واللي بيتخزن هو بيانات الـ<bdi dir=\"ltr\">graph<\/bdi> بس. <bdi dir=\"ltr\">Google<\/bdi> بتقول إن الفهرسة مرة واحدة بتوفّر توكنز لكل مطور في الفريق.<\/p>"
-        },
-        {
-          "titleHtml": "<bdi dir=\"ltr\">Prime Intellect<\/bdi> تطلق <bdi dir=\"ltr\">INTELLECT-4<\/bdi>: موديل مفتوح الأوزان <bdi dir=\"ltr\">284B<\/bdi> للـ<bdi dir=\"ltr\">agents<\/bdi> طويلة المدى",
-          "sources": [
-            {
-              "type": "official",
-              "url": "https://www.primeintellect.ai/blog/intellect-4",
-              "label": "الموقع الرسمي"
+              "href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "label": "المصدر: الموقع الرسمي"
             },
             {
               "type": "x",
-              "url": "https://x.com/PrimeIntellect/status/2134141352564969675",
-              "label": "X"
+              "href": "https://x.com/claudeai/status/2135097185549070631",
+              "label": "المصدر: X"
             }
           ],
-          "handle": "PrimeIntellect",
+          "handle": "claudeai",
           "engagement": {
-            "likes": 3069,
-            "reposts": 313,
-            "replies": 227,
-            "bookmarks": 1619
-          },
-          "postUrl": "https://x.com/PrimeIntellect/status/2134141352564969675",
-          "summary": "من الويك إند (18 ديسمبر) وماتغطّاش في التقارير السابقة: <bdi dir=\"ltr\">INTELLECT-4<\/bdi> موديل <bdi dir=\"ltr\">MoE<\/bdi> (284 مليار باراميتر، 13 مليار نشط) بسياق مليون توكن ورخصة <bdi dir=\"ltr\">MIT<\/bdi>، متدرّب كـ<bdi dir=\"ltr\">recursive language model<\/bdi> بيشتغل بكتابة <bdi dir=\"ltr\">Python<\/bdi> وبيوزّع المهام على <bdi dir=\"ltr\">sub-agents<\/bdi>.",
-          "detail": "<p>الأوزان والبنية اللي اتدرّب بيها (<bdi dir=\"ltr\">prime-rl<\/bdi> و<bdi dir=\"ltr\">verifiers<\/bdi> و<bdi dir=\"ltr\">Prime Agent<\/bdi>) مفتوحة، ومتاح مجاناً جوه <bdi dir=\"ltr\">Prime Agent<\/bdi>. مكتبة <bdi dir=\"ltr\">verifiers<\/bdi> المفتوحة ممكن تكون مفيدة لو بتبني تقييمات (<bdi dir=\"ltr\">evals<\/bdi>) لمهام الـ<bdi dir=\"ltr\">agents<\/bdi>.<\/p>"
+            "likes": 90797,
+            "reposts": 9138,
+            "replies": 3545,
+            "bookmarks": 12650
+          }
         },
         {
-          "titleHtml": "<bdi dir=\"ltr\">Anthropic<\/bdi>: الموديل الجاي من <bdi dir=\"ltr\">Opus<\/bdi> هيمنع المساعدة في أبحاث <bdi dir=\"ltr\">LLM pretraining<\/bdi> — ورد فعل غاضب من المطورين",
+          "titleHtml": "<bdi dir=\"ltr\">OpenAI Voyager</bdi> وموديل <bdi dir=\"ltr\">GPT-Ada</bdi> (+ معاينة خاصة في <bdi dir=\"ltr\">GitHub Copilot</bdi>)",
+          "summaryHtml": "برنامج جديد يتيح للشركاء والباحثين الوصول المبكر لأقوى قدرات <bdi dir=\"ltr\">OpenAI</bdi>، أولها <bdi dir=\"ltr\">GPT-Ada</bdi> المخصص لهندسة البرمجيات المعقدة والأبحاث.",
+          "detailHtml": "أكدت <bdi dir=\"ltr\">GitHub</bdi> توفر <bdi dir=\"ltr\">GPT-Ada</bdi> في <bdi dir=\"ltr\">private preview</bdi> داخل تطبيق <bdi dir=\"ltr\">Copilot</bdi> والـ<bdi dir=\"ltr\">CLI</bdi> و<bdi dir=\"ltr\">VS Code</bdi>، حيث يمكنه تشغيل وتنسيق عدة <bdi dir=\"ltr\">Agents</bdi> لاختبار فرضيات مختلفة ومقارنة الحلول في المشاريع الضخمة.",
           "sources": [
             {
               "type": "official",
-              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-              "label": "الموقع الرسمي"
+              "href": "https://openai.com/index/voyager/",
+              "label": "المصدر: الموقع الرسمي"
+            },
+            {
+              "type": "x",
+              "href": "https://x.com/github/status/2135028538453504349",
+              "label": "المصدر: X"
             }
           ],
-          "summary": "أعلنت <bdi dir=\"ltr\">Anthropic<\/bdi> يوم 18 ديسمبر إنها هتمنع المساعدة في أبحاث تدريب الـ<bdi dir=\"ltr\">LLMs<\/bdi> بداية من <bdi dir=\"ltr\">Opus<\/bdi> الجاي، وإن اللي يتأثر يقدر يكمّل على موديل <bdi dir=\"ltr\">Claude<\/bdi> أقدم. يوم الأحد 20 ديسمبر الرد فعل على <bdi dir=\"ltr\">X<\/bdi> وفي الأخبار كان واسع.",
-          "detail": "<p><bdi dir=\"ltr\">Anthropic<\/bdi> قالت إن المنع مش هيستهدف البرمجة ولا شغل <bdi dir=\"ltr\">machine learning<\/bdi> على موديلات غير الـ<bdi dir=\"ltr\">LLMs<\/bdi>، لكن ممكن يمنع بالغلط شغل قريب من تدريب الـ<bdi dir=\"ltr\">LLMs<\/bdi>، وأي منع هيكون ظاهر للمستخدم. الموضوع مش مؤثر مباشرة على شغل التيست، بس مهم تعرفه لو بتستخدم <bdi dir=\"ltr\">Claude<\/bdi>.<\/p>"
+          "handle": "github",
+          "engagement": {
+            "likes": 635,
+            "reposts": 61,
+            "replies": 59,
+            "bookmarks": 97
+          }
         },
         {
-          "titleHtml": "تحديثات الإثنين 21 ديسمبر: <bdi dir=\"ltr\">OpenCode v2.6.6<\/bdi> و<bdi dir=\"ltr\">Hermes Agent v1.0.8<\/bdi> ونسخ <bdi dir=\"ltr\">Codex<\/bdi> التجريبية",
+          "titleHtml": "<bdi dir=\"ltr\">GPT-6.2 Cyber</bdi> وتوسيع برنامج <bdi dir=\"ltr\">Daybreak</bdi> للأمن السيبراني",
+          "summaryHtml": "أقوى موديل من <bdi dir=\"ltr\">OpenAI</bdi> لاكتشاف الثغرات وكتابة الـ<bdi dir=\"ltr\">patches</bdi> واختبار صلابتها بالـ<bdi dir=\"ltr\">red-teaming</bdi> قبل الإطلاق.",
+          "detailHtml": "متاح لعملاء <bdi dir=\"ltr\">Daybreak Red</bdi> (بما فيها عبر <bdi dir=\"ltr\">Amazon Bedrock</bdi>)، مع توسيع <bdi dir=\"ltr\">Daybreak Blue</bdi> لإتاحة <bdi dir=\"ltr\">GPT-6 Astra</bdi> و<bdi dir=\"ltr\">GPT-6.1 Sol</bdi> برفض أقل لمهام الأمن الدفاعي واكتشاف الـ<bdi dir=\"ltr\">zero-days</bdi>.",
           "sources": [
             {
-              "type": "github",
-              "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
-              "label": "GitHub"
+              "type": "official",
+              "href": "https://openai.com/index/introducing-gpt-6-2-cyber",
+              "label": "المصدر: الموقع الرسمي"
             },
             {
-              "type": "github",
-              "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
-              "label": "GitHub"
-            },
-            {
-              "type": "github",
-              "url": "https://github.com/openai/codex/releases",
-              "label": "GitHub"
+              "type": "x",
+              "href": "https://x.com/OpenAI/status/2135114759423078503",
+              "label": "المصدر: X"
             }
           ],
-          "summary": "<bdi dir=\"ltr\">OpenCode v2.6.6<\/bdi> (الأحد) دعم <bdi dir=\"ltr\">GUI plugins<\/bdi> التجريبية في <bdi dir=\"ltr\">OpenCode Web<\/bdi> ومع السيرفرات البعيدة، و<bdi dir=\"ltr\">Hermes Agent v1.0.8<\/bdi> أضاف مشاريع مشتركة بين أكتر من <bdi dir=\"ltr\">agent<\/bdi>. <bdi dir=\"ltr\">Codex<\/bdi> نزّل نسخ <bdi dir=\"ltr\">alpha<\/bdi> من <bdi dir=\"ltr\">0.180.0-alpha.11<\/bdi> لحد <bdi dir=\"ltr\">alpha.15<\/bdi>.",
-          "detail": "<p>حسب ملخص <bdi dir=\"ltr\">Daily AI Digest<\/bdi>، نسخ <bdi dir=\"ltr\">Codex<\/bdi> التجريبية بتنقل بيئة التنفيذ ومسار التعديل مع التحديثات علشان التعديلات البعيدة ماتتعرضش على النسخة المحلية، وبتسمح للموديل يطلب <bdi dir=\"ltr\">context<\/bdi> إضافي وقت الحاجة.<\/p>"
+          "handle": "OpenAI",
+          "engagement": {
+            "likes": 8950,
+            "reposts": 661,
+            "replies": 544,
+            "bookmarks": 1383
+          }
+        },
+        {
+          "titleHtml": "زيادة سرعة <bdi dir=\"ltr\">GPT-6.3 Astra</bdi> بنسبة 48% في وضع <bdi dir=\"ltr\">Fast mode</bdi> على الـ<bdi dir=\"ltr\">API</bdi>",
+          "summaryHtml": "بحسب قياسات <bdi dir=\"ltr\">Vercel AI Gateway</bdi> في الترافيك الحي، ارتفع متوسط سرعة الإخراج من 124 إلى 183 <bdi dir=\"ltr\">tokens/s</bdi>.",
+          "detailHtml": "تحسين السرعة ده مهم جدًا لو بتستخدم الـ<bdi dir=\"ltr\">API</bdi> في <bdi dir=\"ltr\">CI/CD pipelines</bdi> أو <bdi dir=\"ltr\">Agent loops</bdi> بتعمل عشرات الـcalls أثناء تشغيل الاختبارات.",
+          "sources": [
+            {
+              "type": "x",
+              "href": "https://x.com/OpenAIDevs/status/2135080508904329337",
+              "label": "المصدر: X"
+            }
+          ],
+          "handle": "OpenAIDevs",
+          "engagement": {
+            "likes": 1948,
+            "reposts": 88,
+            "replies": 115,
+            "bookmarks": 163
+          }
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">Anthropic</bdi> تنشر تفاصيل تدريب وتقييم الـ<bdi dir=\"ltr\">Alignment</bdi> وتجربة حد السرعة لـ14 يوم",
+          "summaryHtml": "ورقتان فنيتان جديدتان: الأولى تشرح إزاي بيقيموا فاعلية أساليب الـ<bdi dir=\"ltr\">alignment</bdi>، والثانية بتلخص تجربة منع موديل داخلي جديد من المساعدة في تطوير موديلات أقوى لمدة 14 يوم.",
+          "detailHtml": "المنشور الأول مفيد لأي حد مهتم بفهم إزاي المعامل الكبيرة بتصمم <bdi dir=\"ltr\">evaluations</bdi> لقياس سلوك الموديل بدل الاعتماد على الانطباعات.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://www.anthropic.com/research/aligning-claude",
+              "label": "المصدر: الموقع الرسمي"
+            },
+            {
+              "type": "official",
+              "href": "https://www.anthropic.com/news/piloting-a-speed-limit",
+              "label": "المصدر: الموقع الرسمي"
+            }
+          ]
         }
       ]
     },
     {
       "id": "x",
       "label": "من X",
-      "kind": "x",
-      "noteHtml": "بوستات حقيقية على <bdi dir=\"ltr\">X<\/bdi> من 20–21 ديسمبر، وأرقام التفاعل اتسجلت صباح 21 ديسمبر (توقيت القاهرة).",
       "subsections": [
         {
           "id": "x-trending",
           "label": "تريند الناس بتتكلم عنه",
           "items": [
             {
-              "titleHtml": "نقاش الـ<bdi dir=\"ltr\">mobile E2E testing<\/bdi>: «الـ<bdi dir=\"ltr\">AI<\/bdi> خلّى كتابة التيستات سهلة والثقة فيها أصعب»",
+              "titleHtml": "مبتكر <bdi dir=\"ltr\">Claude Code</bdi>: «نحن ندخل الـ<bdi dir=\"ltr\">Software Singularity</bdi>»",
+              "summaryHtml": "مقال <bdi dir=\"ltr\">Boris Cherny</bdi> الجديد عمل تفاعل ضخم (أكتر من 5,300 <bdi dir=\"ltr\">bookmark</bdi>) عن الانتقال من لغات البرمجة العالية إلى الـ<bdi dir=\"ltr\">Prompting</bdi> وتقليل الاحتكاك بين الفكرة والبرنامج.",
+              "detailHtml": "بيقسم تاريخ البرمجة لثلاث مراحل: <bdi dir=\"ltr\">Assembly</bdi> ثم اللغات العالية ثم <bdi dir=\"ltr\">Prompting AI</bdi> (2024–الآن)، وبيناقش إزاي الجداول الزمنية وطريقة شغل الفرق بتتغير جذريًا.",
               "sources": [
                 {
                   "type": "x",
-                  "url": "https://x.com/GergelyOrosz/status/2134598624919130413",
-                  "label": "X"
-                }
-              ],
-              "handle": "GergelyOrosz",
-              "engagement": {
-                "likes": 531,
-                "reposts": 8,
-                "replies": 176,
-                "bookmarks": 244
-              },
-              "postUrl": "https://x.com/GergelyOrosz/status/2134598624919130413",
-              "summary": "سؤال <bdi dir=\"ltr\">Gergely<\/bdi> عن تحسن اختبارات الموبايل الآلية جمع 176 رد، أغلبها بيتكلم عن البطء والـ<bdi dir=\"ltr\">flakiness<\/bdi> وصعوبة تشغيل أجهزة أو <bdi dir=\"ltr\">simulators<\/bdi> في الـ<bdi dir=\"ltr\">CI<\/bdi>.",
-              "detail": "<p>من الردود المتكررة: كتابة التيست بقت رخيصة، لكن لما التيست يقع لازم حد يقرر إذا كان باج حقيقي ولا مشكلة بيئة. وده بيأكد إن دور الـ<bdi dir=\"ltr\">tester<\/bdi> بيتحرك ناحية التحليل والحكم على النتايج.<\/p>"
-            },
-            {
-              "titleHtml": "<bdi dir=\"ltr\">SpannerCG<\/bdi>: «بطّل تدفع للـ<bdi dir=\"ltr\">agent<\/bdi> علشان يعمل <bdi dir=\"ltr\">grep<\/bdi> لنفس الـ<bdi dir=\"ltr\">repo<\/bdi> كل مرة»",
-              "sources": [
-                {
-                  "type": "x",
-                  "url": "https://x.com/sysxplore/status/2134579344081093068",
-                  "label": "X"
+                  "href": "https://x.com/bcherny/status/2135160262756123032",
+                  "label": "المصدر: X"
                 },
                 {
-                  "type": "official",
-                  "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-                  "label": "الموقع الرسمي"
+                  "type": "news",
+                  "href": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+                  "label": "المصدر: خبر"
                 }
               ],
-              "handle": "sysxplore",
+              "handle": "bcherny",
               "engagement": {
-                "likes": 762,
-                "reposts": 60,
-                "replies": 69,
-                "bookmarks": 930
-              },
-              "postUrl": "https://x.com/sysxplore/status/2134579344081093068",
-              "summary": "البوست شرح إن الـ<bdi dir=\"ltr\">agent<\/bdi> بيحرق 40%–60% من الجلسة في البحث عن الكود، وإن <bdi dir=\"ltr\">SpannerCG<\/bdi> بيخليه يسأل الـ<bdi dir=\"ltr\">graph<\/bdi> عن مسارات الاستدعاء وتأثير التغيير (<bdi dir=\"ltr\">blast radius<\/bdi>) مباشرة."
+                "likes": 4977,
+                "reposts": 444,
+                "replies": 252,
+                "bookmarks": 5339
+              }
             },
             {
-              "titleHtml": "بودكاست <bdi dir=\"ltr\">Lex Fridman<\/bdi> مع <bdi dir=\"ltr\">Boris Cherny<\/bdi>: <bdi dir=\"ltr\">Claude<\/bdi> بيكتب 100% من كود <bdi dir=\"ltr\">Claude Code<\/bdi>، والـ<bdi dir=\"ltr\">code review<\/bdi> بقى آلي بالكامل",
+              "titleHtml": "تقييم صريح لعيوب <bdi dir=\"ltr\">Opus 5.6</bdi> وسرعته من <bdi dir=\"ltr\">@theo</bdi>",
+              "summaryHtml": "رغم إن <bdi dir=\"ltr\">Opus 5.6</bdi> تخطى <bdi dir=\"ltr\">Opus 5.5</bdi> خلال ساعتين في <bdi dir=\"ltr\">T3 Code</bdi>، انتقد <bdi dir=\"ltr\">Theo</bdi> بطئه الملحوظ وضعفه في كتابة النصوص الإعلانية ورسم الوجوه البشرية.",
+              "detailHtml": "مفيد عشان تفصل بين الضجة والواقع: الموديل قوي جدًا في الكود والتحليل والـ<bdi dir=\"ltr\">simulations</bdi>، لكنه مش الأسرع ومش الأفضل في الـ<bdi dir=\"ltr\">copywriting</bdi>.",
               "sources": [
                 {
                   "type": "x",
-                  "url": "https://x.com/lexfridman/status/2134763065577017570",
-                  "label": "X"
+                  "href": "https://x.com/theo/status/2135116259197145310",
+                  "label": "المصدر: X"
                 },
                 {
-                  "type": "official",
-                  "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
-                  "label": "الموقع الرسمي"
+                  "type": "x",
+                  "href": "https://x.com/theo/status/2135203607033344110",
+                  "label": "المصدر: X"
                 }
               ],
-              "handle": "lexfridman",
+              "handle": "theo",
               "engagement": {
-                "likes": 4040,
-                "reposts": 399,
-                "replies": 359,
-                "bookmarks": 3126
-              },
-              "postUrl": "https://x.com/lexfridman/status/2134763065577017570",
-              "summary": "الحلقة نزلت 20 ديسمبر وانتشرت بقوة. <bdi dir=\"ltr\">Boris Cherny<\/bdi> قال إن <bdi dir=\"ltr\">Claude<\/bdi> بيكتب كل كود <bdi dir=\"ltr\">Claude Code<\/bdi> من حوالي سنة، وإن مراجعة الكود وقرار الدمج بقوا آليين بالكامل.",
-              "detail": "<p>في نص الحلقة، <bdi dir=\"ltr\">Katelyn Lesse<\/bdi> قالت إن الفريق نادراً ما يحتاج يبص على سطور الكود طول ما النظام محقق الشروط الثابتة (<bdi dir=\"ltr\">invariants<\/bdi>) وتقدر تتحقق إنه شغال زي المطلوب. يعني التحقق نفسه بقى هو الشغل الأساسي.<\/p>"
+                "likes": 8432,
+                "reposts": 159,
+                "replies": 294,
+                "bookmarks": 984
+              }
+            },
+            {
+              "titleHtml": "مشكلة «آخر 20%» مع الـ<bdi dir=\"ltr\">Coding Agents</bdi> — <bdi dir=\"ltr\">@trq212</bdi>",
+              "summaryHtml": "بوست لفت انتباه المطورين عن إزاي الـ<bdi dir=\"ltr\">Agent</bdi> بيكمل البروتوتايب بسرعة لكنه بيحط افتراضاته الخاصة في الـ<bdi dir=\"ltr\">last mile</bdi> فبيصعب التمييز بين اللي أنت قصدته واللي الموديل اخترعه.",
+              "detailHtml": "الرسالة دي بتمس شغل الـ<bdi dir=\"ltr\">QA</bdi> في الصميم: إغراء «<bdi dir=\"ltr\">just ship it</bdi>» بيزيد مع سرعة الـ<bdi dir=\"ltr\">Agents</bdi>، وهنا بتظهر قيمة الـ<bdi dir=\"ltr\">Tester</bdi> اللي بيمسك التفاصيل والافتراضات الخفية.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/trq212/status/2135125305446859146",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "trq212",
+              "engagement": {
+                "likes": 2514,
+                "reposts": 86,
+                "replies": 131,
+                "bookmarks": 949
+              }
+            },
+            {
+              "titleHtml": "<bdi dir=\"ltr\">Greg Brockman</bdi> عن <bdi dir=\"ltr\">GPT-6.2 Cyber</bdi>: نقلة نوعية في اكتشاف الـ<bdi dir=\"ltr\">Bugs</bdi> وتحليل الـ<bdi dir=\"ltr\">Binaries</bdi>",
+              "summaryHtml": "أكد إن التركيز مش بس على اكتشاف الثغرات بل إصلاحها، وإن الموديل حقق قفزة كبيرة في <bdi dir=\"ltr\">binary analysis</bdi> المهم لأمن الأجهزة الفعلية.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/gdb/status/2135121554786975876",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "gdb",
+              "engagement": {
+                "likes": 1412,
+                "reposts": 94,
+                "replies": 102,
+                "bookmarks": 155
+              }
             }
           ]
         },
@@ -907,24 +953,40 @@ code {
           "label": "Workflows",
           "items": [
             {
-              "titleHtml": "<bdi dir=\"ltr\">Harness engineering<\/bdi>: كورس مجاني مفتوح المصدر لبناء <bdi dir=\"ltr\">coding agents<\/bdi> أكثر موثوقية",
+              "titleHtml": "إزاي تضبط مستوى الـ<bdi dir=\"ltr\">effort</bdi> في <bdi dir=\"ltr\">Opus 5.6</bdi> من غير ما تهدر توكنز",
+              "summaryHtml": "شارك <bdi dir=\"ltr\">@theo</bdi> تجربته العملية: <bdi dir=\"ltr\">high</bdi> للشغل اليومي، و<bdi dir=\"ltr\">xhigh</bdi> بس لما تعوزه يدقق أكتر ويراجع شغله، وبلاش <bdi dir=\"ltr\">max</bdi> لأنه بياكل توكنز وبيضر الجودة.",
               "sources": [
                 {
                   "type": "x",
-                  "url": "https://x.com/AIEngineering_/status/2134534693835911217",
-                  "label": "X"
+                  "href": "https://x.com/theo/status/2135155756668477687",
+                  "label": "المصدر: X"
                 }
               ],
-              "handle": "AIEngineering_",
+              "handle": "theo",
               "engagement": {
-                "likes": 334,
-                "reposts": 61,
-                "replies": 62,
-                "bookmarks": 461
-              },
-              "postUrl": "https://x.com/AIEngineering_/status/2134534693835911217",
-              "summary": "البوست رشّح كورس من <bdi dir=\"ltr\">Walking Labs<\/bdi> فيه 14 محاضرة و8 مشاريع عملية: كتابة <bdi dir=\"ltr\">AGENTS.md<\/bdi> و<bdi dir=\"ltr\">CLAUDE.md<\/bdi> كويسة، تنظيم <bdi dir=\"ltr\">repos<\/bdi> مفهومة للـ<bdi dir=\"ltr\">agent<\/bdi>، وإدارة السياق والذاكرة، و<strong>الاختبار والتحقق الآلي<\/strong>، وتنظيم حلقات الـ<bdi dir=\"ltr\">agents<\/bdi>.",
-              "detail": "<p>الكورس فيه <bdi dir=\"ltr\">templates<\/bdi> جاهزة وسكربتات تحقق و<bdi dir=\"ltr\">skill<\/bdi> لبناء الـ<bdi dir=\"ltr\">harness<\/bdi>. مناسب لو عايز تفهم إزاي تبني طبقة تحقق حوالين الـ<bdi dir=\"ltr\">agent<\/bdi> بدل ما تعتمد على كلامه.<\/p>"
+                "likes": 1377,
+                "reposts": 14,
+                "replies": 59,
+                "bookmarks": 90
+              }
+            },
+            {
+              "titleHtml": "وصول <bdi dir=\"ltr\">MCP Events</bdi> إلى <bdi dir=\"ltr\">Claude Code</bdi> و<bdi dir=\"ltr\">WebMCP</bdi> إلى <bdi dir=\"ltr\">ChatGPT</bdi>",
+              "summaryHtml": "توسع متسارع في منظومة <bdi dir=\"ltr\">MCP</bdi> يخلي الـ<bdi dir=\"ltr\">Agents</bdi> تستقبل أحداثًا حية وتتفاعل مع تطبيقات الويب مباشرة.",
+              "sources": [
+                {
+                  "type": "x",
+                  "href": "https://x.com/TheGeneralistHQ/status/2135077620526305398",
+                  "label": "المصدر: X"
+                }
+              ],
+              "handle": "TheGeneralistHQ",
+              "engagement": {
+                "likes": 12,
+                "reposts": 0,
+                "replies": 4,
+                "bookmarks": 10
+              }
             }
           ]
         }
@@ -933,263 +995,275 @@ code {
     {
       "id": "github",
       "label": "تريند GitHub",
-      "kind": "github",
-      "noteHtml": "لقطة من صفحة <a href=\"https://github.com/trending?since=daily\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending<\/bdi><\/a> اليومية يوم الإثنين 21 ديسمبر 2026 حوالي 8:20 صباحاً (توقيت القاهرة). اخترنا مشاريع الـ<bdi dir=\"ltr\">AI<\/bdi> الجديدة اللي ماتعرضتش امبارح.",
+      "noteHtml": "لقطة من صفحة <a href=\"https://github.com/trending\" target=\"_blank\" rel=\"noopener\"><bdi dir=\"ltr\">GitHub Trending</bdi></a> يوم 22 ديسمبر 2026 — تركيز واضح النهارده على الـ<bdi dir=\"ltr\">Agent Skills</bdi> والـ<bdi dir=\"ltr\">Harnesses</bdi> وأمن واختبار الـ<bdi dir=\"ltr\">LLMs</bdi>.",
       "items": [
         {
-          "titleHtml": "<bdi dir=\"ltr\">google-research/harness2<\/bdi>",
-          "stars": 31192,
-          "starsToday": 352,
+          "titleHtml": "<bdi dir=\"ltr\">sickn33/agentic-awesome-skills</bdi>",
+          "summaryHtml": "أكتر من 3,899 <bdi dir=\"ltr\">AI agent skill</bdi> جاهزة لـ<bdi dir=\"ltr\">Claude Code</bdi> و<bdi dir=\"ltr\">Codex</bdi> و<bdi dir=\"ltr\">Cursor</bdi> و<bdi dir=\"ltr\">Gemini CLI</bdi> مع كتالوج محلي و<bdi dir=\"ltr\">MCP</bdi> و<bdi dir=\"ltr\">CLI</bdi>.",
+          "stars": 53676,
+          "starsToday": 753,
           "sources": [
             {
               "type": "github",
-              "url": "https://github.com/google-research/harness2",
-              "label": "GitHub"
+              "href": "https://github.com/sickn33/agentic-awesome-skills",
+              "label": "المصدر: GitHub"
             }
-          ],
-          "summary": "<bdi dir=\"ltr\">Harness²<\/bdi> من <bdi dir=\"ltr\">Google Research<\/bdi>: إطار لتحسين الـ<bdi dir=\"ltr\">harness<\/bdi> بتاع الـ<bdi dir=\"ltr\">agent<\/bdi> (التعليمات والأدوات والذاكرة والـ<bdi dir=\"ltr\">skills<\/bdi>) بشكل متكرر، بمقارنة سلوك التنفيذات من غير ما يحتاج إجابة صحيحة جاهزة."
+          ]
         },
         {
-          "titleHtml": "<bdi dir=\"ltr\">1jehuang/jcode<\/bdi>",
-          "stars": 23184,
-          "starsToday": 180,
+          "titleHtml": "<bdi dir=\"ltr\">NVIDIA/garak</bdi>",
+          "summaryHtml": "أداة مفتوحة المصدر من <bdi dir=\"ltr\">NVIDIA</bdi> لفحص ثغرات الـ<bdi dir=\"ltr\">LLMs</bdi> (هلوسة، <bdi dir=\"ltr\">prompt injection</bdi>، تسريب بيانات) — كنز لأي <bdi dir=\"ltr\">QA</bdi> بيختبر ميزات <bdi dir=\"ltr\">AI</bdi>.",
+          "stars": 12083,
+          "starsToday": 678,
           "sources": [
             {
               "type": "github",
-              "url": "https://github.com/1jehuang/jcode",
-              "label": "GitHub"
+              "href": "https://github.com/NVIDIA/garak",
+              "label": "المصدر: GitHub"
             }
-          ],
-          "summary": "<bdi dir=\"ltr\">coding agent harness<\/bdi> سريع مكتوب بـ<bdi dir=\"ltr\">Rust<\/bdi>، بيشغّل أكتر من <bdi dir=\"ltr\">agent<\/bdi> بالتوازي من خلال عملية خلفية مشتركة، ومصمم لشغل التطوير متعدد الـ<bdi dir=\"ltr\">agents<\/bdi>."
+          ]
         },
         {
-          "titleHtml": "<bdi dir=\"ltr\">ag-ui-protocol/ag-ui<\/bdi>",
-          "stars": 23499,
-          "starsToday": 57,
+          "titleHtml": "<bdi dir=\"ltr\">openhackai/OpenHack</bdi>",
+          "summaryHtml": "<bdi dir=\"ltr\">Open Source Pentest Harness</bdi> مكتوب بـ<bdi dir=\"ltr\">TypeScript</bdi> لأتمتة اختبارات الاختراق والأمان بالـ<bdi dir=\"ltr\">Agents</bdi>.",
+          "stars": 4337,
+          "starsToday": 1134,
           "sources": [
             {
               "type": "github",
-              "url": "https://github.com/ag-ui-protocol/ag-ui",
-              "label": "GitHub"
+              "href": "https://github.com/openhackai/OpenHack",
+              "label": "المصدر: GitHub"
             }
-          ],
-          "summary": "<bdi dir=\"ltr\">AG-UI<\/bdi>: بروتوكول للتفاعل بين الـ<bdi dir=\"ltr\">agents<\/bdi> وواجهة المستخدم، علشان تدخّل الـ<bdi dir=\"ltr\">agents<\/bdi> جوه تطبيقات الـ<bdi dir=\"ltr\">frontend<\/bdi>."
+          ]
         },
         {
-          "titleHtml": "<bdi dir=\"ltr\">HiveForensics-AI/knolo-core<\/bdi>",
-          "stars": 950,
-          "starsToday": 327,
+          "titleHtml": "<bdi dir=\"ltr\">HiveForensics-AI/knolo-core</bdi>",
+          "summaryHtml": "إطار مفتوح لمشاركة المعرفة بين الـ<bdi dir=\"ltr\">AI Agents</bdi> عبر <bdi dir=\"ltr\">MCP</bdi> بشكل حتمي (<bdi dir=\"ltr\">deterministic</bdi>) وموثّق بالـ<bdi dir=\"ltr\">digest</bdi> بدون <bdi dir=\"ltr\">Vector DB</bdi>.",
+          "stars": 1261,
+          "starsToday": 471,
           "sources": [
             {
               "type": "github",
-              "url": "https://github.com/HiveForensics-AI/knolo-core",
-              "label": "GitHub"
+              "href": "https://github.com/HiveForensics-AI/knolo-core",
+              "label": "المصدر: GitHub"
             }
-          ],
-          "summary": "إطار مفتوح لمشاركة المعرفة بين الـ<bdi dir=\"ltr\">AI agents<\/bdi> في صورة <bdi dir=\"ltr\">Knowledge Image<\/bdi> قابلة للتحقق، بتتحمّل محلياً عن طريق <bdi dir=\"ltr\">MCP<\/bdi>. لسه في التريند من امبارح، ونجومه زادت من 529 لـ950."
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">affaan-m/ECC</bdi>",
+          "summaryHtml": "نظام تحسين أداء الـ<bdi dir=\"ltr\">Agent Harness</bdi> (<bdi dir=\"ltr\">Skills</bdi>، ذاكرة، أمان، وتطوير قائم على البحث) لـ<bdi dir=\"ltr\">Claude Code</bdi> و<bdi dir=\"ltr\">Codex</bdi> و<bdi dir=\"ltr\">Cursor</bdi>.",
+          "stars": 326426,
+          "starsToday": 616,
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/affaan-m/ECC",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">1jehuang/jcode</bdi>",
+          "summaryHtml": "<bdi dir=\"ltr\">Coding Agent Harness</bdi> عالي الأداء مكتوب بـ<bdi dir=\"ltr\">Rust</bdi> ومصمم لسير عمل <bdi dir=\"ltr\">multi-agent</bdi> الثقيلة.",
+          "stars": 23521,
+          "starsToday": 442,
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/1jehuang/jcode",
+              "label": "المصدر: GitHub"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">MengTo/Skills</bdi>",
+          "summaryHtml": "مجموعة <bdi dir=\"ltr\">Agent Skills</bdi> للمصممين ومطوري التطبيقات على <bdi dir=\"ltr\">Codex</bdi> و<bdi dir=\"ltr\">Claude</bdi> و<bdi dir=\"ltr\">Cursor</bdi>.",
+          "stars": 12661,
+          "starsToday": 505,
+          "sources": [
+            {
+              "type": "github",
+              "href": "https://github.com/MengTo/Skills",
+              "label": "المصدر: GitHub"
+            }
+          ]
         }
       ]
     },
     {
       "id": "qa",
       "label": "أدوات QA",
-      "kind": "tool",
       "items": [
         {
-          "titleHtml": "<bdi dir=\"ltr\">appium-mcp 3.3.9<\/bdi> و<bdi dir=\"ltr\">3.3.10<\/bdi>: توليد <bdi dir=\"ltr\">locators<\/bdi> أسرع لتطبيقات الموبايل",
+          "titleHtml": "تحديث <bdi dir=\"ltr\">QA Wolf</bdi> (21 ديسمبر): تحديد الـ<bdi dir=\"ltr\">Build</bdi> لكل <bdi dir=\"ltr\">Run</bdi> ودعم تطبيقات <bdi dir=\"ltr\">macOS</bdi>",
+          "summaryHtml": "ميزة جديدة تتيح لك تختبر <bdi dir=\"ltr\">release candidate</bdi> معين من تطبيق الموبايل أو الديسكتوب بينما باقي الفريق بيختبر نسخة الـ<bdi dir=\"ltr\">staging</bdi>.",
+          "detailHtml": "يأتي ده بعد أيام من إضافة اختبار تطبيقات <bdi dir=\"ltr\">macOS</bdi> الأصلية (14 ديسمبر) عبر <bdi dir=\"ltr\">startApp()</bdi> من ملف <bdi dir=\"ltr\">.dmg</bdi> أو <bdi dir=\"ltr\">.pkg</bdi>، بجانب دعم <bdi dir=\"ltr\">Web</bdi> و<bdi dir=\"ltr\">iOS</bdi> و<bdi dir=\"ltr\">Android</bdi> و<bdi dir=\"ltr\">Windows</bdi> في منصة واحدة.",
+          "sources": [
+            {
+              "type": "tool",
+              "href": "https://www.qawolf.com/changelog",
+              "label": "المصدر: أداة"
+            }
+          ]
+        },
+        {
+          "titleHtml": "<bdi dir=\"ltr\">NVIDIA/garak</bdi>: أتمتة فحص ثغرات وهلوسة الـ<bdi dir=\"ltr\">LLMs</bdi>",
+          "summaryHtml": "طالع بقوة على <bdi dir=\"ltr\">GitHub Trending</bdi> النهارده (+678 نجمة) — بيشتغل زي <bdi dir=\"ltr\">security &amp; quality scanner</bdi> مخصص للموديلات اللغوية.",
+          "detailHtml": "بيديك طريقة عملية ومؤتمتة لاختبار أي <bdi dir=\"ltr\">chatbot</bdi> أو ميزة <bdi dir=\"ltr\">AI</bdi> ضد <bdi dir=\"ltr\">prompt injection</bdi> وتسريب البيانات والمخرجات غير الآمنة قبل الـ<bdi dir=\"ltr\">release</bdi>.",
           "sources": [
             {
               "type": "github",
-              "url": "https://github.com/appium/appium-mcp/releases",
-              "label": "GitHub"
+              "href": "https://github.com/NVIDIA/garak",
+              "label": "المصدر: GitHub"
             }
-          ],
-          "summary": "النهاردة 21 ديسمبر: إعادة استخدام <bdi dir=\"ltr\">DOM<\/bdi> واحد لكل صفحة أثناء توليد الـ<bdi dir=\"ltr\">locators<\/bdi>، وإعادة استخدام نتايج <bdi dir=\"ltr\">XPath<\/bdi> المتكررة في كل دفعة. وقبلها يوم 20 ديسمبر <bdi dir=\"ltr\">3.3.5<\/bdi> أصلح الحفاظ على الإعدادات الصريحة في جلسات <bdi dir=\"ltr\">Appium<\/bdi> البعيدة.",
-          "detail": "<p>السيرفر بيخلي الـ<bdi dir=\"ltr\">assistant<\/bdi> يشوف الشاشة ويتفاعل مع التطبيق وياخد <bdi dir=\"ltr\">screenshots<\/bdi> ويولّد تيستات، وبيشتغل بالدرايفرات المدمجة أو مع سيرفر <bdi dir=\"ltr\">Appium<\/bdi> موجود.<\/p>"
+          ]
         },
         {
-          "titleHtml": "نقاش <bdi dir=\"ltr\">Gergely Orosz<\/bdi>: أدوات الـ<bdi dir=\"ltr\">AI<\/bdi> لاختبار الموبايل بين الوعود ومشكلة الثقة",
+          "titleHtml": "<bdi dir=\"ltr\">Agent-QA</bdi>: تشغيل اختبارات <bdi dir=\"ltr\">Web</bdi> و<bdi dir=\"ltr\">Mobile</bdi> بلغة طبيعية فوق <bdi dir=\"ltr\">Playwright</bdi> و<bdi dir=\"ltr\">Appium</bdi>",
+          "summaryHtml": "أداة <bdi dir=\"ltr\">QA Agent</bdi> مفتوحة المصدر (تغطية 12 ديسمبر) تترجم خطوات الاختبار المكتوبة بالإنجليزية إلى أوامر حية عبر <bdi dir=\"ltr\">CLI</bdi> أو <bdi dir=\"ltr\">MCP</bdi> على الويب و<bdi dir=\"ltr\">Android</bdi> و<bdi dir=\"ltr\">iOS</bdi>.",
+          "detailHtml": "النقطة المهمة ليك: إنها بتشتغل فوق <bdi dir=\"ltr\">Appium</bdi> و<bdi dir=\"ltr\">Playwright</bdi> مع <bdi dir=\"ltr\">self-healing</bdi> وربط مباشر بالـ<bdi dir=\"ltr\">Coding Agents</bdi> عن طريق <bdi dir=\"ltr\">MCP</bdi>.",
           "sources": [
             {
-              "type": "x",
-              "url": "https://x.com/GergelyOrosz/status/2134598624919130413",
-              "label": "X"
-            },
-            {
-              "type": "x",
-              "url": "https://x.com/wuweiweiwu/status/2134838051213832500",
-              "label": "X"
+              "type": "tool",
+              "href": "https://aiindigo.com/blog/agent-qa-running-natural-language-web-and-mobile-tests-from-your-cli",
+              "label": "المصدر: أداة"
             }
-          ],
-          "handle": "GergelyOrosz",
-          "engagement": {
-            "likes": 531,
-            "reposts": 8,
-            "replies": 176,
-            "bookmarks": 244
-          },
-          "postUrl": "https://x.com/GergelyOrosz/status/2134598624919130413",
-          "summary": "السؤال فتح مقارنة بين أدوات بتكتب التيستات بالإنجليزي وتشغلها على <bdi dir=\"ltr\">iOS<\/bdi> و<bdi dir=\"ltr\">Android<\/bdi>، وبين رأي ممارسين إن البطء والـ<bdi dir=\"ltr\">flakiness<\/bdi> لسه موجودين.",
-          "detail": "<p>رد من فريق <bdi dir=\"ltr\">Momentic<\/bdi> عرض 15 نقطة منها: <bdi dir=\"ltr\">spec<\/bdi> واحد للموبايل والويب، وأجهزة حقيقية، وإصلاح التغييرات في الواجهة على شكل <bdi dir=\"ltr\">PR<\/bdi> تقدر تراجعه، وفيديو لكل تشغيل، و<bdi dir=\"ltr\">CLI<\/bdi> و<bdi dir=\"ltr\">MCP<\/bdi> علشان <bdi dir=\"ltr\">Claude Code<\/bdi> و<bdi dir=\"ltr\">Codex<\/bdi> يكتبوا ويشغّلوا التيستات. الرد ده تسويقي من الشركة نفسها، فاعتبره عرض مش تقييم مستقل.<\/p>"
+          ]
         },
         {
-          "titleHtml": "<bdi dir=\"ltr\">Copilot CLI 1.0.130<\/bdi>: انتبه لصيغة أسماء أدوات <bdi dir=\"ltr\">MCP<\/bdi> في الـ<bdi dir=\"ltr\">hooks<\/bdi>",
+          "titleHtml": "إصدار <bdi dir=\"ltr\">Testkube</bdi> (ديسمبر 2026): <bdi dir=\"ltr\">AI Agent Evals</bdi> و<bdi dir=\"ltr\">Skills</bdi> وبروتوكول <bdi dir=\"ltr\">A2A</bdi>",
+          "summaryHtml": "إضافة تقييمات آلية للـ<bdi dir=\"ltr\">AI Agents</bdi> على الدقة والـ<bdi dir=\"ltr\">groundedness</bdi> والهلوسة، مع دعم <bdi dir=\"ltr\">A2A</bdi> لتفويض الاختبارات وربط <bdi dir=\"ltr\">GitLab MR</bdi>.",
+          "detailHtml": "بيسمح بتحذير الفريق أو إيقاف الـ<bdi dir=\"ltr\">Agent</bdi> تلقائيًا لو جودة إجاباته نزلت، وبيسجل كل استدعاء لأدوات <bdi dir=\"ltr\">MCP</bdi> في <bdi dir=\"ltr\">audit log</bdi> (تاريخ الإصدار: 8 ديسمبر 2026).",
           "sources": [
             {
-              "type": "github",
-              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-0",
-              "label": "GitHub"
+              "type": "official",
+              "href": "https://testkube.io/blog/december-2026-ai-agent-evals",
+              "label": "المصدر: الموقع الرسمي"
             }
-          ],
-          "summary": "لو بتستخدم <bdi dir=\"ltr\">hooks<\/bdi> تمنع أو تسمح بأدوات <bdi dir=\"ltr\">MCP<\/bdi> (مثلاً أدوات سيرفر بيشغّل تيستات)، أسماء الأدوات بقت <bdi dir=\"ltr\">server-tool<\/bdi> بدل <bdi dir=\"ltr\">server/tool<\/bdi>، ولازم تحدّث الـ<bdi dir=\"ltr\">matchers<\/bdi>."
+          ]
         }
       ]
     },
     {
       "id": "market",
       "label": "اتجاه سوق الشغل",
-      "kind": "official",
-      "noteHtml": "<strong>الخلاصة:<\/strong> بيانات الأسبوع ده بتقول نفس الكلام من زوايا مختلفة: اختبارات الـ<bdi dir=\"ltr\">AI/LLM<\/bdi> هي المهارة الوحيدة اللي زادت في إعلانات الـ<bdi dir=\"ltr\">QA<\/bdi> (14.0%)، والدراسات بتوضح إن التيستات «الخضرا» مش دايماً بتتحقق من حاجة، وفريق <bdi dir=\"ltr\">Claude Code<\/bdi> بيقول إن مراجعة الكود بقت آلية وإن التحقق هو اللي فاضل للبشر. <strong>ركز الأسبوع ده على:<\/strong> قياس قوة التيستات نفسها (مش بس الـ<bdi dir=\"ltr\">coverage<\/bdi>)، وتعلّم تبني <bdi dir=\"ltr\">evals<\/bdi> لمخرجات الـ<bdi dir=\"ltr\">AI<\/bdi>.",
-      "subsections": [
+      "noteHtml": "<strong>الخلاصة (بيانات منتصف ديسمبر 2026):</strong> سوق الـ<bdi dir=\"ltr\">QA</bdi> مش بيختفي لكنه بيتحرك بسرعة من كتابة <bdi dir=\"ltr\">scripts</bdi> روتينية إلى <strong>بناء أنظمة تحقق (<bdi dir=\"ltr\">verification</bdi>) و<bdi dir=\"ltr\">Evals</bdi> لمخرجات الـ<bdi dir=\"ltr\">AI</bdi> والـ<bdi dir=\"ltr\">Agents</bdi></strong>. <strong>حاجة واحدة تركز عليها الفترة دي:</strong> ابني أول <bdi dir=\"ltr\">Eval suite</bdi> عملية وضمّن <bdi dir=\"ltr\">Playwright/MCP</bdi> بجانب خبرتك في <bdi dir=\"ltr\">Selenium/Appium/API</bdi>.",
+      "items": [
         {
-          "label": "الـtesting رايح فين",
-          "items": [
+          "titleHtml": "بيانات <bdi dir=\"ltr\">Landed.jobs</bdi> (18 ديسمبر): 16% من وظائف <bdi dir=\"ltr\">QA</bdi> بتطلب <bdi dir=\"ltr\">AI</bdi> و<bdi dir=\"ltr\">Evals Engineer</bdi> بتدفع أعلى بـ42 ألف دولار",
+          "summaryHtml": "من أصل 2,019 وظيفة <bdi dir=\"ltr\">QA Engineer</bdi> مفتوحة، 16% من اللي بتذكر المهارات بتطلب <bdi dir=\"ltr\">LLM</bdi> و<bdi dir=\"ltr\">AI agents</bdi> و<bdi dir=\"ltr\">prompt engineering</bdi>، بينما وظائف <bdi dir=\"ltr\">Evals Engineer</bdi> وصلت 91–92 وظيفة بزيادة حادة عن سبتمبر (21 وظيفة).",
+          "detailHtml": "متوسط الراتب المعلن لـ<bdi dir=\"ltr\">Evals Engineer</bdi> بين <bdi dir=\"ltr\">$127k</bdi> و<bdi dir=\"ltr\">$177k</bdi> مقابل <bdi dir=\"ltr\">$88k–$125k</bdi> للـ<bdi dir=\"ltr\">QA</bdi>، وبخبرة أزيد سنة واحدة فقط. <strong>معناه ليك عمليًا:</strong> خبرتك في تصميم <bdi dir=\"ltr\">test cases</bdi> وقياس الجودة هي أساس شغل الـ<bdi dir=\"ltr\">Evals</bdi>؛ الفرق إنك بتتعلم تصمم <bdi dir=\"ltr\">datasets</bdi> و<bdi dir=\"ltr\">graders</bdi> لأنظمة غير حتمية.",
+          "sources": [
             {
-              "titleHtml": "<bdi dir=\"ltr\">QA Job Board<\/bdi> (19 ديسمبر 2026): <bdi dir=\"ltr\">AI/LLM testing<\/bdi> في 14.0% من إعلانات الـ<bdi dir=\"ltr\">QA<\/bdi>، والإعلانات الجديدة نزلت قبل الأعياد",
-              "sources": [
-                {
-                  "type": "news",
-                  "url": "https://www.qajobboard.com/blog/qa-jobs-weekly-2026-12-19",
-                  "label": "خبر"
-                }
-              ],
-              "summary": "من 1,323 وظيفة <bdi dir=\"ltr\">QA<\/bdi> مفتوحة، اختبارات الـ<bdi dir=\"ltr\">AI<\/bdi> والـ<bdi dir=\"ltr\">LLM<\/bdi> ظهرت في 179 إعلان (14.0%، كانت 13.6%)، وكانت المهارة الكبيرة الوحيدة اللي زادت. <bdi dir=\"ltr\">Selenium<\/bdi> لسه الأكتر ذكراً (27.4%) قبل <bdi dir=\"ltr\">Playwright<\/bdi> (23.3%).",
-              "detail": "<p>الإعلانات الجديدة في آخر 7 أيام نزلت من 333 لـ259، والتقرير شايفها تهدئة موسمية قبل يناير مش انكماش. وظائف <bdi dir=\"ltr\">SDET<\/bdi> نزلت من 63 لـ57. <strong>يعني لك عملياً:<\/strong> خبرتك في <bdi dir=\"ltr\">Selenium<\/bdi> لسه مطلوبة، بس إضافة <bdi dir=\"ltr\">AI/LLM testing<\/bdi> بتحطك في الجزء اللي بيكبر من السوق.<\/p>"
+              "type": "news",
+              "href": "https://www.landed.jobs/roles/changing/qa-engineer",
+              "label": "المصدر: خبر"
             },
             {
-              "titleHtml": "دراسة على <bdi dir=\"ltr\">arXiv<\/bdi> (14 ديسمبر 2026): «هل التيستات اللي بيكتبها الـ<bdi dir=\"ltr\">AI<\/bdi> بتتحقق من أي حاجة؟»",
-              "sources": [
-                {
-                  "type": "news",
-                  "url": "https://arxiv.org/abs/2612.22284",
-                  "label": "خبر"
-                }
-              ],
-              "summary": "الدراسة فحصت 8 مشاريع صناعية بتستخدم <bdi dir=\"ltr\">coding agents<\/bdi>، ولقيت إن لحد 30% من الـ<bdi dir=\"ltr\">assertions<\/bdi> بتتأكد بس إن القيمة موجودة، وإن فيه ملفات بتغطية سطور كاملة مبتقتلش ولا <bdi dir=\"ltr\">mutant<\/bdi>.",
-              "detail": "<p>اقتراح الباحث: استبدل شرط الـ<bdi dir=\"ltr\">coverage<\/bdi> بـ<bdi dir=\"ltr\">mutation testing<\/bdi>، وافحص قوة الـ<bdi dir=\"ltr\">assertions<\/bdi> ونطاق الـ<bdi dir=\"ltr\">mocks<\/bdi> والاعتماد على ترتيب التيستات. <strong>يعني لك عملياً:<\/strong> لما الـ<bdi dir=\"ltr\">agent<\/bdi> يكتب تيستات لـ<bdi dir=\"ltr\">SHAFT<\/bdi> أو <bdi dir=\"ltr\">Rest Assured<\/bdi>، متكتفيش إنها عدّت أو إن الـ<bdi dir=\"ltr\">coverage<\/bdi> عالي؛ غيّر السلوك عمداً وشوف التيست هيقع ولا لأ.<\/p>"
-            },
-            {
-              "titleHtml": "دراسة على <bdi dir=\"ltr\">arXiv<\/bdi> (16 ديسمبر 2026): فجوة التحقق في مراجعة الأمان لـ<bdi dir=\"ltr\">PRs<\/bdi> كتبها <bdi dir=\"ltr\">agents<\/bdi>",
-              "sources": [
-                {
-                  "type": "news",
-                  "url": "https://arxiv.org/abs/2612.25697",
-                  "label": "خبر"
-                }
-              ],
-              "summary": "الباحثين راجعوا 120 ملاحظة مراجعة على 74 <bdi dir=\"ltr\">PR<\/bdi> من <bdi dir=\"ltr\">agents<\/bdi> اتقدمت كإصلاحات أمنية. من 55 ادعاء إصلاح، الكود المدموج أكّد 15 بس كإصلاح فعلي، ولقوا 7 <bdi dir=\"ltr\">regressions<\/bdi> محتملة محدش نبّه عليها في المراجعة.",
-              "detail": "<p>ولا رد من الـ22 رد اللي قالت «اتصلح» استشهد بتيست أو فحص على الكود المتغير. الدراسة بتقدم بروتوكول تحقق من 4 أسئلة. <strong>يعني لك عملياً:<\/strong> اطلب دايماً دليل تشغيل (تيست أو <bdi dir=\"ltr\">log<\/bdi>) مع أي «fixed» من الـ<bdi dir=\"ltr\">agent<\/bdi>، ومتعتبرش الرد نفسه إثبات.<\/p>"
-            },
-            {
-              "titleHtml": "بودكاست <bdi dir=\"ltr\">Lex Fridman<\/bdi> (20 ديسمبر 2026): <bdi dir=\"ltr\">Anthropic<\/bdi> لغت مقابلات البرمجة، والمراجعة بقت آلية",
-              "sources": [
-                {
-                  "type": "x",
-                  "url": "https://x.com/lexfridman/status/2134763065577017570",
-                  "label": "X"
-                },
-                {
-                  "type": "official",
-                  "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript",
-                  "label": "الموقع الرسمي"
-                }
-              ],
-              "handle": "lexfridman",
-              "engagement": {
-                "likes": 4040,
-                "reposts": 399,
-                "replies": 359,
-                "bookmarks": 3126
-              },
-              "postUrl": "https://x.com/lexfridman/status/2134763065577017570",
-              "summary": "<bdi dir=\"ltr\">Katelyn Lesse<\/bdi> قالت إنهم لغوا مقابلات البرمجة التقليدية واستبدلوها باختبار قدرة المرشح يشتغل مع الموديلات، زي إصلاح مشاكل في نظام موجود بمساعدة <bdi dir=\"ltr\">Claude<\/bdi> وشرح ليه بيشتغل. و<bdi dir=\"ltr\">Boris Cherny<\/bdi> قال إن الـ<bdi dir=\"ltr\">code review<\/bdi> وقرار الدمج بقوا آليين بالكامل.",
-              "detail": "<p><strong>يعني لك عملياً:<\/strong> المقابلات الجاية ممكن تختبر إزاي بتوجّه الـ<bdi dir=\"ltr\">AI<\/bdi> وتتحقق من شغله، فجهّز أمثلة حقيقية عملت فيها كده في التيست.<\/p>"
+              "type": "news",
+              "href": "https://www.landed.jobs/roles/evals-engineer",
+              "label": "المصدر: خبر"
             }
           ]
         },
         {
-          "label": "مصر والمنطقة",
-          "items": [
+          "titleHtml": "تقرير <bdi dir=\"ltr\">QA Job Board</bdi> (ديسمبر 2026): السوق بينقسم لمسارين في <bdi dir=\"ltr\">AI Testing</bdi>",
+          "summaryHtml": "12.9% من إعلانات <bdi dir=\"ltr\">QA</bdi> بقت بتذكر <bdi dir=\"ltr\">AI/LLM testing</bdi> (قريب من نسبة طلب <bdi dir=\"ltr\">AWS</bdi>)، و31.8% من وظائف الـ<bdi dir=\"ltr\">AI-QA</bdi> بتطلب <bdi dir=\"ltr\">agentic workflows</bdi>.",
+          "detailHtml": "التقرير بيوضح مسارين: (1) <bdi dir=\"ltr\">QA</bdi> بيختبر ميزات <bdi dir=\"ltr\">AI</bdi> (هلوسة، <bdi dir=\"ltr\">evals</bdi>، <bdi dir=\"ltr\">guardrails</bdi>)، و(2) <bdi dir=\"ltr\">QA</bdi> بيستخدم <bdi dir=\"ltr\">AI agents</bdi> لتسريع الاختبار. 54% من الوظائف دي <bdi dir=\"ltr\">Senior/Lead</bdi>، وأكثر الأدوات طلبًا: <bdi dir=\"ltr\">Playwright</bdi> (52%)، <bdi dir=\"ltr\">Python</bdi> (42%)، و<bdi dir=\"ltr\">TypeScript</bdi> (35%). <strong>معناه ليك عمليًا:</strong> خلفيتك القوية في <bdi dir=\"ltr\">Selenium/Appium/SHAFT/Rest Assured</bdi> ميزة، لكن إضافة <bdi dir=\"ltr\">Playwright</bdi> ومعرفة عملية بـ<bdi dir=\"ltr\">Python</bdi> أو <bdi dir=\"ltr\">TypeScript</bdi> هتفتح لك الفئة الأعلى أجرًا.",
+          "sources": [
             {
-              "titleHtml": "<bdi dir=\"ltr\">Siemens EDA<\/bdi> في القاهرة (15 ديسمبر 2026): وظيفة <bdi dir=\"ltr\">SW QA Engineer (AI & EDA)<\/bdi> بتطلب التحقق من كل مخرجات الـ<bdi dir=\"ltr\">AI<\/bdi>",
-              "sources": [
-                {
-                  "type": "tool",
-                  "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533021",
-                  "label": "أداة"
-                }
-              ],
-              "summary": "الإعلان في القاهرة الجديدة بيدوّر على <bdi dir=\"ltr\">QA<\/bdi> يختبر ميزات <bdi dir=\"ltr\">AI<\/bdi> و<bdi dir=\"ltr\">AI agents<\/bdi> في <bdi dir=\"ltr\">Calibre<\/bdi>، ويبني أطر تقييم (<bdi dir=\"ltr\">evaluation frameworks<\/bdi>) تقيس الدقة والثبات، ويشتغل بأسلوب <bdi dir=\"ltr\">AI-first<\/bdi> مع <bdi dir=\"ltr\">agentic coding assistants<\/bdi> و<bdi dir=\"ltr\">MCP<\/bdi>.",
-              "detail": "<p>الإعلان بينص صراحة على «التحقق من كل مخرجات الـ<bdi dir=\"ltr\">AI<\/bdi> مقابل المصادر الأساسية»، وبيطلب <bdi dir=\"ltr\">Playwright<\/bdi> لأتمتة الواجهات واختبار <bdi dir=\"ltr\">APIs<\/bdi>. <strong>يعني لك عملياً:<\/strong> شركات كبيرة في مصر بدأت تطلب <bdi dir=\"ltr\">QA<\/bdi> يعرف يختبر منتجات <bdi dir=\"ltr\">AI<\/bdi> ويقيّم مخرجاتها، ودي مهارات تقدر تبنيها فوق خبرتك في الـ<bdi dir=\"ltr\">API<\/bdi> والأتمتة.<\/p>"
+              "type": "news",
+              "href": "https://www.qajobboard.com/blog/ai-testing-jobs-2026",
+              "label": "المصدر: خبر"
             }
           ]
+        },
+        {
+          "titleHtml": "رؤية <bdi dir=\"ltr\">Boris Cherny</bdi> و<bdi dir=\"ltr\">@trq212</bdi> (21 ديسمبر): لما كتابة الكود تبقى رخيصة، التحقق (<bdi dir=\"ltr\">Verification</bdi>) هو عنق الزجاجة",
+          "summaryHtml": "مع تراجع تكلفة كتابة الكود بالـ<bdi dir=\"ltr\">Prompting</bdi> وميل الـ<bdi dir=\"ltr\">Agents</bdi> لافتراض تفاصيل الـ20% الأخيرة من عندها، القيمة الحقيقية بتنتقل لتحديد المواصفات واكتشاف الانحرافات قبل الشحن.",
+          "detailHtml": "<strong>معناه ليك عمليًا:</strong> متنافسش الـ<bdi dir=\"ltr\">Agent</bdi> في سرعة كتابة سكريبت <bdi dir=\"ltr\">automation</bdi> بسيط؛ خلّي شغلك الأعلى قيمة هو تصميم <bdi dir=\"ltr\">test oracle</bdi>، مراجعة الـ<bdi dir=\"ltr\">edge cases</bdi> والـ<bdi dir=\"ltr\">API contracts</bdi>، وبناء بوابات جودة (<bdi dir=\"ltr\">quality gates</bdi>) تمنع الكود المولّد بالـ<bdi dir=\"ltr\">AI</bdi> إنه يكسر الإنتاج.",
+          "sources": [
+            {
+              "type": "news",
+              "href": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+              "label": "المصدر: خبر"
+            },
+            {
+              "type": "x",
+              "href": "https://x.com/trq212/status/2135125305446859146",
+              "label": "المصدر: X"
+            }
+          ],
+          "handle": "trq212",
+          "engagement": {
+            "likes": 2514,
+            "reposts": 86,
+            "replies": 131,
+            "bookmarks": 949
+          }
         }
       ]
     },
     {
       "id": "tester",
       "label": "مفيد لشغلك",
-      "kind": "official",
       "items": [
         {
-          "titleHtml": "جرّب <bdi dir=\"ltr\">appium-mcp<\/bdi> المحدّث لاقتراح <bdi dir=\"ltr\">locators<\/bdi> لشاشات <bdi dir=\"ltr\">Appium<\/bdi>",
+          "titleHtml": "استغل <bdi dir=\"ltr\">Claude 5.6</bdi> (وحدود 2x لحد 3 يناير) في مراجعة الـ<bdi dir=\"ltr\">UI</bdi> وملفات الـ<bdi dir=\"ltr\">API Specs</bdi>",
+          "summaryHtml": "ارفع سكرينشوت من الشاشة اللي بتختبرها مع <bdi dir=\"ltr\">OpenAPI/Swagger</bdi> لـ<bdi dir=\"ltr\">Opus 5.6</bdi> أو <bdi dir=\"ltr\">Sonnet 5.6</bdi> واطلب قائمة <bdi dir=\"ltr\">negative &amp; boundary cases</bdi> لـ<bdi dir=\"ltr\">Rest Assured</bdi> والـ<bdi dir=\"ltr\">Manual Testing</bdi>.",
+          "detailHtml": "طبّق نصيحة <bdi dir=\"ltr\">@theo</bdi>: خلي الـ<bdi dir=\"ltr\">effort</bdi> على <bdi dir=\"ltr\">high</bdi> للشغل اليومي و<bdi dir=\"ltr\">xhigh</bdi> لمراجعة الـ<bdi dir=\"ltr\">PRs</bdi> المعقدة، وتجنب <bdi dir=\"ltr\">max</bdi> عشان السرعة وجودة الإخراج.",
+          "sources": [
+            {
+              "type": "official",
+              "href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "label": "المصدر: الموقع الرسمي"
+            },
+            {
+              "type": "x",
+              "href": "https://x.com/theo/status/2135155756668477687",
+              "label": "المصدر: X"
+            }
+          ]
+        },
+        {
+          "titleHtml": "شغّل تجربة سريعة بـ<bdi dir=\"ltr\">NVIDIA/garak</bdi> كأول خطوة عملية في <bdi dir=\"ltr\">LLM Testing</bdi>",
+          "summaryHtml": "لو شغلك فيه أي ميزة <bdi dir=\"ltr\">AI</bdi> أو <bdi dir=\"ltr\">chatbot</bdi>، نزّل <bdi dir=\"ltr\">garak</bdi> وجرب تعمل فحص <bdi dir=\"ltr\">prompt injection</bdi> وهلوسة على بيئة تجريبية.",
+          "detailHtml": "ساعة تجربة واحدة بتديك خبرة حقيقية ومثال عملي تقدر تتكلم عنه في أي مقابلة كـ<bdi dir=\"ltr\">QA</bdi> فاهم في اختبار أنظمة الـ<bdi dir=\"ltr\">AI</bdi>.",
           "sources": [
             {
               "type": "github",
-              "url": "https://github.com/appium/appium-mcp/releases",
-              "label": "GitHub"
+              "href": "https://github.com/NVIDIA/garak",
+              "label": "المصدر: GitHub"
             }
-          ],
-          "summary": "وصّل <bdi dir=\"ltr\">appium-mcp<\/bdi> بـ<bdi dir=\"ltr\">Claude Code<\/bdi> أو أي <bdi dir=\"ltr\">MCP client<\/bdi> (<bdi dir=\"ltr\">npx -y appium-mcp@latest<\/bdi>)، وخليه يقترح <bdi dir=\"ltr\">locators<\/bdi> لشاشة فيها عناصر متكررة. قارن الاقتراحات بالـ<bdi dir=\"ltr\">locators<\/bdi> اللي بتكتبها بإيدك في <bdi dir=\"ltr\">SHAFT<\/bdi>، واختار أثبتها مع الوقت مش أول اقتراح."
+          ]
         },
         {
-          "titleHtml": "اختبار <bdi dir=\"ltr\">mutation<\/bdi> يدوي صغير على تيستات الـ<bdi dir=\"ltr\">API<\/bdi> في <bdi dir=\"ltr\">Rest Assured<\/bdi>",
+          "titleHtml": "اعمل <bdi dir=\"ltr\">PoC</bdi> صغير بـ<bdi dir=\"ltr\">Agent-QA</bdi> وقارن <bdi dir=\"ltr\">Appium + MCP</bdi> مع شغلك الحالي في <bdi dir=\"ltr\">SHAFT</bdi>",
+          "summaryHtml": "جرّب إزاي الأداة بتنفذ سيناريو موبايل بلغة طبيعية فوق <bdi dir=\"ltr\">Appium</bdi> مع <bdi dir=\"ltr\">self-healing</bdi>، وشوف إمتى ينفع للـ<bdi dir=\"ltr\">smoke tests</bdi> وإمتى الـ<bdi dir=\"ltr\">deterministic framework</bdi> يفضل أضمن.",
           "sources": [
             {
-              "type": "news",
-              "url": "https://arxiv.org/abs/2612.22284",
-              "label": "خبر"
+              "type": "tool",
+              "href": "https://aiindigo.com/blog/agent-qa-running-natural-language-web-and-mobile-tests-from-your-cli",
+              "label": "المصدر: أداة"
             }
-          ],
-          "summary": "اختار <bdi dir=\"ltr\">endpoint<\/bdi> مهم، وغيّر في الكود حاجة صغيرة عمداً (زي تغيير <bdi dir=\"ltr\">status code<\/bdi> متوقع أو حذف حقل من الرد في نسخة تجريبية)، وشغّل التيستات. لو فضلت خضرا، يبقى الـ<bdi dir=\"ltr\">assertions<\/bdi> ضعيفة ولازم تتشد، خصوصاً لو التيستات دي كتبها <bdi dir=\"ltr\">AI<\/bdi>."
+          ]
         },
         {
-          "titleHtml": "اطلب دليل مع أي «<bdi dir=\"ltr\">fixed<\/bdi>» من الـ<bdi dir=\"ltr\">agent<\/bdi>",
+          "titleHtml": "اكتب ملف <bdi dir=\"ltr\">SKILL.md</bdi> لمعايير الـ<bdi dir=\"ltr\">QA</bdi> والـ<bdi dir=\"ltr\">Bug Reports</bdi> بتاعتك",
+          "summaryHtml": "بص على أمثلة من <bdi dir=\"ltr\">sickn33/agentic-awesome-skills</bdi> وابنِ <bdi dir=\"ltr\">Skill</bdi> خاصة بيك فيها قالب الـ<bdi dir=\"ltr\">Bug Report</bdi> وقواعد <bdi dir=\"ltr\">SHAFT / Rest Assured</bdi> عشان أي <bdi dir=\"ltr\">Agent</bdi> تستخدمه يطلعلك نفس الجودة كل مرة.",
           "sources": [
             {
-              "type": "news",
-              "url": "https://arxiv.org/abs/2612.25697",
-              "label": "خبر"
+              "type": "github",
+              "href": "https://github.com/sickn33/agentic-awesome-skills",
+              "label": "المصدر: GitHub"
             }
-          ],
-          "summary": "لما <bdi dir=\"ltr\">coding agent<\/bdi> يقول إنه صلّح باج أو ملاحظة مراجعة، اطلب منه يشغّل التيست اللي بيعيد إنتاج المشكلة قبل وبعد الإصلاح، ويحط الناتج في الـ<bdi dir=\"ltr\">PR<\/bdi>. الدراسة لقت إن أغلب ادعاءات الإصلاح ماكانتش مدعومة بدليل."
-        },
-        {
-          "titleHtml": "افصل أسباب فشل تيستات الموبايل: باج حقيقي ولا مشكلة <bdi dir=\"ltr\">simulator<\/bdi>؟",
-          "sources": [
-            {
-              "type": "x",
-              "url": "https://x.com/GergelyOrosz/status/2134598624919130413",
-              "label": "X"
-            }
-          ],
-          "summary": "من نقاش <bdi dir=\"ltr\">mobile E2E<\/bdi>: سجّل في تقرير الفشل سبب واضح (عنصر مش موجود، <bdi dir=\"ltr\">timeout<\/bdi>، الجهاز مش متاح) واحفظ <bdi dir=\"ltr\">screenshot<\/bdi> أو فيديو لكل فشل. ده بيقلل وقت الـ<bdi dir=\"ltr\">triage<\/bdi> وبيساعدك تقيس نسبة الـ<bdi dir=\"ltr\">flaky<\/bdi> الحقيقية في <bdi dir=\"ltr\">suite<\/bdi> الـ<bdi dir=\"ltr\">Appium<\/bdi>."
+          ]
         }
       ]
     }
   ]
 }
-  </script>
+</script>
   <script>
 (function () {
   "use strict";
